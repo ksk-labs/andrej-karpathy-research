@@ -763,6 +763,86 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（本人のシステム走査の結果は本人申告のみ。axios 攻撃の技術的内容は StepSecurity の記事（格付け3）による）
 - 主張の状態: 新規
 
+### 2026-04-01: LLM＝CPU、Agent＝OS カーネルという対応付けを示し、Code から Claw への speedrun を述べた
+
+- 要約: 返信で「LLM = CPU、Agent = OS カーネル、Tools = I/O デバイス」という対応付けを示した（LLM のデータはバイトではなくトークンであり、動学は決定的・精密ではなく統計的・曖昧だという留保と、Application＝カーネル上で動きユーザーと対話する OS＋LLM 対応ソフトウェアという位置づけを含む）。同日、@itsolelehmann への返信を兼ねた引用で、既に多数の機能が Code を Claw 方向へ後押し（nudging）しており、その speedrun だという主張を示した。
+- 原文引用: "LLM = CPU, Agent = OS kernel, Tools = I/O devices"
+- 情報源: x-llm-cpu-kernel-reply-direct、x-claw-speedrun-quote-direct
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: 対象外（対応付け・主張の存在自体が主題。比喩であり主張監査の対象にしない）
+- 主張の状態: 再確認された（2023年の LLM OS の比喩と、2026-02-21 の「chat → code → claw」の系譜の継続）
+- メモ: 参照先: https://x.com/karpathy/status/2039054981719089202
+
+### 2026-04-03〜04-06: 「LLM Knowledge Bases」を発表し、個人知識ベースの方法論を展開した
+
+- 要約: 単独投稿で「LLM Knowledge Bases」を発表し（トークン処理の対象がコード操作から知識操作へ移っていること、知識をファイルとして蓄積・再利用する考え方を含む長文）、その後の返信群で方法論を具体化した。すべてのデータを raw/ に維持し丁寧にキュレーションすることが要点であり、raw/ が権威ある（authoritative）原本、派生した wiki は分離して保持し、原本コンテンツへの逆リンクを維持する。構造は意図的に超単純で平坦に保ち（.md と .png の入れ子ディレクトリと少数の .csv と .py）、スキーマは AGENTS.md で最新に保つ。情報源の追加は現状は完全自律ではなく「1件ずつ手動で、本人がループの中にいる」（特に初期段階）運用だと明言し、しばらくすると LLM がパターンを掴み追加がはるかに容易になる見通しも示した。本の読み方も示した（PDF ではなく epub を使い、epub を txt/md へ変換し、Wikipedia 記事を「book context」として要約して文脈に入れ、1章ずつ要約する。良い結果にはチャンクごとに「work it」する必要があり、PDF を添付して聞くだけではだめだという方法論。4月5日には、epub の変換はエージェントに任せるのが最良だとも述べた）。4月6日には「書くことは省けても、読むこと・考えることは省けない」とし、本人は資料・要約・wiki への適合に関する LLM の意見を読むことで処理しているという運用を示した。
+- 原文引用: "All sources are manually added one at a time, with me in the loop"
+- 情報源: x-llm-knowledge-bases-direct、x-raw-authoritative-reply-direct、x-kb-flat-schema-reply-direct、x-kb-manual-add-reply-direct、x-epub-reading-reply-direct、x-epub-agent-reply-direct、x-skip-writing-reply-direct
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: なし（運用の自己申告。主張監査 c-061）
+- 主張の状態: 新規
+- メモ: 4月5日の idea file 投稿（x-idea-file-quote-direct）に添えられた Gist（github-gist-llm-wiki）が、この方法論の仕様書にあたる。参照先: https://x.com/karpathy/status/2039805659525644595
+
+### 2026-04-05: idea file の提案として llm-wiki（Gist）を公開し、パーソナライゼーションの4原則を示した
+
+- 要約: 4月3日の「LLM Knowledge Bases」投稿への自己引用で、バイラルした知識ベース投稿の改良版を「idea file」として共有した（LLM エージェント時代には特定のコード／アプリを共有するより「idea」そのものを共有し、各自のエージェントが実装すればよいという提案）。リンク先の Gist（llm-wiki.md）は、従来の RAG と異なり知識が蓄積・複利で育つこと、raw／wiki／schema の3層、取り込み・照会・lint のループを説明する。同日、Farzapedia（個人の知識を蓄積させる仕組み）への応答として、パーソナライゼーションの4原則「Explicit（明示的な記憶アーティファクト）／Yours（自分のもの）／File over app（アプリよりファイル）／BYOAI（自分の AI を持ち込む）」を提示し、エージェント熟練が中心スキルになるという主張を示した。GitHub Gists のコメントの質の高さへの驚き（助けになり、洞察があり、建設的で、AI っぽさがはるかに少ない）も同日の自己返信に残し、GitHub は X と競合を検討すべきだという観察を示した。
+- 原文引用: "Explicit / Yours / File over app / BYOAI"
+- 情報源: x-idea-file-quote-direct、github-gist-llm-wiki、x-farzapedia-quote-direct、x-gist-comments-reply-direct
+- 出所の確かさ: 高（本人の投稿と Gist を直接確認）
+- 内容の裏付け: なし（提案・原則の表明自体が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
+
+### 2026-04-05: 政府の legibility を市民側から高めるべきだと述べ、思考連鎖は reduce だという見方を示した
+
+- 要約: 米国政府の legibility（可視性・判読性）についての投稿を引用し、歴史的には政府が社会を判読可能にしてきたが、AI に力を得た人々が政府の可視性・判読性・説明責任を高める方向に強気であること、政府職員の議事録・会議・投票等をデータとして保存し会話可能にすべきだという主張を示した。同日、別の返信では、Chain of thought は（attention に加えて）reduce であり、方向性のある文脈圧縮メカニズムとみなせ、wiki という既存のアイデアから構造を受け継いでいる、という見方を示した。
+- 原文引用: "Chain of thought is reducing over..."
+- 情報源: x-government-legibility-quote-direct、x-cot-reduce-reply-direct
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: 対象外（意見・見方の表明）
+- 主張の状態: 新規
+- メモ: 意見の表明であり、主張監査の対象にしない。参照先: https://x.com/karpathy/status/2040549459193704852
+
+### 2026-04-05〜04-06: PR は「prompt request」であるべきという伝聞を示し、X API の価格とドキュメントを批判した
+
+- 要約: Peter Steinberger は PR を「prompt request」にしたいと言った、と伝聞で紹介した（彼のエージェントは大抵のアイデアを実装できるので、アイデアを無料版 ChatGPT で vibe coded な散らかりへ膨らませて PR として送る必要はない——今や大抵の PR がそれだ——という現状批判を添えた）。X API については、約2週間前にプロジェクトで使おうとして約30分かけて $200 かかったと体験を述べ、価格は過剰であり、ドキュメントが個別ページに分散してエージェントに取り込みにくいと指摘した。価格観として「Read エンドポイントははるかに安く、Write エンドポイントははるかに高くすべき」とも示した。
+- 原文引用: "PR should mean 'prompt request'"
+- 情報源: x-prompt-request-reply-direct、x-api-cost-200-reply-direct、x-api-read-write-pricing-reply-direct
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: なし（$200 の試行は本人の申告、prompt request は伝聞。主張監査 c-059、c-062）
+- 主張の状態: 新規
+- メモ: Steinberger の発言自体は本人の伝聞であり、原典の確認はしていない。参照先: https://x.com/karpathy/status/2040838208674734473
+
+### 2026-04-10: AI 能力理解の格差を論じ、PDF 変換は Skill であるべきだという方法論を示した
+
+- 要約: AI 能力の理解の格差が広がっているという長い分析を引用投稿で示した（要因として、第1に新しさと利用水準——昨年無料版 ChatGPT を試した印象で判断する人が多いこと、第2にエージェント的利用の未経験、第3に AI が「次のトークンを予測するだけ」という過小評価）。自己返信では「OpenClaw moment」が大きかった理由として最近提案された説明——非技術者の大集団が（AI を ChatGPT という Web サイトと同義と考えていた人々が）初めて最新のエージェントモデルを体験したため——に同意した。PDF については、今朝245ページの「Mythos」の PDF で変換を試してひどく失敗し、出力はすべて壊れていたと述べたうえで、PDF 変換はプログラムではなく最先端の LLM 向けの Skill として作るべきだという方法論を示した。別の返信では、約1,000種の PDF 変換ツールがすべて、最も単純な文書以外では等しくひどいとし、変換した Mythos PDF（図・表を含む）の投稿を求めた（良ければリツイートする、必須で欠けているインフラだという要請）。また、製品コンセプトへの返信で、OpenAI はその方向を押し続けないだろうが、スタートアップが複製して丁寧に育てれば多くの人が好むはずだとも述べた。
+- 原文引用: 引用なし（要約のみ。PDF 変換の失敗の申告は主張監査 c-060）
+- 情報源: x-ai-capability-gap-quote-direct、x-openclaw-moment-reply-direct、x-mythos-pdf-reply-direct、x-pdf-converters-reply-direct、x-startup-clone-reply-direct
+- 出所の確かさ: 高（本人の投稿をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: なし（PDF 変換の失敗は本人の申告。主張監査 c-060）
+- 主張の状態: 新規
+- メモ: 「OpenClaw の瞬間」の説明自体は「最近提案された説明」への同意であり、提案者は投稿内に特定されていない。参照先: https://x.com/karpathy/status/2042292197287215230
+
+### 2026-04-11: LLM シミュレータによる、損失のある近似としての脳アップロード論を展開した
+
+- 要約: LLM シミュレータによる、損失のある近似版の脳アップロードという扱いやすい形がはるかに早く実現しうる、という論を3件の返信で展開した（脳の走査と模倣のような過度に exotic な技術を要する SF が多いこと、HeyGen のような動画生成や API エンドポイントとしてのシミュレーションの想定を含む）。神経科学寄りのアイデアは exotic な安楽椅子哲学であり、LLM シミュレーション経路がはるかによく機能し圧倒的に速く比較にならないという主張と、脳アップロードの会社は実際に人を来させ、座らせ、アップロード忠実度を最大化するよう設計された正確な質問群を尋ねるのだという主張も含む。
+- 原文引用: 引用なし（要約のみ）
+- 情報源: x-brain-upload-llm-reply-direct、x-llm-simulation-path-reply-direct、x-brain-upload-questions-reply-direct
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: 対象外（思弁的な論の表明）
+- 主張の状態: 新規
+- メモ: 思弁であり、検証可能な主張として主張監査には載せない。
+
+### 2026-04-20: LLM 知識ベースとエニアグラム type 5 の適合という観察を示した
+
+- 要約: 返信で、エニアグラムのタイプ5の人々が LLM 知識ベースを発見して AI psychosis に one shot されるのを何度か見た、という観察を示した。特に、挿入すべき既存データが大量にある場合に強く適合すると述べた。
+- 原文引用: 引用なし（要約のみ）
+- 情報源: x-enneagram-kb-reply-direct
+- 出所の確かさ: 高（本人の返信をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: 対象外（観察の表明）
+- 主張の状態: 新規（4月3日の知識ベース方法論への自己言及の追加）
+- メモ: 知識ベース自体の新規情報ではなく、適合に関する観察である。参照先: https://x.com/karpathy/status/2046017433199374610
+
 ### 2026-04-30: Sequoia Ascent 2026 の発言要約を本人のブログに掲載した
 
 - 要約: Sequoia Ascent 2026 の fireside chat の要約と編集済み transcript。内容は、2025年12月がエージェントの転換点だったこと、Software 3.0（文脈ウィンドウが新しいプログラム）、vibe coding（床を上げる）と agentic engineering（天井を上げる）の区別、教育では『思考は外注できても理解は外注できない』こと等。

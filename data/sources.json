@@ -2106,6 +2106,258 @@
       "type": "第三者のYouTube動画",
       "url": "https://youtube.com/watch?v=lYHCTEnYOr4",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-llm-cpu-kernel-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-01 03:59 JST 表示。LLM＝CPU、Agent＝OS カーネル、Application＝カーネル上で動きユーザーと対話する OS＋LLM 対応ソフトウェア、Tools＝I/O デバイスという対応付けを示した返信。LLM については、データはバイトではなくトークンであり、動学は決定的・精密ではなく統計的・曖昧だという留保も添えた",
+      "title": "Karpathy のX投稿 2026-04-01（LLM＝CPU・Agent＝カーネルの対応付け）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2039054981719089202",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-claw-speedrun-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-01 04:07 JST 表示。@itsolelehmann への返信を兼ねた引用投稿で、本人の2026-02-21「chat → code → claw」投稿を引用し、既に多数の機能が Code を Claw 方向へ nudging（後押し）しており、その speedrun だという主張を示した",
+      "title": "Karpathy のX投稿 2026-04-01（Code から Claw への speedrun の主張）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2039057005802082814",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-llm-knowledge-bases-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-03 05:42 JST 表示。単独投稿「LLM Knowledge Bases」の発表。LLM で個人知識ベースを構築することの有用性を述べた長文であり、トークン処理の対象がコード操作から知識操作へ移っていること、Obsidian 等の具体例、知識をファイルとして蓄積・再利用する考え方を含む。同日の返信群で方法論が具体化された",
+      "title": "Karpathy のX投稿 2026-04-03（「LLM Knowledge Bases」の発表）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2039805659525644595",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-kb-manual-add-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-03 06:09 JST 表示。知識ベースの自動化率を問う質問への答え。現状は完全自律プロセスではなく、情報源は1件ずつ手動で追加し本人がループ内にいる（特に初期段階）と運用の現状を明言し、しばらくすると LLM がパターンを掴み、追加は「file this new doc to our wiki: (path)」と言うだけではるかに容易になる見通しも述べた",
+      "title": "Karpathy のX投稿 2026-04-03（知識ベースへの手動追加の運用）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2039812403962253744",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-kb-flat-schema-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-03 06:15 JST 表示。知識ベースの構成を問う質問への答え。意図的に超単純で平坦に保ち（.md と .png の入れ子ディレクトリと少数の .csv と .py）、スキーマは AGENTS.md で最新に保ち、LLM はこれを容易に理解する。カスタム関数は vibe code で道具を作ればよいと述べた",
+      "title": "Karpathy のX投稿 2026-04-03（知識ベースの平坦な構造と AGENTS.md のスキーマ）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2039814066575917263",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-epub-reading-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-03 06:52 JST 表示。本の読み方を問うスレッドへの返信。PDF ではなく epub を使い、epub を txt/md へ変換し、Wikipedia 記事を「book context」として要約して文脈に入れ、1章ずつ要約する方法を示し、良い結果にはチャンクごとに「work it」する必要があり、PDF を添付して聞くだけではだめだと述べた",
+      "title": "Karpathy のX投稿 2026-04-03（本の読み方：epub と book context）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2039823314982744522",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-raw-authoritative-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-03 07:27 JST 表示。すべてのデータを raw/ に維持し丁寧にキュレーションすることが要点だという返信。raw/ が権威ある原本であり、派生した wiki は分離して保持し、原本コンテンツへの逆リンクを維持するという考えを示した",
+      "title": "Karpathy のX投稿 2026-04-03（知識ベースの raw/ の権威性）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2039832199399350722",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-true-audience-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-03 10:14 JST 表示。「The true audience is in the future」（真の聴衆は未来にいる）という主張のみの一文の返信",
+      "title": "Karpathy のX投稿 2026-04-03（真の聴衆は未来にいる）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2039874049904623690",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-epub-agent-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-05 00:28 JST 表示。最良の epub→txt 変換は好きなエージェントにやらせることだ、という返信。epub は多様であり、エージェントが中へ入り、把握し、出力 markdown を作り、見栄えを確認すると述べた",
+      "title": "Karpathy のX投稿 2026-04-05（epub をエージェントに読ませる読み方）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2040451573881737480",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-idea-file-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-05 01:45 JST 表示。4月3日の「LLM Knowledge Bases」投稿への自己引用。「idea file」の提案として、本人の GitHub Gist「llm-wiki」（情報源 github-gist-llm-wiki）へのリンクを添えた",
+      "title": "Karpathy のX投稿 2026-04-05（idea file の提案と llm-wiki へのリンク）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2040470801506541998",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-prompt-request-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-05 01:54 JST 表示。Peter Steinberger（@steipete）は PR を「prompt request」にしたいと言った、と伝聞で紹介した返信。彼のエージェントは大抵のアイデアを実装できるので、アイデアを無料版 ChatGPT で vibe coded な散らかりへ膨らませて PR として送る必要はない（今や大抵の PR がそれだ）という現状批判も添えた",
+      "title": "Karpathy のX投稿 2026-04-05（PR は prompt request との伝聞）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2040473058834878662",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-cot-reduce-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-05 04:27 JST 表示。Chain of thought は（attention に加えて）reduce であり、方向性のある文脈圧縮メカニズムとみなせ、wiki という既存のアイデアから構造を受け継いでいる、という見方を示した返信",
+      "title": "Karpathy のX投稿 2026-04-05（Chain of Thought は reduce）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2040511542500970760",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-government-legibility-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-05 06:57 JST 表示。米国政府の legibility についての投稿を引用した投稿。歴史的には政府が社会を判読可能にしてきたが、AI に力を得た人々が政府の可視性・判読性・説明責任を高める方向に強気であり、政府職員の議事録・会議・投票等をデータとして保存し会話可能にすべきだという主張を示した",
+      "title": "Karpathy のX投稿 2026-04-05（政府の legibility を市民側から高める）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2040549459193704852",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-farzapedia-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-05 08:28 JST 表示。Farzapedia（個人の知識を蓄積させる仕組み）への応答。本人の Wiki LLM 投稿に沿う良い例とし、パーソナライゼーションの現状と比較して「Explicit（明示的な記憶アーティファクト）／Yours（自分のもの）／File over app（アプリよりファイル）／BYOAI（自分の AI を持ち込む）」の4点で優れていること、エージェント熟練が中心スキルになるという主張を示した",
+      "title": "Karpathy のX投稿 2026-04-05（Farzapedia とパーソナライゼーションの4原則）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2040572272944324650",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-gist-comments-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-05 23:58 JST 表示。自己返信（4月5日の idea file 投稿のスレッド続編）。GitHub Gists のコメントの質の高さへの驚き（助けになり、洞察があり、建設的で、AI っぽさがはるかに少ない）を示し、要因の仮説（ユーザーコミュニティ、markdown 形式、インセンティブの欠如）と、もっと gist すべき気分であり GitHub は X と競合を検討すべきだという観察を述べた",
+      "title": "Karpathy のX投稿 2026-04-05（Gist コメントの質への観察）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2040806346556428585",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-api-cost-200-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-06 02:05 JST 表示。約2週間前にプロジェクトで X API を使おうとして、約30分の試行で $200 かかったと述べた返信。価格は過剰であり、ドキュメントが個別ページに分散してエージェントに取り込みにくく、curl で取得できる大きな導入用 markdown や XMCP の案内が無いと指摘した",
+      "title": "Karpathy のX投稿 2026-04-06（X API 試行で約30分・$200）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2040838208674734473",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-api-read-write-pricing-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-06 02:44 JST 表示。AI の活動が制御不能に増え、後悔する注意が増えていると述べた返信。Read エンドポイントははるかに安く、Write エンドポイントははるかに高くすべきだという価格観と、自分の言及したプロジェクトは読み取りのみであり、エージェントにとって X の読み取りは価値があるが書き込みは価値がないという主張を示した",
+      "title": "Karpathy のX投稿 2026-04-06（X API の Read/Write 価格観）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2040847956472164706",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-skip-writing-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-06 23:32 JST 表示。知識ベース投稿のスレッド内への返信。核心は、書くことは省けても読むこと・考えることは省けないということであり、本人は資料・要約・wiki への適合に関する LLM の意見を読むことで処理しているという運用を示した",
+      "title": "Karpathy のX投稿 2026-04-06（読むことと思考は省けない）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2041162213160091996",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-mythos-pdf-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-10 02:22 JST 表示。今朝、245ページの Mythos PDF で変換を試したがひどく失敗し、出力がすべて壊れていたと述べた返信。PDF 変換は本当に難しく、うまくやるにはプログラムではなく最先端の LLM 向けの Skill であるべきだという方法論も示した",
+      "title": "Karpathy のX投稿 2026-04-10（Mythos の PDF 変換の失敗と Skill 化の主張）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2042292197287215230",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-pdf-converters-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-10 02:38 JST 表示。約1,000種の PDF 変換ツールがすべて、最も単純な文書以外では等しくひどいと述べた返信。変換した Mythos PDF（図・表を含む）を投稿してほしい、良ければリツイートする、これは必須で欠けているインフラだという要請を示した",
+      "title": "Karpathy のX投稿 2026-04-10（PDF 変換ツールの公開要請）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2042296221138894876",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-ai-capability-gap-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-10 05:10 JST 表示。AI 能力の理解の格差が広がっているという長文の分析の引用投稿。格差の要因として、第1に新しさと利用水準（昨年無料版 ChatGPT を試した印象で判断する人が多い）、第2にエージェント的利用の未経験、第3に AI が「次のトークンを予測するだけ」という過小評価を挙げた",
+      "title": "Karpathy のX投稿 2026-04-10（AI 能力理解の格差の分析）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2042334451611693415",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-openclaw-moment-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-10 05:38 JST 表示。自己返信。OpenClaw の瞬間が大きかった理由として最近提案された説明——非技術者の大集団が（AI を ChatGPT という Web サイトと同義と考えていた人々が）初めて最新のエージェントモデルを体験したため——に同意した",
+      "title": "Karpathy のX投稿 2026-04-10（OpenClaw の瞬間の説明）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2042341482531864741",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-startup-clone-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-10 23:48 JST 表示。製品コンセプトへの返信。OpenAI はその方向を押し続けないだろうが（理にかなう）、スタートアップが複製して丁寧に育てれば多くの人が好むはずであり、大手のロードマップが予測可能な分スタートアップの余地が残る、と述べた",
+      "title": "Karpathy のX投稿 2026-04-10（スタートアップのクローン着想への返信）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2042615713219908059",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-brain-upload-llm-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-11 00:32 JST 表示。LLM シミュレータによる、損失のある近似版の脳アップロードという扱いやすい形がはるかに早く実現しうる、と述べた返信。脳の走査と模倣のような過度に exotic な技術を要する SF が多いこと、HeyGen のような動画生成や API エンドポイントとしてのシミュレーションの想定を含む長文",
+      "title": "Karpathy のX投稿 2026-04-11（LLM シミュレータによる脳アップロード論）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2042626702459674801",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-llm-simulation-path-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-11 00:38 JST 表示。神経科学寄りのアイデアは exotic な安楽椅子哲学であり、LLM シミュレーション経路がはるかによく機能し圧倒的に速く、比較にならない、という主張を示した返信",
+      "title": "Karpathy のX投稿 2026-04-11（LLM シミュレーションの経路）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2042628272782286964",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-brain-upload-questions-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-11 00:40 JST 表示。脳アップロードの会社は実際に人を来させ、座らせ、アップロード忠実度を最大化するよう設計された正確な質問群を尋ねるのだ、という主張を示した返信",
+      "title": "Karpathy のX投稿 2026-04-11（脳アップロードの忠実度を高める質問群）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2042628872882262316",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-enneagram-kb-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年4月分）。2026-04-20 09:05 JST 表示。エニアグラムのタイプ5の人々が LLM 知識ベースを発見して AI psychosis に one shot されるのを何度か見た、という観察を示した返信。特に、挿入すべき既存データが大量にある場合に強く適合すると述べた",
+      "title": "Karpathy のX投稿 2026-04-20（LLM 知識ベースとエニアグラム type 5）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2046017433199374610",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-llm-wiki",
+      "note": "本人の GitHub Gist。2026-11-05 にログイン済みブラウザで開封して内容を確認した（X 遡行 2026年4月分）。ファイル llm-wiki.md に、個人の知識ベースの仕様（idea file）が記されている: 従来の RAG と異なり知識は蓄積され複利で育つこと、raw／wiki／schema の3層構造、取り込み・照会・lint のループ。関係: 2026-04-05 の本人の X 投稿（x-idea-file-quote-direct）からリンクされ、2026-04-03 の「LLM Knowledge Bases」発表（x-llm-knowledge-bases-direct）の方法論の成果物にあたる。既存の gist（github-gist-microgpt）とは別物",
+      "title": "karpathy/llm-wiki（GitHub Gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+      "verified_on": "2026-11-05"
     }
   ]
 }
