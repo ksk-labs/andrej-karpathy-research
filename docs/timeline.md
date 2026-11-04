@@ -487,24 +487,24 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: あり（github-karpathy-reader3。2025-11-18 作成、説明文が LLM と共に本を読む実演であることと一致）
 - 主張の状態: 新規
 - メモ: llm-council（2025-11-22）が「本や資料を LLM と共に読む実践」から生まれたという記録と接続する、その実践の具体形。参照先: https://x.com/karpathy/status/2010409356874203466 、https://github.com/karpathy/reader3
-### 2026-01-15: nanochat の実験で標準の weight decay を上回ったと述べた（対象手法は未特定）
+### 2026-01-15: nanochat の実験で Cautious Weight Decay が標準の weight decay を上回ったと述べた
 
-- 要約: @varunneal への返信で、対象の手法が「箱から出してすぐ」の状態で nanochat でも動き、しっかりした sweep で標準の weight decay を上回ったと述べた。ただし返信先スレッドの文脈が確認できず、対象手法は特定できていない。
-- 原文引用: "Worked great out of the box on nanochat too"（要旨の範囲での引用）
-- 情報源: x-weight-decay-reply-direct
+- 要約: @varunneal への返信で、Cautious Weight Decay（CWD）が「箱から出してすぐ」の状態で nanochat でも動き、しっかりした sweep で標準の weight decay を上回ったと述べた。対象手法は統合時点では未特定だったが、2026-11-04 の詳細確認（第9チャンク）で、親投稿（@varunneal）が CWD を名指しし「Modded NanoGPT で繰り返し検証された」と述べていたことと、その引用元（@lzchen_ut）が論文（arXiv:2510.12402）へリンクしていたことから CWD と特定した。
+- 原文引用: "Worked great out of the box on nanochat too, beat standard weight decay in a solid sweep"（全文を確認）
+- 情報源: x-weight-decay-reply-direct、paper-cautious-weight-decay-2025
 - 出所の確かさ: 高（本人の X 返信を直接確認）
-- 内容の裏付け: なし（対象手法が未特定のため検証不能。主張監査 c-029）
+- 内容の裏付け: なし（手法の存在と内容は論文で確認できるが、「nanochat で上回った」という実験結果自体は本人申告のみ。主張監査 c-029）
 - 主張の状態: 新規
-- メモ: limitation として保持する。対象手法の特定には返信先スレッドの確認が要る。参照先: https://x.com/karpathy/status/2011538774543777986
+- メモ: 親投稿と引用元は第三者情報であり、手法の特定の根拠としてのみ使った。時刻は status ID の snowflake から算出した 05:39 JST が正であり、詳細確認時にブラウザ表示された「午前3:03」は表示側の誤りだった（記録の時刻は変更しない）。参照先: https://x.com/karpathy/status/2011538774543777986
 ### 2026-01-27: Claude Code 実践メモを公開し、comprehension debt への警戒を示した
 
-- 要約: 長文の実践メモ「A few random notes from claude coding quite a bit last few weeks」を公開した（要旨の範囲）。2025年11月は手動+補完80%・エージェント20%だった作業配分が、LLM のコーディング能力の向上でエージェント80%・編集20%へ急転した。claude セッションを常駐させ git worktree と tmux で並行させ、自分の役割はアイデア出し・レビュー・テスト・方向付けへ移った。エージェントには小さな具体的タスクに分割して渡し、テスト駆動・コミット駆動で進める。生成コードは自分のコードとして扱い、読まずに通すなとした。同日の返信群では、同じ問題を「comprehension debt（理解の負債）」という語で捉え直し（LLM が一発で動くものを作ると理解を飛ばす誘惑がある）、LLM の比喩はジュニアエンジニア（アイデア出しは下手、実行は良い）、Spec-driven development は宣言型への移行の極限だと述べた。
-- 原文引用: "Love the word "comprehension debt", haven't encountered it so far, it's very accurate"（同日の返信から）
+- 要約: 長文の実践メモ「A few random notes from claude coding quite a bit last few weeks」を公開した（全文を確認済み。2026-11-04 の詳細確認、第9チャンク）。2025年11月は手動+補完80%・エージェント20%だった作業配分が、LLM のコーディング能力の向上で2026年1月にはエージェント80%・編集+手直し20%へ転じ、比率は今後も上がるとした。作業ループは、spec を書いて Claude Code に渡し、動作を見て、diff を読み、フィードバック/編集を繰り返すことで、自分が書いていないコードが大量にあるが全行を読んでいると明言した。Spec-driven development については、spec はプログラムの人間可読な圧縮形でありモデルは解凍器（decompressor）だとし、自分の仕事は実装より製品設計に近いとした。道具は Claude Code と Opus 4.5 をほぼ専用に使い、agent harness / scaffolding はモデル自体とほぼ同じくらい重要だとした。comprehension debt（理解の負債）については、エージェントを長く放置すると負債が溜まるので、定期的にコードを読んで返済する必要があるとした。テストは実行可能な形の spec であり、将来は人間の仕事が spec・レビュー・製品設計へ移るとした。同日の返信群では、「comprehension debt」という語への共感（LLM が一発で動くものを作ると理解を飛ばす誘惑がある）、LLM の比喩はジュニアエンジニア（アイデア出しは下手、実行は良い）、Spec-driven development は宣言型への移行の極限だと述べた。なお第5チャンク統合時の要旨にあった git worktree と tmux で並行させる等の記述は全文に無く、要旨側の混入だった（訂正の経緯はプロジェクト記録の第9チャンク行に記録）。
+- 原文引用: "a good spec is essentially a human-comprehensible compressed form of a program, and the model is the decompressor"（実践メモ本体から。全文を確認済み。同日の返信からは "Love the word "comprehension debt", haven't encountered it so far, it's very accurate"）
 - 情報源: x-claude-code-notes-direct、x-comprehension-debt-reply-direct、x-junior-engineer-reply-direct、x-spec-driven-dev-reply-direct、x-cheating-feeling-reply-direct
-- 出所の確かさ: 中（返信群は全文を直接確認。実践メモ本体は長文のため要旨のみ確認し、全文は未確認）
-- 内容の裏付け: なし（配分の数値と作業過程は本人申告。主張監査 c-025、c-026）
+- 出所の確かさ: 高（実践メモ本体の全文と返信群の全文を直接確認）
+- 内容の裏付け: なし（配分の数値と作業過程は本人申告。主張監査 c-025、c-026、c-039、c-040）
 - 主張の状態: 再確認された（対象: AI コーディングへの移行。2025-04-27 の MenuGen、2025-11-22 の llm-council を経て、2026-04-30 の Sequoia 要約が言う「2025年12月の agentic inflection」の本人側の過程の記録）
-- メモ: 実践メモの全文確認は今後の棚卸し対象。Spec-driven の返信のリンク先（Drew Breunig「A Software Library with No Code」、whenwords）は台帳の links に記録した。参照先: https://x.com/karpathy/status/2015883857489522876
+- メモ: 実践メモの全文確認は完了した（2026-11-04、第9チャンク）。1月分で全文未確認として残るのは 2026-01-08 の nanochat miniseries v1 のみ。Spec-driven の返信のリンク先（Drew Breunig「A Software Library with No Code」、whenwords）は台帳の links に記録した。参照先: https://x.com/karpathy/status/2015883857489522876
 ### 2026-01-29: 研究系スタートアップは大手に勝てるという引用投稿をした
 
 - 要約: 研究系スタートアップ @FlappingAirplanes の発表を引用し、「AI は進みすぎて新規の研究系スタートアップが大手に勝てない」という通説は OpenAI 創業時にも聞かれ誤りであり、その後 OpenAI に挑むスタートアップの波でも再び誤りだったと述べた。スケーリングと局所改善は進む一方、10%でなく10倍級の突破の確率は依然高いとし、突破が起きる条件づくりこそが難しいとした。同日、AI は空気振動の相互接続のボトルネックなしに完全接続の hive mind へ到達しうるとも返信した。

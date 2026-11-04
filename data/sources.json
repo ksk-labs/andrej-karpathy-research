@@ -769,8 +769,8 @@
   {
    "grade": 1,
    "id": "x-weight-decay-reply-direct",
-   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-15 05:39 JST 表示。@varunneal への返信。対象の手法が nanochat でも標準の weight decay を上回ったと述べたが、返信先スレッドの文脈が確認できず、対象手法は特定できていない（limitation。主張監査 c-029）。",
-   "title": "nanochat でも標準の weight decay を上回ったという返信（対象手法は未特定）",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-15 05:39 JST（status ID の snowflake から算出した時刻と一致。同日の詳細確認でブラウザに表示された「午前3:03」は表示側の誤りと判定し、記録の時刻は変更しない）。@varunneal への返信。当初は対象手法が特定できていなかったが、2026-11-04 の詳細確認（第9チャンク）で、親投稿（@varunneal、status 2011498746714943511、2026-01-15 03:00 JST）が Cautious Weight Decay（CWD）を名指しし「Modded NanoGPT で繰り返し検証された」と述べていたこと、その引用元（@lzchen_ut、status 2011493120551334249）が論文 arXiv:2510.12402 へリンクし「11月以降の speedrun 世界記録はほぼ全て CWD を使用」と述べていたことから、対象手法は CWD と特定した。親投稿の t.co リンクの最終遷移先は未確認。本人の「nanochat でも標準の weight decay を上回った」という実験結果自体は本人申告のみ（主張監査 c-029）。",
+   "title": "Cautious Weight Decay が nanochat でも標準の weight decay を上回ったという返信",
    "type": "本人のX返信（直接確認）",
    "url": "https://x.com/karpathy/status/2011538774543777986",
    "verified_on": "2026-11-04"
@@ -787,7 +787,7 @@
   {
    "grade": 1,
    "id": "x-claude-code-notes-direct",
-   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-27 05:25 JST 表示。長文のため統合時点ではブラウザ確認は要旨のみで、全文は未確認。要旨: 2025年11月は手動+補完80%・エージェント20%だったのが、LLM のコーディング能力の向上でエージェント80%・編集20%へ急転した。claude セッションを常駐させ git worktree と tmux で並行させ、自分の役割はアイデア出し・レビュー・テスト・方向付けへ移った。エージェントにコードベース全体の理解を期待せず具体的で小さなタスクに分割し、テスト駆動・コミット駆動で進める。Claude Code は CLI である点が優れる。生成コードは自分のコードとして扱い、読まずに通すな（comprehension debt）。",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-27 05:25 JST 表示。統合時点（第5チャンク）ではブラウザ確認が要旨のみだったが、同日の詳細確認（第9チャンク）でブラウザ走査により投稿詳細を開き、全文を確認した。全文の内容: 2025年11月は手動+補完80%・エージェント20%だったのが、2026年1月にはエージェント80%・編集+手直し20%へ転じ、比率は今後も上がる。作業ループは spec を書いて Claude Code に渡し、動作を見て、diff を読み、変更点を言葉で伝えてフィードバック/編集を繰り返すこと。自分が書いていないコードが大量にあるが全行を読んでいる。Spec-driven development について、spec はプログラムの人間可読な圧縮形でありモデルは解凍器（decompressor）で、自分の仕事は実装より製品設計に近い。道具は Claude Code と Opus 4.5 をほぼ専用に使い、agent harness / scaffolding はモデル自体とほぼ同じくらい重要。コードを読むことは過小評価された技能であり、comprehension debt（理解の負債）は実在するので定期的にコードを読んで返済する必要がある。テストは実行可能な形の spec。将来は人間の仕事が spec・レビュー・製品設計へ移るとした。表示数（詳細確認時点）: 786.4万表示、いいね40,711、ブックマーク36,934。なお第5チャンク統合時の要旨にあった「claude セッションを常駐させ git worktree と tmux で並行させる」「エージェントに小さな具体的なタスクに分割し、テスト駆動・コミット駆動で進める」「Claude Code は CLI である点が優れる」という記述は全文に無く、要旨側の混入だったため除いた（訂正済み、2026-11-04）。",
    "title": "Claude Code 実践メモ「A few random notes from claude coding」（長文）",
    "type": "本人のX投稿（直接確認）",
    "url": "https://x.com/karpathy/status/2015883857489522876",
@@ -1196,6 +1196,15 @@
    "title": "CIFAR10 to Compare Visual Recognition Performance between Deep Neural Networks and Humans (Ho-Phuoc, arXiv:1811.07270)",
    "type": "学術論文（第三者による実測）",
    "url": "https://arxiv.org/abs/1811.07270",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "paper-cautious-weight-decay-2025",
+   "note": "Cautious Weight Decay（CWD）の提案論文（Lizhang Chen ほか9名、arXiv:2510.12402。2025-10-14 投稿、v2 は 2026-02-24 改訂）。最適化の更新と符号が揃うパラメータ座標にだけ weight decay を適用する1行の変更で、AdamW・Lion・Muon 等へそのまま適用でき、新しいハイパーパラメータは不要とされる。言語モデルの事前学習と ImageNet 分類で最終損失と精度が一貫して改善するとする（arXiv の抄録ページで 2026-11-04 に一次確認）。本人の発言ではないため、手法の存在と内容の根拠としてのみ使う。2026-01-15 の本人の返信（x-weight-decay-reply-direct）の対象手法が CWD であることは、親投稿（@varunneal、status 2011498746714943511）が CWD を名指しし、その引用元（@lzchen_ut、status 2011493120551334249）が本論文へリンクしていたことから特定した（2026-11-04 の詳細確認、第9チャンク）。本人の「nanochat で標準の weight decay を上回った」という実験結果自体は本人申告のみのまま（主張監査 c-029）。",
+   "title": "Cautious Weight Decay (Chen et al., arXiv:2510.12402)",
+   "type": "学術論文（第三者）",
+   "url": "https://arxiv.org/abs/2510.12402",
    "verified_on": "2026-11-04"
   }
  ]
