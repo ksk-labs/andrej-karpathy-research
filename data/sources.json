@@ -2448,6 +2448,78 @@
       "type": "本人のX返信（直接確認）",
       "url": "https://x.com/karpathy/status/2069601818540392669",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-etched-tokens-per-watt-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年7月分）。2026-07-01 05:54 JST 表示。@Etched への返信。Etched のステルス脱出への祝辞と、SOTA LLM の tokens/watt 最大化に要する工学（極低電圧ドメイン、クラスタ規模のメモリ等。送電線とは逆の、極低電圧・大電流・極短距離の領域）への感銘と今後への期待を示した。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-07-01（Etched と tokens/watt の工学）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2072061140943921550",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-fable-world-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年7月分）。2026-07-05 05:08 JST 表示。@petergostev への返信。Fable（LLM がコードだけでリアルタイムに遊べる3D世界を生成するプロジェクト）への評価として、モデルが知識とコードを融合した豊かで遊べる世界を作れることを評価していなかったと述べた短い見解。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-07-05（Fable が生成する3D世界への評価）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2073499112876761166",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-fable-model-tiers-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年7月分）。2026-07-05 05:33 JST 表示。@petergostev への返信。新しいモデルティアごとに質的に跳躍する何かがあり、Fable では three.js 環境がそれに当たるという見方。LLM がインターネットの知識だけから座標・メッシュ・変換・アニメーションへ変換できることへの驚きと、さらに上のティアへの期待を示した。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-07-05（モデルティアごとの跳躍と Fable の three.js 環境）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2073505440479293773",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-swear-meter-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年7月分）。2026-07-09 05:20 JST 表示。@petergostev への返信。「swear meter」（悪態の量を測る仕組み）のアイデアはかなり強い評価シグナルになりうるという見解と、文字列ベースの grep かという問いを示した。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-07-09（「swear meter」は強い評価シグナルになりうる）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2074951886969725413",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-em-dash-language-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年7月分）。2026-07-16 01:41 JST 表示。@btaylor への返信。問題は em dash だけではなく、正当で便利な言語表現の多くが突然いわれなく「気まずくダサい」ものになってしまったことだ、という言語表現をめぐる所感。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-07-16（em dash と言語表現をめぐる所感）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2077433347085930882",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-long-ramble-post-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年7月分）。2026-07-22 01:53 JST 表示。通常投稿。「long ramble session」の勧め。LLM に意図を伝えるビットが足りないとき、音声に切り替えて10分ほど自由に（支離滅裂でも）話す、あるいは面接形式の数ターンにする。LLM は長い incoherent な語りを再構成するのが上手く、思考の絡まりをきれいに echo して返すため、その後の mind meld が改善し修正が減る、という方法論。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-07-22（「long ramble session」という意図伝達の方法論）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2079610838143623371",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-llm-self-awareness-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年7月分）。2026-07-22 04:11 JST 表示。@DavidSHolz への返信。LLM の自己認識は、私たちが LLM について語るトークンでの事前学習から徐々に立ち上がるが、遅れており不完全だという観察。「あなたの文脈を /compact する」と伝えると意味を掴み始めている、という例を挙げた。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-07-22（LLM の自己認識は遅れて立ち上がる）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2079645572047548608",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-anthropic-not-left-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年7月分）。2026-07-26 10:43 JST 表示。@lakshyaag への返信。Anthropic を辞めたとする旨の問いに対し、Twitter を巡る奇妙な誤情報だと述べて否定した。2026-05-20 の加入発表（主張監査 c-063）から約2か月後も Anthropic 在籍を前提とする本人の一次発信であり、主張監査 c-065 の根拠。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-07-26（「Anthropic を辞めた」という誤情報の否定）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2081193667529003247",
+      "verified_on": "2026-11-05"
     }
   ]
 }
