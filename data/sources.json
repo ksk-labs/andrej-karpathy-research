@@ -733,7 +733,7 @@
   {
    "grade": 1,
    "id": "x-nanochat-miniseries-v1-direct",
-   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-08 08:01 JST 表示。長文のため統合時点ではブラウザ確認は要旨のみで、投稿全文は未確認。要旨: LLM を単一モデルの最適化ではなく計算量という1つのダイヤルで制御されるモデル族として考える設計、スケーリング則、データ・モデル・学習のトレードオフを論じる nanochat 連載の第1回。リンク先は github.com/karpathy/nanochat、画像4枚付き。",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-08 08:01 JST 表示。統合時点では長文のため要旨のみだったが、2026-11-04 21:48〜21:51 JST の詳細確認（投稿詳細を直接確認）で全文が確定した。内容: LLM を単一モデルの最適化ではなく計算量という1つのダイヤルで制御されるモデル族として考える設計を提示し、nanochat が Chinchilla のプロットをほぼ再現するスケーリング則に従うとした。N と D の指数はともに約0.5で、モデルサイズと学習トークン数を結ぶ定数は Chinchilla の20に対し nanochat では8。compute optimal なモデル群（miniseries、d10〜d20）を掃引し、交わらない学習曲線を得た。全体のコストは約$100（8xH100 で約4時間）。GPT-2/3 との比較には validation loss ではなく DCLM 論文の CORE スコアを使用（GPT-2 は実測、GPT-3 は推定）。TLDR: GPT-2 に matching するには現在約$500 かかるが、追加の作業で $100 未満にできるはず。再現用スクリプト scaling_laws.sh と miniseries.sh が master にあると明記（実在は runs/ 配下で GitHub API により確認済み）。リンク先は github.com/karpathy/nanochat、画像4枚（スケーリング則の図）付き。",
    "title": "nanochat miniseries v1 の発表投稿",
    "type": "本人のX投稿（直接確認）",
    "url": "https://x.com/karpathy/status/2009037707918626874",
@@ -1205,6 +1205,15 @@
    "title": "Cautious Weight Decay (Chen et al., arXiv:2510.12402)",
    "type": "学術論文（第三者）",
    "url": "https://arxiv.org/abs/2510.12402",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "hf-mmlu-pro-discussion-41-whitespace-leak",
+   "note": "Eric W. Tramel（NVIDIA の研究者）が 2026-01-14 に TIGER-Lab/MMLU-Pro の公式リポジトリへ投稿した問題報告。MMLU-Pro の一部のカテゴリで、正答の選択肢にだけ先行空白（先頭のスペース）が付いており、『先行空白のある選択肢を選ぶ』戦略で有利になるデータ漏洩を、load_dataset を使う最小再現コード（MWE）つきで示した。Karpathy が 2026-01-16 の返信（x-mmlu-pro-leak-reply-direct、主張監査 c-031）で引用した一文『Notably, this issue is not apparent from the HuggingFace data viewer, but it is apparent when loading the dataset using Datasets.load_dataset』の出所はこの投稿である。スレッドでは Hugging Face の lhoestq が該当例の SQL 照会を共有し、2026-01-27 にデータセット管理者（ubowang、TIGER-Lab）が『1月18日の更新で先行空白を取り除いて修正した』と回答した。2026-11-04 の実測（第10チャンク）: 修正前リビジョン（2026-01-14 時点のコミット 95f42cf8）の test parquet（12,032件）では、正答の選択肢のみに先行空白がある行が470件（chemistry 188件、physics 143件、math 139件。正答に先行空白がある行は計473件、誤答側に先行空白がある行は8件のみ）あることを確認した。現行リビジョン（2026-01-19 のデータ差し替えコミット 24ac2da5 以降）では先行空白は正答・誤答とも0件で、主張の問題は解消済み。あわせて、ビューアが配信する parquet（refs/convert/parquet）とリポジトリの parquet は両スプリットともバイト一致（MD5 が同一）で、テーブルとしても完全一致したため、『ビューアでは見えない』はデータ自体の差ではなく、HTML 表示では先行空白が潰れて見分けられないことによる、と実測から判断できる。Karpathy 本人の発言ではないため、知見の出所と問題の実在の根拠としてのみ使う（主張監査 c-031）。",
+   "title": "Leading Whitespace Leaks Correct Choice（MMLU-Pro Discussion #41）",
+   "type": "データセット公式リポジトリの議論（第三者）",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/discussions/41",
    "verified_on": "2026-11-04"
   }
  ]
