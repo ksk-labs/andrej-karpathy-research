@@ -462,13 +462,13 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - メモ: Tesla の Director of AI 在籍（2017-2022）の項目と接続する、本人の古巣への言及。参照先: https://x.com/karpathy/status/2006436622909452501
 ### 2026-01-08: nanochat miniseries v1 を発表した
 
-- 要約: nanochat 連載の第1回を X で発表した。要旨の範囲では、LLM を単一モデルの最適化ではなく計算量という1つのダイヤルで制御されるモデル族として考える設計を提示し、計算量を増やすと単調に良くなること、スケーリング則、データ・モデル・学習のトレードオフを論じた。リンク先は nanochat リポジトリで、画像4枚を伴う。
-- 原文引用: "New post: nanochat miniseries v1"（投稿冒頭。要旨確認の範囲）
+- 要約: nanochat 連載の第1回を X で発表した。LLM を単一モデルの最適化ではなく、計算量という1つのダイヤルで制御され単調に良くなるモデル族として考える設計を提示した。nanochat は Chinchilla のプロットをほぼ再現するきれいなスケーリング則に従い、N（パラメータ）と D（トークン）の指数がともに約0.5で、モデルサイズと学習トークン数を結ぶ定数は Chinchilla の20に対し nanochat では8だとした。compute optimal なモデル群（miniseries、d10〜d20）を掃引して交わらない学習曲線を得て、全体のコストは約$100（8xH100 で約4時間）だった。GPT-2/3 との比較には validation loss ではなく DCLM 論文の CORE スコアを使い（GPT-2 は実測、GPT-3 は推定）、TLDR では「GPT-2 に matching するには現在約$500 かかるが、追加の作業で $100 未満にできるはず」とした。再現用スクリプト scaling_laws.sh と miniseries.sh が master にあると明記した。リンク先は nanochat リポジトリで、画像4枚（スケーリング則の図）を伴う。
+- 原文引用: "matching GPT-2 currently needs ~$500, but imo should be possible to do <$100 with more work"（投稿の TLDR。全文確認の範囲）。冒頭は "New post: nanochat miniseries v1"
 - 情報源: x-nanochat-miniseries-v1-direct、github-karpathy-nanochat
-- 出所の確かさ: 中（投稿の存在と要旨はログイン済みブラウザで直接確認したが、長文のため全文は未確認）
-- 内容の裏付け: あり（リンク先の nanochat リポジトリの実在は github-karpathy-nanochat で確認済み。設計主張の数値面は主張監査 c-028）
+- 出所の確かさ: 高（本人の X 投稿を詳細ページで直接開き、全行（全文）を確認した（2026-11-04 の詳細確認））
+- 内容の裏付け: あり（リンク先の nanochat リポジトリの実在は github-karpathy-nanochat で確認済み。再現用スクリプトは karpathy/nanochat の master に runs/scaling_laws.sh と runs/miniseries.sh として実在することを GitHub API のツリー取得で確認した。設計主張と数値面は主張監査 c-028、c-041、c-042）
 - 主張の状態: 新規
-- メモ: 2025-10-13 の nanochat 公開の続編にあたる連載の開始。連載本文（リポジトリ側の文書）の精読は今後の棚卸し対象。参照先: https://x.com/karpathy/status/2009037707918626874
+- メモ: 2025-10-13 の nanochat 公開の続編にあたる連載の開始。連載本文（リポジトリ側の文書）の精読は今後の棚卸し対象。本投稿の TLDR の「約$500」は、翌日（2026-01-09）の返信で述べた GPT-2 再現コスト約$500（主張監査 c-027）と同一の見積もりであり、2月1日に GPT-2 級を約$73 で達成して $100 未満の目標側に到達した（c-032）ことと時系列で接続する。参照先: https://x.com/karpathy/status/2009037707918626874
 ### 2026-01-09: landmark results の再現コスト論を返信で述べた
 
 - 要約: landmark results を桁違いに安く再現する楽しさを述べ、自らの LeCun 1989 再現（2022）と CIFAR-10 の記事（2011、人間精度を約94%と推定）を例示し、今や CIFAR-10 は単一 GPU で1.98秒で94%に到達する（hiverge/cifar10-speedrun）とした。GPT-2（現代のスタックがほぼ完全な形で現れた landmark と位置づけ）の再現は現在約$500 で、どこまで下げられるかに取り憑かれていると述べた。
@@ -504,7 +504,7 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 出所の確かさ: 高（実践メモ本体の全文と返信群の全文を直接確認）
 - 内容の裏付け: なし（配分の数値と作業過程は本人申告。主張監査 c-025、c-026、c-039、c-040）
 - 主張の状態: 再確認された（対象: AI コーディングへの移行。2025-04-27 の MenuGen、2025-11-22 の llm-council を経て、2026-04-30 の Sequoia 要約が言う「2025年12月の agentic inflection」の本人側の過程の記録）
-- メモ: 実践メモの全文確認は完了した（2026-11-04、第9チャンク）。1月分で全文未確認として残るのは 2026-01-08 の nanochat miniseries v1 のみ。Spec-driven の返信のリンク先（Drew Breunig「A Software Library with No Code」、whenwords）は台帳の links に記録した。参照先: https://x.com/karpathy/status/2015883857489522876
+- メモ: 実践メモの全文確認は完了した（2026-11-04、第9チャンク）。1月分で全文未確認として残っていた 2026-01-08 の nanochat miniseries v1 も、2026-11-04 の詳細確認（第11チャンク）で全文が確定し、1月分の長文の全文確認はすべて完了した。Spec-driven の返信のリンク先（Drew Breunig「A Software Library with No Code」、whenwords）は台帳の links に記録した。参照先: https://x.com/karpathy/status/2015883857489522876
 ### 2026-01-29: 研究系スタートアップは大手に勝てるという引用投稿をした
 
 - 要約: 研究系スタートアップ @FlappingAirplanes の発表を引用し、「AI は進みすぎて新規の研究系スタートアップが大手に勝てない」という通説は OpenAI 創業時にも聞かれ誤りであり、その後 OpenAI に挑むスタートアップの波でも再び誤りだったと述べた。スケーリングと局所改善は進む一方、10%でなく10倍級の突破の確率は依然高いとし、突破が起きる条件づくりこそが難しいとした。同日、AI は空気振動の相互接続のボトルネックなしに完全接続の hive mind へ到達しうるとも返信した。
@@ -531,8 +531,8 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 情報源: x-nanochat-gpt2-under-100-direct、github-nanochat-discussion-481、github-karpathy-nanochat
 - 出所の確かさ: 高（本人の X 投稿を直接確認し、リンク先の本人の Discussion 投稿の本文を GitHub API で確認）
 - 内容の裏付け: あり（本人の Discussion #481 の数値（$73・約3時間・約600倍）が X 投稿と一致する。ただし数値の根拠は本人の記録であり、第三者の再現確認は無い。主張監査 c-032）
-- 主張の状態: 新規（対象: GPT-2 級の学習コスト。2026-01-09 の「GPT-2 再現は約$500」とは対象・条件が異なる可能性があり、主張監査 c-032 で未照合として保持）
-- メモ: 2026-01-08 の nanochat miniseries v1（連載）と 2025-10-13 の nanochat 公開の系譜の到達点。参照先: https://x.com/karpathy/status/2017703360393318587 、https://github.com/karpathy/nanochat/discussions/481
+- 主張の状態: 新規（対象: GPT-2 級の学習コスト。2026-01-08 の投稿の TLDR と 2026-01-09 の返信の「GPT-2 再現は約$500」とは対象・達成基準が異なる条件差であると主張監査 c-027 で判定済み。本件は c-032）
+- メモ: 2026-01-08 の nanochat miniseries v1（連載）と 2025-10-13 の nanochat 公開の系譜の到達点。2026-01-08 の投稿の TLDR で本人が掲げた目標（GPT-2 に matching するコストは現在約$500 で、$100 未満にできるはず）に対し、本件の約$73 はその $100 未満側への到達に当たる（主張監査 c-027 は、本件到達コストと GPT-2 そのものの再現見積もり約$500 は対象・達成基準が異なる条件差と判定済み）。参照先: https://x.com/karpathy/status/2017703360393318587 、https://github.com/karpathy/nanochat/discussions/481
 ### 2026-02-04: fp8 学習で time to GPT-2 が 2.91 時間になったと報告した
 
 - 要約: 自分の2月1日の投稿を引用し、fp8 学習を有効化して time to GPT-2 が +4.3% 改善し 2.91 時間になったと述べた。同日、@black_samorez への返信でも nanochat の Blackwell 対応と fp8 学習について述べた。
