@@ -1,1 +1,455 @@
-{"description":"Andrej Karpathy 調査の情報源一覧。このファイルが単一の正であり、時系列記録（docs/timeline.md）からは id で参照する。格付け（grade）の定義の正は README.md の「信頼性の格付け」。各エントリは実在を確認できたものだけを入れる。","sources":[{"grade":1,"id":"karpathy-ai","note":"本人の公式サイト。経歴（OpenAI 創設メンバー 2015-2017、Tesla Director of AI 2017-2022、Stanford CS231n 創設、PhD は Fei-Fei Li の下）を本人の記述で確認（2026-11-04）。冒頭の現職欄は 2024- の Eureka Labs と 2023-2024 の OpenAI 復帰（midtraining と合成データの新チーム）を示す。YouTube・GitHub へのリンクを本人が張っている。","title":"Andrej Karpathy 公式サイト","type":"本人の公式サイト","url":"https://karpathy.ai/","verified_on":"2026-11-04"},{"grade":1,"id":"x-karpathy","note":"本人の一次発信の中心。実在は本人の GitHub プロフィールの blog 欄（https://twitter.com/karpathy）と公式サイト経由で確認。プロフィール自体の直接確認（投稿数・自己紹介の現況）は未ログイン経路では到達できず、次チャンク以降でログイン済みブラウザにより確認する。遡行範囲は当面 2026 年分のみ（ユーザー決定 2026-11-04）。","title":"Andrej Karpathy（@karpathy）X プロフィール","type":"本人のX","url":"https://x.com/karpathy","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy","note":"GitHub API で実在確認（login: karpathy、表示名 Andrej、bio: 'I like to train Deep Neural Nets on large datasets.'、公開リポジトリ 63 件、フォロワー 230,132、アカウント作成 2010-04-10、いずれも 2026-11-04 時点）。活動の裏付けの取得先としても使う。","title":"karpathy（Andrej）GitHub プロフィール","type":"本人のGitHub","url":"https://github.com/karpathy","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-micrograd","note":"2020-04-13 作成、スター 18,671（2026-11-04 時点）。小さな autograd エンジンと神経網ライブラリ。YouTube 講義（micrograd 回）の対応コード。","title":"karpathy/micrograd","type":"本人のGitHub","url":"https://github.com/karpathy/micrograd","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-nanogpt","note":"2022-12-28 作成、スター 64,449（2026-11-04 時点）。中規模 GPT の訓練・微調整のための簡素で高速な実装。","title":"karpathy/nanoGPT","type":"本人のGitHub","url":"https://github.com/karpathy/nanoGPT","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-llm-c","note":"2024-04-08 作成、スター 31,386（2026-11-04 時点）。素の C/CUDA による LLM 訓練。","title":"karpathy/llm.c","type":"本人のGitHub","url":"https://github.com/karpathy/llm.c","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-nanochat","note":"2025-10-13 作成、スター 60,231（2026-11-04 時点）。説明文は 'The best ChatGPT that $100 can buy.'。Eureka Labs の LLM101n の到達点となるプロジェクトと本人が位置づけているかは未確認（oq-002）。","title":"karpathy/nanochat","type":"本人のGitHub","url":"https://github.com/karpathy/nanochat","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-llm101n","note":"2024-05-27 作成、スター 37,481（2026-11-04 時点）。Eureka Labs の最初の製品とされる学部課程 LLM101n のリポジトリ。現況（アーカイブ状態か、教材がどこまで公開されているか）は oq-002。","title":"karpathy/LLM101n","type":"本人のGitHub","url":"https://github.com/karpathy/LLM101n","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-nn-zero-to-hero","note":"2022-09-08 作成、スター 25,290（2026-11-04 時点）。YouTube 講義シリーズ『Neural Networks: Zero to Hero』の対応リポジトリ。","title":"karpathy/nn-zero-to-hero","type":"本人のGitHub","url":"https://github.com/karpathy/nn-zero-to-hero","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-mingpt","note":"2020-08-17 作成、スター 24,995（2026-11-04 時点）。GPT 訓練コードの最小 PyTorch 再実装。nanoGPT の前身系統。","title":"karpathy/minGPT","type":"本人のGitHub","url":"https://github.com/karpathy/minGPT","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-llama2-c","note":"2023-07-23 作成、スター 20,251（2026-11-04 時点）。Llama 2 の推論を素の C の単一ファイルで実装。","title":"karpathy/llama2.c","type":"本人のGitHub","url":"https://github.com/karpathy/llama2.c","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-autoresearch","note":"2026-03-06 作成、スター 99,212（2026-11-04 時点）。説明文は 'AI agents running research on single-GPU nanochat training automatically'。2026 年の彼の AI エージェント活用の中心的な成果物とみられるが、本人の位置づけの一次確認は次チャンク以降。","title":"karpathy/autoresearch","type":"本人のGitHub","url":"https://github.com/karpathy/autoresearch","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-llm-council","note":"2025-11-22 作成、スター 26,203（2026-11-04 時点）。複数の LLM が協議して回答する仕組み。","title":"karpathy/llm-council","type":"本人のGitHub","url":"https://github.com/karpathy/llm-council","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-minbpe","note":"2024-02-16 作成、スター 11,009（2026-11-04 時点）。BPE トークナイザの最小実装。YouTube 講義（Tokenizer 回）の対応コード。","title":"karpathy/minbpe","type":"本人のGitHub","url":"https://github.com/karpathy/minbpe","verified_on":"2026-11-04"},{"grade":1,"id":"github-karpathy-build-nanogpt","note":"2024-06-09 作成、スター 5,614（2026-11-04 時点）。nanoGPT を一から作る動画講義のコード。","title":"karpathy/build-nanogpt","type":"本人のGitHub","url":"https://github.com/karpathy/build-nanogpt","verified_on":"2026-11-04"},{"grade":1,"id":"blog-karpathy-github-io","note":"本人のブログ（Jekyll）。2026-11-04 にトップの一覧で 23 件を確認（最古 2011-04-27『Lessons learned from manually classifying CIFAR-10』、最新 2026-02-12『microgpt』）。2018-01-20 の記事で Medium への移行を宣言しているが、2026 年にも新記事があり、移行は一方向ではなかった（oq-004）。代表記事に『A Recipe for Training Neural Networks』（2019-04-25）、『The Unreasonable Effectiveness of Recurrent Neural Networks』（2015-05-21）。","title":"karpathy.github.io — Andrej Karpathy blog","type":"本人のサイト・ブログ","url":"https://karpathy.github.io/","verified_on":"2026-11-04"},{"grade":1,"id":"blog-karpathy-bear","note":"本人の Bear blog。2026-11-04 に一覧で 13 件を確認（最古 2024-09-08『I love calculator』、最新 2026-10-31『HackerTube』）。代表記事に『2025 LLM Year in Review』（2025-12-19）、『Verifiability』（2025-11-17）、『Vibe coding MenuGen』（2025-04-27）。","title":"karpathy.bearblog.dev — Blog","type":"本人のサイト・ブログ","url":"https://karpathy.bearblog.dev/blog/","verified_on":"2026-11-04"},{"grade":1,"id":"medium-karpathy","note":"本人の Medium。2026-11-04 にプロフィールで少なくとも 8 件を確認（最新表示は 2017-11-11『Software 2.0』、他に『Yes you should understand backprop』等）。一覧の全件数は未確認（oq-006）。Software 2.0 の原典。","title":"Andrej Karpathy – Medium","type":"本人のMedium","url":"https://karpathy.medium.com/","verified_on":"2026-11-04"},{"grade":1,"id":"youtube-karpathy","note":"本人チャンネル（チャンネル ID UCXUPKJO5MZQN11PqgIvyuvQ）。2026-11-04 に公式 RSS フィードで直近 15 件を確認（最新は 2025-02-27『Deep Dive into LLMs like ChatGPT』と『How I use LLMs』を含む。RSS の公開日表記には乱れがあり個別の日付は各動画ページで確認する）。全件数は一次経路では未確認（oq-005。第三者集計では 17 件とされる）。","title":"Andrej Karpathy - YouTube","type":"本人のYouTube","url":"https://www.youtube.com/@AndrejKarpathy","verified_on":"2026-11-04"},{"grade":1,"id":"eurekalabs-site","note":"Eureka Labs 公式サイト。2026-11-04 に設立発表（2024-07-16 付、AI ネイティブな学校、最初の製品は LLM101n、教師＋AI 指導助手の共生）を公式文面で確認。X（@EurekaLabsAI）と GitHub 組織へのリンクを公式に張っている。サイトの現在の姿が 2024 年の発表のままかは未確認（oq-002）。","title":"Eureka Labs 公式サイト","type":"本人の会社（公式サイト）","url":"https://eurekalabs.ai/","verified_on":"2026-11-04"},{"grade":1,"id":"github-eurekalabsai","note":"Eureka Labs の公式 GitHub 組織。GitHub API で実在確認（作成 2024-07-08、公開リポジトリ 0 件、2026-11-04 時点）。教材の公開は本人の個人アカウント側（LLM101n 等）で行われている。","title":"EurekaLabsAI GitHub 組織","type":"本人の会社のGitHub","url":"https://github.com/EurekaLabsAI","verified_on":"2026-11-04"},{"grade":3,"id":"wikipedia-karpathy","note":"人物データベースとしての手がかり。経歴の日付や外部リンクの突き合わせにのみ使い、主張の単独根拠にしない。2026 年の Anthropic 移籍とする記述もここを含む第三者側に現れるが、一次情報では未確認（oq-001）。","title":"Andrej Karpathy - Wikipedia（英語版）","type":"第三者（人物データベース）","url":"https://en.wikipedia.org/wiki/Andrej_Karpathy","verified_on":"2026-11-04"},{"grade":3,"id":"developereducators-karpathy-channel","note":"YouTube チャンネルの第三者集計（2026-11 時点で動画 17 件・登録者約 170 万と記載）。本人のチャンネルの全件数の手がかりとしてのみ使い、件数の確定は一次経路で行う（oq-005）。","title":"Andrej Karpathy チャンネル集計 - Developer Educators","type":"第三者（集計サイト）","url":"https://developereducators.com/channel/andrejkarpathy/","verified_on":"2026-11-04"}]}
+{
+ "description": "Andrej Karpathy 調査の情報源一覧。このファイルが単一の正であり、時系列記録（docs/timeline.md）からは id で参照する。格付け（grade）の定義の正は README.md の「信頼性の格付け」。各エントリは実在を確認できたものだけを入れる。",
+ "sources": [
+  {
+   "grade": 1,
+   "id": "karpathy-ai",
+   "note": "本人の公式サイト。経歴（OpenAI 創設メンバー 2015-2017、Tesla Director of AI 2017-2022、Stanford CS231n 創設、PhD は Fei-Fei Li の下）を本人の記述で確認（2026-11-04）。冒頭の現職欄は 2024- の Eureka Labs と 2023-2024 の OpenAI 復帰（midtraining と合成データの新チーム）を示す。YouTube・GitHub へのリンクを本人が張っている。",
+   "title": "Andrej Karpathy 公式サイト",
+   "type": "本人の公式サイト",
+   "url": "https://karpathy.ai/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-karpathy",
+   "note": "本人の一次発信の中心。実在は本人の GitHub プロフィールの blog 欄（https://twitter.com/karpathy）と公式サイト経由で確認。プロフィール自体の直接確認（投稿数・自己紹介の現況）は未ログイン経路では到達できず、次チャンク以降でログイン済みブラウザにより確認する。遡行範囲は当面 2026 年分のみ（ユーザー決定 2026-11-04）。",
+   "title": "Andrej Karpathy（@karpathy）X プロフィール",
+   "type": "本人のX",
+   "url": "https://x.com/karpathy",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy",
+   "note": "GitHub API で実在確認（login: karpathy、表示名 Andrej、bio: 'I like to train Deep Neural Nets on large datasets.'、公開リポジトリ 63 件、フォロワー 230,132、アカウント作成 2010-04-10、いずれも 2026-11-04 時点）。活動の裏付けの取得先としても使う。",
+   "title": "karpathy（Andrej）GitHub プロフィール",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-micrograd",
+   "note": "2020-04-13 作成、スター 18,671（2026-11-04 時点）。小さな autograd エンジンと神経網ライブラリ。YouTube 講義（micrograd 回）の対応コード。",
+   "title": "karpathy/micrograd",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/micrograd",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-nanogpt",
+   "note": "2022-12-28 作成、スター 64,449（2026-11-04 時点）。中規模 GPT の訓練・微調整のための簡素で高速な実装。",
+   "title": "karpathy/nanoGPT",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/nanoGPT",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-llm-c",
+   "note": "2024-04-08 作成、スター 31,386（2026-11-04 時点）。素の C/CUDA による LLM 訓練。",
+   "title": "karpathy/llm.c",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/llm.c",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-nanochat",
+   "note": "2025-10-13 作成、スター 60,231（2026-11-04 時点）。説明文は 'The best ChatGPT that $100 can buy.'。Eureka Labs の LLM101n の到達点となるプロジェクトと本人が位置づけているかは未確認（oq-002）。",
+   "title": "karpathy/nanochat",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/nanochat",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-llm101n",
+   "note": "2024-05-27 作成、スター 37,481（2026-11-04 時点）。Eureka Labs の最初の製品とされる学部課程 LLM101n のリポジトリ。現況（アーカイブ状態か、教材がどこまで公開されているか）は oq-002。",
+   "title": "karpathy/LLM101n",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/LLM101n",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-nn-zero-to-hero",
+   "note": "2022-09-08 作成、スター 25,290（2026-11-04 時点）。YouTube 講義シリーズ『Neural Networks: Zero to Hero』の対応リポジトリ。",
+   "title": "karpathy/nn-zero-to-hero",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/nn-zero-to-hero",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-mingpt",
+   "note": "2020-08-17 作成、スター 24,995（2026-11-04 時点）。GPT 訓練コードの最小 PyTorch 再実装。nanoGPT の前身系統。",
+   "title": "karpathy/minGPT",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/minGPT",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-llama2-c",
+   "note": "2023-07-23 作成、スター 20,251（2026-11-04 時点）。Llama 2 の推論を素の C の単一ファイルで実装。",
+   "title": "karpathy/llama2.c",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/llama2.c",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-autoresearch",
+   "note": "2026-03-06 作成、スター 99,212（2026-11-04 時点）。説明文は 'AI agents running research on single-GPU nanochat training automatically'。2026 年の彼の AI エージェント活用の中心的な成果物とみられるが、本人の位置づけの一次確認は次チャンク以降。",
+   "title": "karpathy/autoresearch",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/autoresearch",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-llm-council",
+   "note": "2025-11-22 作成、スター 26,203（2026-11-04 時点）。複数の LLM が協議して回答する仕組み。",
+   "title": "karpathy/llm-council",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/llm-council",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-minbpe",
+   "note": "2024-02-16 作成、スター 11,009（2026-11-04 時点）。BPE トークナイザの最小実装。YouTube 講義（Tokenizer 回）の対応コード。",
+   "title": "karpathy/minbpe",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/minbpe",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-build-nanogpt",
+   "note": "2024-06-09 作成、スター 5,614（2026-11-04 時点）。nanoGPT を一から作る動画講義のコード。",
+   "title": "karpathy/build-nanogpt",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/build-nanogpt",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-karpathy-github-io",
+   "note": "本人のブログ（Jekyll）。2026-11-04 にトップの一覧で 23 件を確認（最古 2011-04-27『Lessons learned from manually classifying CIFAR-10』、最新 2026-02-12『microgpt』）。2018-01-20 の記事で Medium への移行を宣言しているが、2026 年にも新記事があり、移行は一方向ではなかった（oq-004）。代表記事に『A Recipe for Training Neural Networks』（2019-04-25）、『The Unreasonable Effectiveness of Recurrent Neural Networks』（2015-05-21）。",
+   "title": "karpathy.github.io — Andrej Karpathy blog",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-karpathy-bear",
+   "note": "本人の Bear blog。2026-11-04 に一覧で 13 件を確認（最古 2024-09-08『I love calculator』、最新 2026-10-31『HackerTube』）。代表記事に『2025 LLM Year in Review』（2025-12-19）、『Verifiability』（2025-11-17）、『Vibe coding MenuGen』（2025-04-27）。",
+   "title": "karpathy.bearblog.dev — Blog",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/blog/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-karpathy",
+   "note": "本人の Medium。2026-11-04 にプロフィールで少なくとも 8 件を確認（最新表示は 2017-11-11『Software 2.0』、他に『Yes you should understand backprop』等）。一覧の全件数は未確認（oq-006）。Software 2.0 の原典。",
+   "title": "Andrej Karpathy – Medium",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "youtube-karpathy",
+   "note": "本人チャンネル（チャンネル ID UCXUPKJO5MZQN11PqgIvyuvQ）。2026-11-04 に公式 RSS フィードで直近 15 件を確認（最新は 2025-02-27『Deep Dive into LLMs like ChatGPT』と『How I use LLMs』を含む。RSS の公開日表記には乱れがあり個別の日付は各動画ページで確認する）。全件数は一次経路では未確認（oq-005。第三者集計では 17 件とされる）。",
+   "title": "Andrej Karpathy - YouTube",
+   "type": "本人のYouTube",
+   "url": "https://www.youtube.com/@AndrejKarpathy",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "eurekalabs-site",
+   "note": "Eureka Labs 公式サイト。2026-11-04 に設立発表（2024-07-16 付、AI ネイティブな学校、最初の製品は LLM101n、教師＋AI 指導助手の共生）を公式文面で確認。X（@EurekaLabsAI）と GitHub 組織へのリンクを公式に張っている。サイトの現在の姿が 2024 年の発表のままかは未確認（oq-002）。",
+   "title": "Eureka Labs 公式サイト",
+   "type": "本人の会社（公式サイト）",
+   "url": "https://eurekalabs.ai/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-eurekalabsai",
+   "note": "Eureka Labs の公式 GitHub 組織。GitHub API で実在確認（作成 2024-07-08、公開リポジトリ 0 件、2026-11-04 時点）。教材の公開は本人の個人アカウント側（LLM101n 等）で行われている。",
+   "title": "EurekaLabsAI GitHub 組織",
+   "type": "本人の会社のGitHub",
+   "url": "https://github.com/EurekaLabsAI",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "wikipedia-karpathy",
+   "note": "人物データベースとしての手がかり。経歴の日付や外部リンクの突き合わせにのみ使い、主張の単独根拠にしない。2026 年の Anthropic 移籍とする記述もここを含む第三者側に現れるが、一次情報では未確認（oq-001）。",
+   "title": "Andrej Karpathy - Wikipedia（英語版）",
+   "type": "第三者（人物データベース）",
+   "url": "https://en.wikipedia.org/wiki/Andrej_Karpathy",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "developereducators-karpathy-channel",
+   "note": "YouTube チャンネルの第三者集計（2026-11 時点で動画 17 件・登録者約 170 万と記載）。本人のチャンネルの全件数の手がかりとしてのみ使い、件数の確定は一次経路で行う（oq-005）。",
+   "title": "Andrej Karpathy チャンネル集計 - Developer Educators",
+   "type": "第三者（集計サイト）",
+   "url": "https://developereducators.com/channel/andrejkarpathy/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-cifar10",
+   "note": "2011-04-27。CIFAR-10 を自ら分類し人間の精度は約94%（400画像）と実測した初期記事。2026-11-04 精読。",
+   "title": "Lessons learned from manually classifying CIFAR-10",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2011/04/27/manually-classifying-cifar10/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-state-of-cv",
+   "note": "2012-10-22。場面理解に要る知識の多さを挙げ、CV と AI は『really, really far away』とした初期の見立て。2026-11-04 精読。",
+   "title": "The state of Computer Vision and AI: we are really, really far away.",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2012/10/22/state-of-computer-vision/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-feature-learning",
+   "note": "2014-07-03。教師なし特徴学習への懐疑と、大規模教師あり学習への転回を綴った自伝的記事。2026-11-04 精読。",
+   "title": "Feature Learning Escapades",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2014/07/03/feature-learning-escapades/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-competing-convnet",
+   "note": "2014-09-02。ILSVRC 2014 で人間の誤り率5.1%（GoogLeNet 6.8%）を自ら計測した記録。2026-11-04 精読。",
+   "title": "What I learned from competing against a ConvNet on ImageNet",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-rnn-effectiveness",
+   "note": "2015-05-21。文字レベル言語モデル（char-rnn）の生成例で RNN の力を示した代表記事。コード（char-rnn）へのリンクを含む。2026-11-04 精読。",
+   "title": "The Unreasonable Effectiveness of Recurrent Neural Networks",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2015/05/21/rnn-effectiveness/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-selfie",
+   "note": "2015-10-25。200万枚の selfie で ConvNet を訓練し『良い selfie』の特徴を分析した実験記事。検証精度60%。2026-11-04 精読。",
+   "title": "What a Deep Neural Network thinks about your #selfie",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2015/10/25/selfie/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-cognitive-discontinuity",
+   "note": "2015-11-14。教師あり学習のスケーリングを外挿した近未来の短編小説（フィクション）。2026-11-04 精読。",
+   "title": "Short Story on AI: A Cognitive Discontinuity.",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2015/11/14/ai/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-rl-pong",
+   "note": "2016-05-31。方策勾配を Pong で解説。AI の進歩の主因はアルゴリズムより計算・データ・基盤とした見立てを含む。2026-11-04 精読。",
+   "title": "Deep Reinforcement Learning: Pong from Pixels",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2016/05/31/rl/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-phd-guide",
+   "note": "2016-09-07。PhD の内在的価値と研究生活の指針を述べた長文ガイド。2026-11-04 精読。",
+   "title": "A Survival Guide to a PhD",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2016/09/07/phd/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-medium-notice",
+   "note": "2018-01-20。Medium への移行宣言（短〜中編は Medium、長編は戻る可能性）。oq-004 の根拠。2026-11-04 精読。",
+   "title": "(started posting on Medium instead)",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2018/01/20/medium/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-recipe",
+   "note": "2019-04-25。神経網訓練の工程論（データと一体になる、単純から複雑へ、検証を積む）。backprop は leaky abstraction という Medium 記事への参照を含む。2026-11-04 精読。",
+   "title": "A Recipe for Training Neural Networks",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2019/04/25/recipe/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-forward-pass",
+   "note": "2021-03-27。GPT-3 級モデルの forward pass 内の意識を一人称で描く短編（フィクション）。2026-11-04 精読。",
+   "title": "Short Story on AI: Forward Pass",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2021/03/27/forward-pass/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-lecun1989",
+   "note": "2022-03-14。LeCun 1989 の再現実験。現代の工夫で誤りを約60%削減、訓練は約3,000倍高速化と実測。2026-11-04 精読。",
+   "title": "Deep Neural Nets: 33 years ago and 33 years from now",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2022/03/14/lecun1989/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-ghio-microgpt",
+   "note": "2026-02-12。依存なし純 Python 200行で GPT の訓練と推論を行う単一ファイルの解説。gist と karpathy.ai のページへのリンクを含む。2026-11-04 精読。",
+   "title": "microgpt",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.github.io/2026/02/12/microgpt/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-backprop",
+   "note": "2016-12-19。backprop は leaky abstraction であり理解が必要だとする教育論。2026-11-04 精読。",
+   "title": "Yes you should understand backprop",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-software-2-0",
+   "note": "2017-11-11。Software 2.0 の原典。データセットがソースコードで訓練がコンパイルだとする枠組み。2026-11-04 精読（2021-03-13 更新表記あり）。",
+   "title": "Software 2.0",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/software-2-0-a64152b37c35",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-calculator",
+   "note": "2024-09-08。電卓を自己完結・依存ゼロの技術の理想形とする技術哲学の記事。Bear blog の最古記事。2026-11-04 精読。",
+   "title": "I love calculator",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/i-love-calculator/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-append-review",
+   "note": "2025-03-19。単一の追記・見直しノート（Apple Notes）による記録法。2026-11-04 精読。",
+   "title": "The append-and-review note",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/the-append-and-review-note/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-power-to-people",
+   "note": "2025-04-07。LLM は技術普及の向きを反転させ個人に力を偏らせるという主張。2026-11-04 精読。",
+   "title": "Power to the people: How LLMs flip the script on technology diffusion",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/power-to-the-people/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-vibe-menugen",
+   "note": "2025-04-27。vibe coding で MenuGen を本番公開した作業記録。コードは Cursor+Claude が100%書き、本番化の摩擦（デプロイ・認証・決済）はブラウザ側の手作業だったと記録。2026-11-04 精読。",
+   "title": "Vibe coding MenuGen",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/vibe-coding-menugen/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-animals-ghosts",
+   "note": "2025-10-01。LLM は動物ではなく幽霊（ghosts）を召喚するものだとする見立て。事前学習は『我々の出来の悪い進化』。Sutton の Dwarkesh 出演への応答。2026-11-04 精読。",
+   "title": "Animals vs Ghosts",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/animals-vs-ghosts/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-verifiability",
+   "note": "2025-11-17。検証可能性（resettable・efficient・rewardable）が AI の自動化の frontier を決めるという主張。Software 2.0 記事への自己参照を含む。2026-11-04 精読。",
+   "title": "Verifiability",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/verifiability/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-space-of-minds",
+   "note": "2025-11-29。動物知能と LLM 知能の最適化圧の違いを整理し、LLM を非動物知能との『first contact』とした記事。2026-11-04 精読。",
+   "title": "The space of minds",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/the-space-of-minds/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-auto-grade-hn",
+   "note": "2025-12-10。10年前の HN 議論を LLM に採点させる HN time capsule の記録。『future LLMs are watching』という自らの過去の投稿を引用。作業は Opus 4.5 で約3時間、930クエリ約58ドルと記録。2026-11-04 精読。",
+   "title": "Auto-grading decade-old Hacker News discussions with hindsight",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/auto-grade-hn/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-year-in-review-2025",
+   "note": "2025-12-19。2025年の paradigm changes として RLVR、ghosts/jagged intelligence、Cursor 型 LLM アプリ層、Claude Code、vibe coding（自ら造語と明記）、nano banana を列挙。2026-11-04 精読。",
+   "title": "2025 LLM Year in Review",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-sequoia-ascent-2026",
+   "note": "2026-04-30。Sequoia Ascent 2026 の fireside chat の要約と編集済み transcript を本人が掲載。ただし要約・transcript は LLM（Codex 5.5 と表記）生成で本人が『glaring mistakes は無い』と確認して掲載したものであり、本人の逐語発言そのものではない点に留保が要る。Software 3.0、agentic engineering と vibe coding の区別、2025年12月の agentic inflection を含む。2026-11-04 精読。",
+   "title": "Sequoia Ascent 2026 summary",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "blog-bear-hackertube",
+   "note": "2026-10-31。Claude Code（Mac デスクトップ版）と Opus 5.5（Medium effort を既定と表記）に HackerTube を作らせた記録。伝統的なエンジニアリングはもうしていないと明記。HN コメント約4万件から 6,454 本の動画、約2時間で構築と記録。モデル名表記（Opus 5.5 等）の一次裏付けは別途要確認。2026-11-04 精読。",
+   "title": "HackerTube",
+   "type": "本人のサイト・ブログ",
+   "url": "https://karpathy.bearblog.dev/hacker-tube/",
+   "verified_on": "2026-11-04"
+  }
+ ]
+}

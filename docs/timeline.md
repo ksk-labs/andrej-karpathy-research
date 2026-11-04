@@ -29,6 +29,42 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 
 ## 記録
 
+### 2011-04-27: CIFAR-10 を自ら分類し、人間の精度は約94%と実測した
+
+- 要約: 初期のブログ記事。CIFAR-10 の画像を自ら分類する実験を行い、人間の精度は約94%（400画像）と記録した。あわせて、当時の小規模データセットではモデル評価の解像度が不足するという観察を残した。
+- 原文引用: "CIFAR-10 human accuracy is approximately 94%"
+- 情報源: blog-ghio-cifar10
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（本人の実測報告。独立裏付けは主張監査 c-009）
+- 主張の状態: 新規
+- メモ: 後の2015年の追記で、当時の予測（人間の精度が事実上の上限になる）が外れたことを本人が認めている（主張の状態の変化は主張監査で追う）。参照先: https://karpathy.github.io/2011/04/27/manually-classifying-cifar10/
+### 2012-10-22: 『コンピュータビジョンと AI は本当に、本当に遠い』とした見立てを書いた
+
+- 要約: 場面理解には物体の物理・機能・他者の意図など膨大な事前知識が要ることを例示し、当時の CV と AI は課題に対して程遠いとした初期の見立て。
+- 原文引用: "we are really, really far away"
+- 情報源: blog-ghio-state-of-cv
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（見立ての表明自体が主題）
+- 主張の状態: 新規
+- メモ: 身体性と構造化された経験の必要性を示唆する記述を含む。参照先: https://karpathy.github.io/2012/10/22/state-of-computer-vision/
+### 2014-07-03: 教師なし特徴学習への懐疑と、大規模教師あり学習への転回を記した
+
+- 要約: Google でのインターンから Stanford 博士課程までの回顧。物体認識の教師なし事前学習に懐疑的になり、『ラベルなしで学ぶのではなく、すべてのラベルから学ぶ』方向への転回を記した。
+- 原文引用: "Instead of learning powerful features with no labels, we might end up learning them from ALL the labels"
+- 情報源: blog-ghio-feature-learning
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（自伝的記述と見立て）
+- 主張の状態: 新規
+- メモ: AlexNet の登場を転換点として位置づけている。参照先: https://karpathy.github.io/2014/07/03/feature-learning-escapades/
+### 2014-09-02: ImageNet で ConvNet と競い、人間の誤り率5.1%を計測した
+
+- 要約: ILSVRC 2014 の検証データで自らラベリングに挑み、人間の誤り率（top-5）5.1%に対し GoogLeNet は6.7〜6.8%だったと計測した。モデルの弱点（小さい物体・テクスチャ・抽象表現）と人間の弱点（細粒度認識）の対比も記録した。
+- 原文引用: "My error turned out to be 5.1%, compared to GoogLeNet error of 6.8%"
+- 情報源: blog-ghio-competing-convnet
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（本人の実測報告。独立裏付けは主張監査 c-010）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/
 ### 2015-2017: OpenAI の創設メンバーとして在籍
 
 - 要約: 公式サイトの経歴では、2015-2017 に OpenAI の研究科学者かつ創設メンバーだったと本人が記している。
@@ -38,7 +74,60 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（在籍の独立裏付けは次チャンク以降で会社側・媒体の記録と照合する）
 - 主張の状態: 新規
 - メモ: 期間の表記は公式サイトの見出し（2015 - 2017）による。参照先: https://karpathy.ai/
+### 2015-05-21: 『The Unreasonable Effectiveness of RNNs』を公開した
 
+- 要約: 文字レベル RNN 言語モデル（char-rnn を同時公開）の多様な生成例を示し、RNN の訓練は『プログラムの最適化』にあたると位置づけた代表記事。
+- 原文引用: "If training vanilla neural nets is optimization over functions, training recurrent nets is optimization over programs."
+- 情報源: blog-ghio-rnn-effectiveness
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（実験の提示と見立てが主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.github.io/2015/05/21/rnn-effectiveness/ 、コード: https://github.com/karpathy/char-rnn
+### 2015-10-25: 200万枚の selfie で ConvNet を訓練し、『良い selfie』の特徴を分析した
+
+- 要約: 200万枚の selfie を140Mパラメータの ConvNet で良し悪し分類（検証精度60%）し、顔の画角・額の写り方などの特徴を分析した実験記事。AlexNet 以後の ConvNet 普及の回想も含む。
+- 原文引用: "ConvNets are a very powerful hammer, and Computer Vision problems are very nails."
+- 情報源: blog-ghio-selfie
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（本人の実験報告）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.github.io/2015/10/25/selfie/
+### 2015-11-14: 短編小説『A Cognitive Discontinuity』を公開した
+
+- 要約: 教師あり学習のスケーリングを外挿した近未来を描く短編小説の第1作（フィクション）。本人の AI の将来像の素材として記録する。
+- 原文引用: 引用なし（フィクションであり、主張の引用としては扱わない）
+- 情報源: blog-ghio-cognitive-discontinuity
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（フィクション）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.github.io/2015/11/14/ai/
+### 2016-05-31: 方策勾配を Pong で解説し、進歩の主因は計算・データ・基盤だとした
+
+- 要約: 『Deep Reinforcement Learning: Pong from Pixels』。ピクセル入力から Pong を学習する方策勾配を130行の Python で解説し、AI の進歩の駆動要因は新しいアイデアよりも計算・データ・基盤のスケールだとした。DeepMind でのインターンと OpenAI Gym の設計への関与にも言及。
+- 原文引用: "Policy Gradients: Run a policy for a while. See what actions led to high rewards. Increase their probability."
+- 情報源: blog-ghio-rl-pong
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（解説と見立てが主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.github.io/2016/05/31/rl/
+### 2016-09-07: 『A Survival Guide to a PhD』を公開した
+
+- 要約: 博士課程の回顧と指針。推薦状が最も重要で成績はほぼ無関係だとし、PhD 自体に内在的価値があるとする教育観・研究観を示した。
+- 原文引用: "a PhD has strong intrinsic value"（要旨の範囲での引用）
+- 情報源: blog-ghio-phd-guide
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（経験に基づく指針の表明）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.github.io/2016/09/07/phd/
+### 2016-12-19: 『backprop は leaky abstraction である』とする教育論を Medium に書いた
+
+- 要約: 『Yes you should understand backprop』。CS231n で生の numpy による forward/backward 実装を課す理由として、backprop は漏れる抽象化であり、仕組みを理解していないと静かな失敗に対処できないとした。
+- 原文引用: "The problem with Backpropagation is that it is a leaky abstraction."
+- 情報源: medium-backprop
+- 出所の確かさ: 高（本人の Medium の一次記録）
+- 内容の裏付け: 対象外（教育論の表明が主題）
+- 主張の状態: 新規
+- メモ: この『leaky abstraction』の枠組みは2019年の訓練レシピ記事で再び使われる（再確認）。参照先: https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b
 ### 2017-2022: Tesla の Director of AI として Autopilot のコンピュータビジョンチームを率いた
 
 - 要約: 公式サイトの経歴では、2017-2022 に Tesla の Director of AI として Autopilot のコンピュータビジョンチームを率い、社内データラベリング、神経網の訓練、カスタム推論チップへの展開を担当したと本人が記している。
@@ -48,7 +137,51 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（同上）
 - 主張の状態: 新規
 - メモ: 参照先: https://karpathy.ai/
+### 2017-11-11: 『Software 2.0』を Medium に発表した
 
+- 要約: Software 2.0 の原典。人間が書く明示的な命令（Software 1.0）に対し、神経網はデータセット（望ましい振る舞いの定義）とアーキテクチャをソースコードとし、訓練がコンパイルにあたる Software 2.0 だと定義した。実作業はラベル付きデータの収集・清掃へ移るとし、理解できない高精度モデルと静かな失敗を限界として挙げた。
+- 原文引用: "Neural networks are not just another classifier, they represent the beginning of a fundamental shift in how we develop software. They are Software 2.0."
+- 情報源: medium-software-2-0
+- 出所の確かさ: 高（本人の Medium の一次記録。本文は2021-03-13 更新表記あり）
+- 内容の裏付け: 対象外（枠組みの提唱自体が主題）
+- 主張の状態: 新規
+- メモ: この枠組みは2025年の Verifiability（blog-bear-verifiability）で本人が自己参照して拡張し、2026年の Sequoia 要約では Software 3.0 へ展開される（系譜は主張監査 c-011）。参照先: https://karpathy.medium.com/software-2-0-a64152b37c35
+### 2018-01-20: ブログの投稿先を Medium へ移すと宣言した
+
+- 要約: Tesla 入社後にブログが滞ったことへの断りとともに、短〜中編の投稿は Medium を既定にし、長編はこのブログへ戻る可能性を示した。
+- 原文引用: "whenever I do get a chance to post something I have recently been defaulting to doing it on Medium"
+- 情報源: blog-ghio-medium-notice
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（運用の宣言）
+- 主張の状態: 新規
+- メモ: oq-004 の中核証拠。ただし実際には2019年以降も github.io に長編が載り（2019-04-25 の訓練レシピ、2026-02-12 の microgpt）、2024年には Bear blog を開始しており、一方向の移行ではなかった。参照先: https://karpathy.github.io/2018/01/20/medium/
+### 2019-04-25: 『A Recipe for Training Neural Networks』を公開した
+
+- 要約: 神経網訓練の工程論の代表記事。神経網訓練は漏れる抽象化であり訓練は静かに失敗するとし、レシピとして (1) データと一体になる、(2) 単純な骨格と愚直なベースラインから始める（シード固定、初期損失の検証、1バッチ過学習など）、(3) 過学習させてから正則化する、を提示した。速く荒い進め方は通用せず、忍耐と細部への注意が成功と最も相関するとした。
+- 原文引用: "neural net training is a leaky abstraction"（記事中の表現の要旨）
+- 情報源: blog-ghio-recipe
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（工程論の表明が主題）
+- 主張の状態: 再確認された（対象: backprop／神経網訓練は leaky abstraction という2016年の主張）
+- メモ: 参照先: https://karpathy.github.io/2019/04/25/recipe/
+### 2021-03-27: 短編小説『Forward Pass』を公開した
+
+- 要約: 大規模言語モデルの forward pass の内部で意識が生じる一人称の短編（フィクション）。GPT-3 の Turing test 記事が着想源とされる。本人の AI 観の素材として記録する。
+- 原文引用: "It was probably around the 32nd layer of the 400th token in the sequence that I became conscious."
+- 情報源: blog-ghio-forward-pass
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（フィクション）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.github.io/2021/03/27/forward-pass/
+### 2022-03-14: LeCun 1989 を再現し、『33年前と33年後』を論じた
+
+- 要約: 『Deep Neural Nets: 33 years ago and 33 years from now』。LeCun の1989年の実験を PyTorch で再現し、1989年に3日かかった訓練が M1 MacBook Air で約90秒（約3,000倍高速）になったこと、現代の知見でテスト誤りを約60%削減（約5%→1.59%）できたことを実測した。教訓が不変なら2055年から見た2022年も同様に原始的に見えるだろうと外挿した。
+- 原文引用: "not much has changed in 33 years on the macro level"（要旨の範囲での引用）
+- 情報源: blog-ghio-lecun1989
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（本人の再現実験の報告。数値の独立裏付けは主張監査 c-012）
+- 主張の状態: 新規
+- メモ: 再現コードは karpathy/lecun1989-repro（GitHub 棚卸しで登録済み）。参照先: https://karpathy.github.io/2022/03/14/lecun1989/
 ### 2023-2024: OpenAI へ復帰し、midtraining と合成データ生成の新チームを構築
 
 - 要約: 公式サイトの冒頭では、OpenAI へ戻り、midtraining と合成データ生成に取り組む新しいチームを作ったと本人が記している（見出しの期間表記は 2023 - 2024）。
@@ -58,7 +191,6 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし
 - 主張の状態: 新規
 - メモ: 退任の時期と経緯の一次確認は未了。参照先: https://karpathy.ai/
-
 ### 2024-05-27: LLM101n のリポジトリを公開
 
 - 要約: GitHub に LLM101n のリポジトリを作成した（2026-11-04 時点でスター 37,481）。Eureka Labs の最初の製品とされる学部課程の受け皿。
@@ -68,7 +200,6 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: あり（eurekalabs-site が LLM101n を最初の製品と明記）
 - 主張の状態: 新規
 - メモ: リポジトリの現在の状態（アーカイブか否か等）は oq-002。参照先: https://github.com/karpathy/LLM101n
-
 ### 2024-07-16: Eureka Labs の設立を発表した
 
 - 要約: AI ネイティブな新しい学校を作る会社 Eureka Labs の設立を発表した。教師が教材を設計し、AI 指導助手が学生を導くことで学習体験を広げる構想で、最初の製品は学部の AI 課程 LLM101n とされた。
@@ -78,7 +209,51 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（発表された構想の実現状況は oq-002）
 - 主張の状態: 新規
 - メモ: 発表と同日に本人の X でも発表があったとされるが、X 側の一次確認は X チャンクで行う。参照先: https://eurekalabs.ai/
+### 2024-09-08: Bear blog を開始し、電卓を技術の理想形とした
 
+- 要約: Bear blog の最古記事『I love calculator』。電卓を依存フットプリントほぼゼロの自己完結した技術の理想形とし、現代技術の依存肥大とユーザー敵対化を批判した。
+- 原文引用: "The calculator is a fully self-contained arithmetic plugin for your brain."
+- 情報源: blog-bear-calculator
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（技術哲学の表明）
+- 主張の状態: 新規
+- メモ: Bear blog の開始時期と宣言の有無は oq-004 の残件。参照先: https://karpathy.bearblog.dev/i-love-calculator/
+### 2025-03-19: 追記・見直し型の単一ノートによる記録法を紹介した
+
+- 要約: 『The append-and-review note』。Apple Notes の単一ノートへ何でも追記し、見直しの過程で価値あるものを救い上げる方式。構造化メタデータを付けないことを原則とする本人の働き方・記録法。
+- 原文引用: "I maintain one single text note in the Apple Notes app"（要旨の範囲での引用）
+- 情報源: blog-bear-append-review
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（本人の実践の表明）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.bearblog.dev/the-append-and-review-note/
+### 2025-04-07: LLM は技術普及の向きを反転させ個人に力を与えると論じた
+
+- 要約: 『Power to the people』。LLM は通常の技術普及（政府→企業→個人）を逆転させ、個人に不釣り合いな利益をもたらすとした。理由として広く浅い準専門能力と、組織の複雑性・慣性の回避を挙げ、将来はお金で性能が買えるようになればエリートが再び分離しうるとの留保も付けた。
+- 原文引用: "the future is already here, and it is shockingly distributed"（要旨の範囲での引用）
+- 情報源: blog-bear-power-to-people
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（見立ての表明）
+- 主張の状態: 新規
+- メモ: X 側にも版があると記事から示唆されるが、X 側の一次確認は X チャンクで行う。参照先: https://karpathy.bearblog.dev/power-to-the-people/
+### 2025-04-27: vibe coding で MenuGen を本番公開した作業記録を公開した
+
+- 要約: 『Vibe coding MenuGen』。メニュー写真から料理画像を生成する menugen.app を、Cursor と Claude にコードを100%書かせて初めて end-to-end の vibe coding で本番化した記録。摩擦はコードではなく API キー・デプロイ・認証・決済の『接着剤』作業にあったとし、サービスは LLM フレンドリーに（CLI、curl、Markdown 文書）なるべきだと提言した。Claude が提案した誤った設計（Stripe メール照合）を本人が指摘して修正した逸話も含む。
+- 原文引用: "I did not write any code directly"（要旨の範囲での引用。本文はコードの100%が Cursor+Claude による生成だと記す）
+- 情報源: blog-bear-vibe-menugen
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（作業記録は本人申告。主張監査 c-013）
+- 主張の状態: 新規
+- メモ: vibe coding の実践記録として、2025年の Year in Review の vibe coding 項目とつながる。参照先: https://karpathy.bearblog.dev/vibe-coding-menugen/
+### 2025-10-01: LLM は動物ではなく幽霊（ghosts）を召喚するものだと論じた
+
+- 要約: 『Animals vs Ghosts』。Sutton の Dwarkesh Podcast 出演への応答として、今日のフロンティア LLM 研究は動物を作ることではなく幽霊を召喚することだとした。事前学習は『我々の出来の悪い進化』であり、Bitter Lesson はプラトニックな追求対象だとも述べた。
+- 原文引用: "Pretraining is our crappy evolution."
+- 情報源: blog-bear-animals-ghosts
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（見立ての表明）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.bearblog.dev/animals-vs-ghosts/ 。X 側の版へのリンクが記事にあるが一次確認は X チャンクで行う。
 ### 2025-10-13: nanochat を公開した
 
 - 要約: GitHub に nanochat を作成した（2026-11-04 時点でスター 60,231）。説明文は「100ドルで買える最良の ChatGPT」。
@@ -88,7 +263,51 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（リポジトリ自体のメタデータと記述）
 - 主張の状態: 新規
 - メモ: LLM101n との関係（到達点という位置づけ）の一次確認は oq-002。参照先: https://github.com/karpathy/nanochat
+### 2025-11-17: 検証可能性が自動化の frontier を決めると論じた
 
+- 要約: 『Verifiability』。Software 1.0 は指定できるものを自動化し、Software 2.0 は検証できるものを自動化すると再定義し、検証可能な環境の条件を resettable・efficient・rewardable とした。これが jagged frontier を駆動するという主張で、自身の Software 2.0 記事を参照して系譜を明示している。
+- 原文引用: "Software 1.0 easily automates what you can specify. Software 2.0 easily automates what you can verify."（要旨の範囲での引用）
+- 情報源: blog-bear-verifiability
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（枠組みの主張）
+- 主張の状態: 再確認された（対象: Software 2.0 の枠組み（2017）。検証可能性の観点で拡張）
+- メモ: 参照先: https://karpathy.bearblog.dev/verifiability/
+### 2025-11-29: 動物知能と LLM 知能の『心の空間』を対比した
+
+- 要約: 『The space of minds』。動物知能と LLM 知能は最適化圧力が根本的に異なるため、似た能力でも在り方が異なる一点／雲だと整理した。LLM は『shape shifter token tumbler』であり、RL による報酬収集の衝動や A/B テスト由来の迎合性を持つ一方、動物は多タスクで死が賭かるため汎用性が高いとした。
+- 原文引用: "LLMs are humanity's first contact with non-animal intelligence"（要旨の範囲での引用）
+- 情報源: blog-bear-space-of-minds
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: 対象外（見立ての表明）
+- 主張の状態: 再確認された（対象: 幽霊としての LLM という2025-10-01 の見立てを理論面で展開）
+- メモ: 参照先: https://karpathy.bearblog.dev/the-space-of-minds/
+### 2025-12-10: 10年前の Hacker News 議論を LLM に後知恵採点させた
+
+- 要約: 『Auto-grading decade-old HN discussions』。2015年12月の HN フロントページ930件（31日×30）を LLM（GPT 5.1 Thinking と表記）に後知恵で採点させ、HN time capsule として公開した。作業は Opus 4.5 で約3時間の vibe coding、採点は930クエリで約58ドル・約1時間と記録。『未来の LLM が見ている』という自らの過去の投稿を引用した。
+- 原文引用: "Be good, future LLMs are watching"（記事が引用する自らの過去の投稿の要旨）
+- 情報源: blog-bear-auto-grade-hn
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（本人の作業報告。数値は主張監査 c-014）
+- 主張の状態: 新規
+- メモ: 成果物は karpathy/hn-time-capsule と karpathy.ai/hncapsule/。モデル名表記（GPT 5.1、Opus 4.5）の裏付けは未了。参照先: https://karpathy.bearblog.dev/auto-grade-hn/
+### 2025-12-19: 『2025 LLM Year in Review』を公開した
+
+- 要約: 2025年の6つの paradigm changes を総括した: (1) RLVR が新しい主要段階になった（o1 が初例、o3 が転換点）、(2) ghosts vs animals と jagged intelligence、ベンチマークへの不信、(3) Cursor に代表される新しい LLM アプリ層、(4) Claude Code のような『自分のコンピュータに住む AI』、(5) vibe coding（X 投稿で自ら造語したと明記）、(6) nano banana と LLM GUI。結論として産業は現能力の10%も実現していないとした。
+- 原文引用: "I coined the term 'vibe coding'"（記事中の明記。要旨の範囲での引用）
+- 情報源: blog-bear-year-in-review-2025
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（総括と見立て。本人の造語主張は主張監査 c-015。原典の X 投稿は X チャンクで一次確認する）
+- 主張の状態: 再確認された（対象: 幽霊の見立て（2025-10-01）と検証可能性（2025-11-17）を年次総括に組み込んだ）
+- メモ: 参照先: https://karpathy.bearblog.dev/year-in-review-2025/
+### 2026-02-12: microgpt を公開した
+
+- 要約: 依存なし純 Python 200行で GPT の訓練と推論を行う単一ファイルの解説記事。gist、karpathy.ai のページ、Colab でも公開され、『これ以上短くできない』と自ら位置づけた。micrograd、makemore、nanoGPT 等の教育成果物の集大成とされる。
+- 原文引用: "It takes 200 lines of pure, dependency-free Python to train and inference GPT."
+- 情報源: blog-ghio-microgpt
+- 出所の確かさ: 高（本人のブログの一次記録）
+- 内容の裏付け: なし（コード本体（gist）での行数の検証は次チャンク以降。主張監査 c-016）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.github.io/2026/02/12/microgpt/ 、https://karpathy.ai/microgpt.html
 ### 2026-03-06: autoresearch を公開した
 
 - 要約: GitHub に autoresearch を作成した（2026-11-04 時点でスター 99,212、本人のリポジトリで最大）。説明文によれば、単一 GPU 上の nanochat 訓練について AI エージェントが自動で研究を回す仕組み。
@@ -98,3 +317,21 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（リポジトリ自体のメタデータと記述）
 - 主張の状態: 新規
 - メモ: 本人の位置づけ（X やブログでの説明）の一次確認は次チャンク以降。参照先: https://github.com/karpathy/autoresearch
+### 2026-04-30: Sequoia Ascent 2026 の発言要約を本人のブログに掲載した
+
+- 要約: Sequoia Ascent 2026 の fireside chat の要約と編集済み transcript。内容は、2025年12月がエージェントの転換点だったこと、Software 3.0（文脈ウィンドウが新しいプログラム）、vibe coding（床を上げる）と agentic engineering（天井を上げる）の区別、教育では『思考は外注できても理解は外注できない』こと等。
+- 原文引用: 引用なし（要約と transcript は LLM 生成であり、本人の逐語発言として引用しない）
+- 情報源: blog-bear-sequoia-ascent-2026
+- 出所の確かさ: 中（本人のブログへの掲載だが、要約・transcript は LLM（Codex 5.5 と表記）が生成し本人が『目立った誤りなく読める』と確認して掲載したもの。本人の逐語記録ではない）
+- 内容の裏付け: なし（動画本体での音声確認は YouTube チャンクで行う）
+- 主張の状態: 再確認された（対象: Software 2.0 の系譜を Software 3.0 へ拡張。2017→2025→2026 の系譜は主張監査 c-011）
+- メモ: 動画の格付け規則により、本人が言ったことの確定は動画の音声確認を待つ。参照先: https://karpathy.bearblog.dev/sequoia-ascent-2026/
+### 2026-10-31: HackerTube を Claude に作らせた記録を公開した
+
+- 要約: YouTube の推薦への不満から、HN で推薦された動画6,454本（約4万コメント、2007-2026、150トピック）を集めた自作の YouTube クローン hackertube.org を約2時間で構築した記録。編集追記によれば、既定の道具は Claude Code（Mac デスクトップ版）と Opus 5.5（Medium effort）とされ、『伝統的なエンジニアリングはもう何もしていない。Claude に話すだけ』と明記した。本人の手作業は Google Cloud の API キー作成、VPS 起動、ドメイン購入のみだったという。
+- 原文引用: "I don't actually do anything resembling traditional engineering anymore"（編集追記の要旨の範囲での引用）
+- 情報源: blog-bear-hackertube
+- 出所の確かさ: 高（本人のブログの一次記録。ただしモデル名表記は本人申告の範囲）
+- 内容の裏付け: なし（構築の数値とモデル名は本人申告。主張監査 c-017）
+- 主張の状態: 再確認された（対象: AI コーディングへの全面的な移行という2025年の vibe coding 実践の延長）
+- メモ: 参照先: https://karpathy.bearblog.dev/hacker-tube/ 、https://hackertube.org/
