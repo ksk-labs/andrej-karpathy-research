@@ -643,7 +643,7 @@
   {
    "grade": 1,
    "id": "yt-how-i-use-llms",
-   "note": "2025-02-28（JST）公開。本人の LLM の使い方の実演・解説（約2時間11分）。彼の AI 活用法の一次資料。2026-11-04 の精査（第7チャンク）で、第三者の字幕由来書き起こし（usetranscribe-how-i-use-llms）と章立ての要約により、主要 LLM サービスの比較、tool use、thinking models の使い分け等の構成を確認した。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。",
+   "note": "2025-02-28（JST）公開。本人の LLM の使い方の実演・解説（約2時間11分）。彼の AI 活用法の一次資料。2026-11-04 の精査（第7チャンク）で第三者の字幕由来書き起こしと章立ての要約により構成を確認し、第8チャンクで書き起こし全文（usetranscribe の PDF、全40ページ）を通読して内容を精査した（時系列の要約を拡充）。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。",
    "title": "How I use LLMs",
    "type": "本人のYouTube動画",
    "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
@@ -670,7 +670,7 @@
   {
    "grade": 1,
    "id": "github-gist-microgpt",
-   "note": "microgpt のコード本体（gist）。2026-11-04 に raw を取得して実測: 200行（splitlines 基準、最終行に改行なし）、import は標準ライブラリ（os、math、random、urllib.request）のみで、依存なし純 Python という本人の主張と一致した。2026-11-04 の精査（第7チャンク）で gist のリビジョン履歴13件（2026-02-11〜02-16）を取得したが、各リビジョンの内容取得は GitHub API が 502 を返して失敗し、243行版の直接実測は未了（主張監査 c-036）。",
+   "note": "microgpt のコード本体（gist）。2026-11-04 に raw を取得して実測: 200行（splitlines 基準、最終行に改行なし）、import は標準ライブラリ（os、math、random、urllib.request）のみで、依存なし純 Python という本人の主張と一致した。2026-11-04 の精査（第8チャンク）で、GitHub の gist リビジョンページに記録された作成差分（@@ -0,0 +1,243 @@）により、初版ファイルが243行であったことを実測した（bot ヘルパー経由の gist API は 502 のままだったが、プラットフォームのリビジョン記録そのもので確認。主張監査 c-036 は解決）。",
    "title": "karpathy/microgpt (gist)",
    "type": "本人のGitHub（gist）",
    "url": "https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95",
@@ -1169,6 +1169,33 @@
    "title": "Simile bags $200M at $2B, five months after $100M Series A (TechFundingNews)",
    "type": "媒体記事（資金調達の報道）",
    "url": "https://techfundingnews.com/simile-bags-200m-at-2b-five-months-after-100m-series-a-to-predict-what-humans-will-do-before-ai-gets-it-wrong/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 2,
+   "id": "gizmodo-karpathy-leaves-openai-2024",
+   "note": "本人の退社（2024-02-13）を報じた Gizmodo の記事（2024-02-14）。本人を『a founding member of OpenAI』と記述し、退社を表明した本人の投稿を直接引用する。復帰は2023年2月だったことにも言及する。2026-11-04 の精査（第8チャンク）で記事本文を直接確認して登録し、主張監査 c-001（創設メンバー）と c-003（2023-2024 の OpenAI 復帰・退社）の裏付けに使った。退社の第一報は The Information で、OpenAI 広報（Kayla Wood）が複数媒体に退社と担当の引き継ぎを確認している。",
+   "title": "Founding OpenAI Member Andrej Karpathy Leaves Company (Gizmodo)",
+   "type": "媒体記事（本人発言の直接引用）",
+   "url": "https://gizmodo.com/founding-openai-member-andrej-karpathy-leaves-company-1851255288",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 2,
+   "id": "venturebeat-eureka-labs-launch-2024",
+   "note": "Eureka Labs の設立発表（2024-07-16）を同日に報じた VentureBeat の記事。本人の X での発表文とコメント（『proper, self-sustaining business』を目指す旨、最初の製品 LLM101n 等）を直接引用する。2026-11-04 の精査（第8チャンク）で記事本文を直接確認して登録し、主張監査 c-005 の裏付けに使った。",
+   "title": "Ex-OpenAI and Tesla engineer Andrej Karpathy announces AI-native school Eureka Labs (VentureBeat)",
+   "type": "媒体記事（本人発言の直接引用）",
+   "url": "https://venturebeat.com/ai/ex-openai-and-tesla-engineer-andrej-karpathy-announces-ai-native-school-eureka-labs",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "paper-cifar10-human-ho-phuoc-2018",
+   "note": "CIFAR-10 に対する人間の分類精度を独立に実測した研究（Tien Ho-Phuoc、arXiv:1811.07270）。被験者がテスト全10,000枚を分類し、平均精度は 93.91±1.52% だった。本人の約94%（2011年、400枚の自己実測）と整合する。格付けは定義上3（第三者の資料）とするが、内容は本人の要約ではなく実験データそのものであり、2026-11-04 の精査（第8チャンク）で主張監査 c-009 の独立裏付けとして使った（単独根拠にはしない）。",
+   "title": "CIFAR10 to Compare Visual Recognition Performance between Deep Neural Networks and Humans (Ho-Phuoc, arXiv:1811.07270)",
+   "type": "学術論文（第三者による実測）",
+   "url": "https://arxiv.org/abs/1811.07270",
    "verified_on": "2026-11-04"
   }
  ]

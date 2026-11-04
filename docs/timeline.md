@@ -69,9 +69,9 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 
 - 要約: 公式サイトの経歴では、2015-2017 に OpenAI の研究科学者かつ創設メンバーだったと本人が記している。
 - 原文引用: "I was a research scientist and a founding member at OpenAI."
-- 情報源: karpathy-ai
+- 情報源: karpathy-ai、gizmodo-karpathy-leaves-openai-2024
 - 出所の確かさ: 高（本人の公式サイトの経歴記述）
-- 内容の裏付け: なし（在籍の独立裏付けは次チャンク以降で会社側・媒体の記録と照合する）
+- 内容の裏付け: あり（創設メンバーであることは Gizmodo・VentureBeat 等の媒体が一貫して記述し、2017年に Tesla へ移籍した点も媒体の記述と整合する。2026-11-04 の精査（第8チャンク）で照合し、主張監査 c-001 を独立裏付けありへ更新）
 - 主張の状態: 新規
 - メモ: 期間の表記は公式サイトの見出し（2015 - 2017）による。参照先: https://karpathy.ai/
 ### 2015-05-21: 『The Unreasonable Effectiveness of RNNs』を公開した
@@ -268,13 +268,13 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=zjkBMFhNj_g
 ### 2023-2024: OpenAI へ復帰し、midtraining と合成データ生成の新チームを構築
 
-- 要約: 公式サイトの冒頭では、OpenAI へ戻り、midtraining と合成データ生成に取り組む新しいチームを作ったと本人が記している（見出しの期間表記は 2023 - 2024）。
+- 要約: 公式サイトの冒頭では、OpenAI へ戻り、midtraining と合成データ生成に取り組む新しいチームを作ったと本人が記している（見出しの期間表記は 2023 - 2024）。在籍の区切りは、復帰が2023-02-09 の本人の発表、退社が2024-02-13（翌日に本人が投稿で表明し、OpenAI 広報が媒体に確認）であることが媒体の記録で確定した。
 - 原文引用: "I came back to OpenAI where I built a new team working on midtraining and synthetic data generation."
-- 情報源: karpathy-ai
+- 情報源: karpathy-ai、gizmodo-karpathy-leaves-openai-2024
 - 出所の確かさ: 高（本人の公式サイトの記述）
-- 内容の裏付け: なし
+- 内容の裏付け: あり（在籍の区切りは媒体の直接引用と OpenAI 広報の確認で裏付け。チームの担当内容は公式サイトの記述。2026-11-04 の精査（第8チャンク）で照合し、主張監査 c-003 を独立裏付けありへ更新）
 - 主張の状態: 新規
-- メモ: 退任の時期と経緯の一次確認は未了。参照先: https://karpathy.ai/
+- メモ: 参照先: https://karpathy.ai/
 
 ### 2024-02-21: 『Let's build the GPT Tokenizer』講義と minbpe を公開した
 
@@ -317,9 +317,9 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 
 - 要約: AI ネイティブな新しい学校を作る会社 Eureka Labs の設立を発表した。教師が教材を設計し、AI 指導助手が学生を導くことで学習体験を広げる構想で、最初の製品は学部の AI 課程 LLM101n とされた。
 - 原文引用: "We are Eureka Labs and we are building a new kind of school that is AI native."
-- 情報源: eurekalabs-site
+- 情報源: eurekalabs-site、venturebeat-eureka-labs-launch-2024
 - 出所の確かさ: 高（公式サイトの発表文。日付は同ページの表記 July 16, 2024）
-- 内容の裏付け: なし（発表された構想の実現状況は oq-002）
+- 内容の裏付け: あり（発表の存在と事業としての意図は、VentureBeat が発表同日に本人の X での発表文とコメントを直接引用して報じたことで裏付け。2026-11-04 の精査（第8チャンク）で照合し、主張監査 c-005 を独立裏付けありへ更新。発表された構想の実現状況は oq-002）
 - 主張の状態: 新規
 - メモ: 発表と同日に本人の X でも発表があったとされるが、X 側の一次確認は X チャンクで行う。参照先: https://eurekalabs.ai/
 ### 2024-09-08: Bear blog を開始し、電卓を技術の理想形とした
@@ -343,13 +343,13 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=7xTGNNLPyMI
 ### 2025-02-28: 『How I use LLMs』を公開した
 
-- 要約: 本人の LLM の使い方を実演・解説した動画（約2時間11分）。『Deep Dive into LLMs』の続編の実用編であり、主要 LLM サービス（ChatGPT、Claude、Gemini、Grok 等）の比較、tool use、thinking models の使い分け等を本人がまとめて示した、彼の AI 活用の実践の一次資料として位置づける。
-- 原文引用: 引用なし（内容は第三者の字幕由来書き起こしで確認した範囲であり、公式字幕・音声の直接確認は未了のため逐語引用はしない）
+- 要約: 本人の LLM の使い方を実演・解説した動画（約2時間11分）。『Deep Dive into LLMs』の続編の実用編であり、彼の AI 活用の実践の一次資料。書き起こし全文の精読で確認した構成は次のとおり。(1) 心構え: 対話の実体はトークン列（context window）であり、モデルは事前学習で圧縮された「zip file」のような存在で知識には締切がある、という理解を前提に置く。(2) 知識系の質問の扱い: 頻出で新しくなく低リスクな情報はモデルに聞いてよいが一次情報で確かめる（カフェイン量、風邪薬の成分を箱で確認した例）。話題を変えたら新しいチャットを始める（context window は貴重な作業記憶）、使用中のモデルと料金 tier を常に意識する（本人は ChatGPT Pro 等の最上位 tier を複数契約し、複数モデルに同じ質問を投げる使い方を『LLM Council』と呼ぶ。旅行先の相談で Claude と Gemini の双方に聞いた例）。(3) thinking models: 強化学習で訓練された推論モデル（o1 Pro、DeepSeek R1 等）を使い分ける。勾配チェックのバグを GPT-4o が解けず o1 Pro と Claude 3.5 Sonnet が解いた例を引き、難しい数学・コードに限り使うとする。(4) tool use: インターネット検索（Perplexity を常用。Claude には当時検索が無かった等の各社の統合度の差を指摘）、Deep Research（ChatGPT・Perplexity・Grok の比較実演。『first draft』として扱い引用元を自分で確かめる。LLM 研究室の一覧表で xAI が欠落した失敗例も示す）、ファイル upload による論文・書籍の伴読（Evo 2 論文、『国富論』の章を貼って読む。『本を一人で読むな』）、Python interpreter と Advanced Data Analysis（計算を頭でやらせるなという原則と、暗黙の仮定・数値の hallucination を本人が指摘して訂正させる例）、Claude Artifacts（フラッシュカードのアプリ化。日常的には概念図の生成に使う）。(5) 仕事でのコーディング: Cursor と Composer（Claude 3.7 Sonnet）で三目並べを作る実演の中で、vibe coding を『自分が probably minted した名前』と述べる（主張監査 c-015 の傍証）。(6) マルチモーダル: 音声入力は全質問の約半分（モバイルでは約8割）で SuperWhisper を使う、Advanced Voice Mode のような音声ネイティブ処理との区別、NotebookLM のポッドキャスト生成（自身のポッドキャストを Spotify で公開）、画像はまずテキストへ書き起こさせてから質問する手順、血液検査結果の解釈、画像生成は YouTube のサムネイル等に使用。(7) 便利機能: ChatGPT の Memory、Custom Instructions（韓国語の敬語レベルの指定等）、韓国語学習用の Custom GPTs（few-shot の作例提示が精度を上げるという助言）。
+- 原文引用: 引用なし（内容は第三者の字幕由来書き起こしで確認した範囲であり、公式字幕・音声の直接確認は未了のため逐語引用はしない。書き起こしは自動字幕由来で固有名詞に誤りを含む）
 - 情報源: yt-how-i-use-llms、usetranscribe-how-i-use-llms
-- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認。内容の骨子は第三者の書き起こしによる確認であり、逐語の確かさは未確認）
+- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認。内容は第三者の書き起こしの全文精読による確認であり、逐語の確かさは未確認）
 - 内容の裏付け: 対象外（動画の公開自体が主題）
 - 主張の状態: 新規
-- メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=EWvNQjAaOHw
+- メモ: 台帳 data/videos-ledger.jsonl に記録。2026-11-04 の精査（第8チャンク）で書き起こし全文（全40ページ）を通読し、要約を骨子から全構成へ拡充した。公式字幕・音声の直接確認は未了。参照先: https://www.youtube.com/watch?v=EWvNQjAaOHw
 ### 2025-03-19: 追記・見直し型の単一ノートによる記録法を紹介した
 
 - 要約: 『The append-and-review note』。Apple Notes の単一ノートへ何でも追記し、見直しの過程で価値あるものを救い上げる方式。構造化メタデータを付けないことを原則とする本人の働き方・記録法。
