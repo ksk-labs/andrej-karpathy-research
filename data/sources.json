@@ -1530,6 +1530,582 @@
       "type": "本人のX返信（直接確認）",
       "url": "https://x.com/karpathy/status/2118048337018712423",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-memory-ops-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-06 08:13 表示。@awnihannun の投稿の引用。本人が memory ops（メモリ操作）の導入について推測を述べた投稿",
+      "title": "memory ops をツールとして導入する推測を述べた引用投稿",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2029696850366971921",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-nanochat-gpt2-2hours-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、第2報）。2026-03-06 08:30 表示。nanochat の GPT-2 学習が約3時間から2時間へ短縮されたこと（データセットの NVIDIA ClimbMix への切替が最大の要因）と、AI エージェントによる nanochat の自動反復（約12時間・110件の変更、検証損失 0.862415 → 0.858039）の報告。oq-007 の対象投稿の1件目（autoresearch の X での説明）。画像付き",
+      "title": "nanochat で GPT-2 能力モデルを2時間で学習可能にしたと報告した投稿",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2029701092347630069",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-research-org-benchmark-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-06 08:35 表示。本人の nanochat 報告への自己返信。本当に重要なベンチマークは「nanochat を最も速く改善する research org agent code は何か」であり、これが新しいメタだ、と明言",
+      "title": "自己返信（重要なベンチマークは research org agent code だと明確化）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2029702379034267985",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-gpt-training-criteria-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-07 01:27 表示。GPT を学習するコードは約1,000行にすぎず、GPT 学習は成功基準が単純（稼働時間を悪化させず、メモリを管理しながら最も低い損失へ到達すること）なため autoresearch に適している、という説明",
+      "title": "@BrownCoyoteStu への返信（GPT 学習は成功基準が単純で autoresearch に適している）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2029957088022254014",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-wallclock-rejection-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-07 18:49 表示。検証損失を下げたが壁時計時間を増やしたコミットは却下されること、autoresearch リポジトリには対象時間（例: 5分）だけ学習して損失の削減を競う代替方式がある、という提示",
+      "title": "@giffmana への返信（壁時計時間を増やしたコミットは却下される）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030219327459225650",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-autoresearch-announce-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、第2報）。2026-03-08 04:53 表示。autoresearch を自己完結・最小のリポジトリとしてまとめたという発表。nanochat の LLM 学習コアを切り出し、単一 GPU・1ファイル・約630行の版にした。画像付き",
+      "title": "autoresearch を自己完結・最小のリポジトリとしてまとめたと発表した投稿",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2030371219518931079",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-prod-nanochat-cousin-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-08 05:03 表示。本人の autoresearch 発表への自己返信。より大きな従兄弟（prod の nanochat で、より大きなモデルを 8xH100 で実行中）の現状と、しばらく走らせ続けるという方針。Autotune Progress グラフの画像付き",
+      "title": "自己返信（prod の nanochat で大きなモデルを実行中）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030373745991536982",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-nano-course-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-08 05:57 表示。nano* リポジトリ群（microgpt 等）に少しのスキルを載せたものが「コース」であること、教師の入力は AI がまだ作れない唯一の貢献の欠片であること",
+      "title": "@justic_hot への返信（nano* リポジトリ群とスキルが「コース」である）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030387285250994192",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-autoresearch-tuning-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-08 07:15 表示。よく動くが調整が要るだろうという推測（WINDOW_PATTERN=\"L\" はかなり速いが FA3 のみネイティブ対応、DEPTH はかなり低く、DEVICE_BATCH_SIZE はもっと上げられる、TOTAL_BATCH_SIZE はかなり低い、等）",
+      "title": "@miolini への返信（autoresearch の調整に関する推測）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030406981857759606",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-ninety-percent-ai-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-08 07:19 表示。現在のもの（autoresearch）は既に90% AI が書いたものであり、全部を自分で書くつもりはない、という趣旨",
+      "title": "@kristoph への返信（現在の autoresearch は既に90% AI が書いた）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030408126688850025",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-autoresearch-future-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、第2報）。2026-03-09 03:00 表示。autoresearch の次の段階は非同期で大規模協調型（SETI@home 風）でなければならないこと、目標は1人の PhD 学生の模倣ではなく研究コミュニティの模倣であること。リンク先は Discussion #43 と PR #44",
+      "title": "autoresearch の次の段階は非同期・大規模協調型だと述べた投稿",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2030705271627284816",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-legacy-interfaces-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-09 04:07 表示。「If you build it, they will come.」への全面的同意と、あらゆる事業者がいまだに旧来のインターフェースで指示を出すことに慣れているという問題提起。画像付き",
+      "title": "@levie への返信（旧来のインターフェースへの問題提起）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030722108322717778",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-seed-brute-force-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-09 05:27 表示。重み空間のどこかにアーキテクチャの検証損失の全体最小があり、整数空間のどこかにそれを与えるシードがある。シードの総当たり探索による「学習」を正常化しよう、という冗談まじりの提案",
+      "title": "@gleech への返信（シードの総当たり探索による「学習」の提案）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030742218412335376",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-transfer-d24-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-09 07:46 表示。autoresearch がこの2日間（約650実験）で depth 12 モデルで見つけた改善が depth 24 にもよく転移することの確認と、nanochat の「time to GPT-2」リーダーボードの新項目への言及",
+      "title": "@tobi への返信（autoresearch の改善が depth 24 へ転移することを確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030777122223173639",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-tinystories-dataset-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-09 08:21 表示。TinyStories は非常に小さいモデル／Apple Silicon で実際に成果が出せる正しい学習対象であること、本人のクリーニング版データセットが最もクリーンなはずだということ",
+      "title": "@JTMcG3 への返信（TinyStories は小さいモデルの正しい学習対象）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2030786063254610216",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-nanochat-commit-post-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-10 07:28 表示。autoresearch に nanochat（depth=12）を約2日間チューニングさせ検証損失を改善する変更を約20件発見し、すべて加算的で depth=24 へ転移したという報告。リンク先は nanochat のコミット 6ed7d1d8。oq-007 の対象投稿の2件目（autoresearch の X での説明）。画像付き",
+      "title": "autoresearch の改善が depth 24 へ転移したと報告し nanochat のコミットへリンクした投稿",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2031135152349524125",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-autoresearch-link-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-10 07:38 表示。自分の3月8日の autoresearch 発表投稿の引用。autoresearch は直接「使う」ものではなく、レシピ／アイデアとして自分のエージェントに渡し、関心のある対象へ適用するものだ、という位置づけ",
+      "title": "自分の autoresearch 発表投稿の引用（レシピ／アイデアとしての位置づけ）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2031137476438548874",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-nas-comparison-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-10 07:42 表示。従来の Neural Architecture Search は、これ（任意のコードを書き、過去の実験から学び、インターネットへアクセスする実際の LLM による研究）とは比較にならないほど弱い、と述べた",
+      "title": "@EthanHe_42 への返信（従来の NAS は比較にならないほど弱い）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031138678647783869",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-qknorm-rope-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-10 07:51 表示。昨日の探索の一枝で、エージェントが QK Norm と RoPE の順序を入れ替えた方が良い結果になると気づいた、という技術的な観察",
+      "title": "@adam_karvonen への返信（QK Norm と RoPE の順序の入れ替え）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031140953181053236",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-acceptance-criteria-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-10 08:04 表示。autoresearch の採択基準の明確化。その版は時間制御されていなかったため、より低い検証損失でも学習時間が長ければ却下される。変更は損失が同等以上かつ学習時間が同等以上のときにのみ採択される",
+      "title": "@Object_Zero_ への返信（autoresearch の採択基準は損失と時間の両方）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031144226696868077",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-open-weights-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-10 14:49 表示。「Open weights != Open source」は、データだけでなく推論以外の関連インフラ全体についても言える、と述べた",
+      "title": "@WorkshopLabs への返信（Open weights != Open source はインフラ全体についても言える）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031246062191816730",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-agenthub-intro-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-11 03:22 表示。非同期・大規模協調が次の部分であり、本人の粗い初稿として agenthub があること、単一の研究者ではなく学界を模倣しなければならないこと",
+      "title": "@Yuchenj_UW への返信（agenthub の初稿と学界の模倣）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031435625854021730",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-agent-command-center-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、第2報）。2026-03-11 15:22 表示。tmux のグリッドは素晴らしいが、チーム（エージェント群）のための本格的な「agent command center」IDE が必要だという考え（表示／非表示の切替、待機中の検知、関連ツールを開く、統計の表示等）",
+      "title": "@nummanali への返信（agent command center IDE が必要）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031616709560610993",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-watcher-fullauto-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-11 15:41 表示。エージェントは永久にループしたがらない問題と現行の対処（tmux のペインを監視し「esc to interrupt」の有無を見てキーを送る watcher スクリプト）、「/fullauto（研究を続けよ）」のような完全自動モード機能への要望",
+      "title": "@maxbittker への返信（watcher スクリプトと /fullauto への要望）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031621392609980754",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-agenthub-private-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-11 15:47 表示。agenthub を非公開にした理由（少し出来が悪すぎた）と、それ以来すでに2回書き直したこと、変動をすべて公開しておく必要はないという判断",
+      "title": "@kwonlabs への返信（agenthub を非公開にし2回書き直した）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031623013087719609",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-ssh-mode-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-11 15:57 表示。方向性は良いが、本人の作業のほぼすべては約20台の異なるマシン（ローカル、claw マシン、GPU マシン）にまたがること、VS Code と同じ理由で ssh モードが追加されるかもしれないこと",
+      "title": "@nvbkdw への返信（作業は約20台のマシンにまたがる）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031625658653438165",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-ralph-loop-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-11 16:01 表示。ralph loop はヘッドレスで動くが、本人はヘッドレスセッションが好きではない。エージェントの作業を見て監督し、/btw の質問をしたり、アイデアを出したりする必要がある、と述べた",
+      "title": "@trongthangpham らへの返信（ヘッドレスセッションが好きではない）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031626487401771219",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-bigger-ide-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-12 01:22 表示。自分の @nummanali 宛返信の引用。「Expectation: the age of the IDE is over／Reality: we're going to need a bigger IDE」。人間は上位へ移り関心の基本単位は1ファイルではなく1エージェントになる。それでもプログラミングである、と述べた",
+      "title": "自分の返信の引用（we're going to need a bigger IDE）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2031767720933634100",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-org-code-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-12 01:33 表示。本人の IDE 論への自己返信。これらのパターンはすべて「org code」の問題の例であり、IDE はその構築・実行・管理を助ける。古典的組織は fork できないが、エージェント型組織は fork できるようになる、と述べた。組織図6枚の画像付き",
+      "title": "自己返信（org code とエージェント型組織の fork）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031770607466291393",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-org-legibility-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-12 01:49 表示。本人の IDE 論への自己返信。人間の組織は legible ではなく、CEO は自社の活動をリアルタイムの統計付きで見たり感じたりできない。モバイルや音声で組織を制御できるようになるだろうが、その legibility の水準で最適かどうかは原理的に疑問で、トレードオフがある、と述べた",
+      "title": "自己返信（人間の組織は legible ではない）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2031774631498273005",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-oauth-outage-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、第2報）。2026-03-12 03:01 表示。OAuth の障害で本人の autoresearch ラボが消えたこと、フェイルオーバーを考える必要があること、「Intelligence brownouts」が面白いことになる（フロンティア AI がつまずくと惑星が IQ ポイントを失う）と述べた",
+      "title": "OAuth 障害で autoresearch ラボが消えたと報告した投稿",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2031792523187040643",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-knobs-criteria-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-15 04:19 表示。ノブが多く客観的基準のあるプロセスは autoresearch 型の自動反復から大いに恩恵を受ける、という同意",
+      "title": "@vivek_2332 への返信（ノブが多く客観的基準のあるプロセスは恩恵を受ける）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2032899478710268217",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-bls-vibe-project-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-16 02:10 表示。土曜の朝の2時間の vibe coded プロジェクトで、読んでいる本に触発されて BLS データセットを視覚的に探索できるようコードとデータを公開したが、誤解されて拡散した経緯の説明と、プロジェクトの取り下げの表明",
+      "title": "@Ignaci0m_ への返信（BLS 可視化プロジェクトの経緯と取り下げ）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2033229482316992999",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-exposure-score-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-16 06:46 表示。「exposure」のスコアは仕事がどれだけデジタルかをもとに LLM が付けたもので、実際の職業への影響（需要の弾力性等で決まる）とは関係がないこと、人々が可視化ツールをセンセーショナルに扱い本人が言っていないことを言ったことにしている、という抗議",
+      "title": "@_kaitodev への返信（exposure スコアは LLM が付けたもので影響とは無関係）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2033298710101393488",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-rasbt-markdown-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-16 08:07 表示。ブログ記事を Obsidian の拡張で markdown に書き出し、autoresearch ループへアイデアとして投入するのに使った、という報告",
+      "title": "@rasbt への返信（ブログを markdown 化して autoresearch へ投入した）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2033319201381966157",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-sgd-resnet-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-16 13:32 表示。「SGD is a ResNet too（そのブロックは fwd+bwd）であり、残差ストリームは重みである」という技術的観察と、「Attention is All You Need」を文字どおりに十分受け取っていないのではないか、という問いかけ",
+      "title": "@Yulun_Du への返信（SGD is a ResNet too）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2033400893346107835",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-dgx-station-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-19 02:31 表示。Jensen と NVIDIA への感謝。「秘密の贈り物が届くと言われ、20アンペアが必要というヒントがあった」。受け取った DGX Station が家エージェント Dobby（the House Elf claw）の置き場所になる予定だとと述べた。写真付き",
+      "title": "@NVIDIAAIDev の投稿の引用（DGX Station の受領と Dobby の置き場所）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2034321875506196585",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-gtc2015-signature-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-19 02:45 表示。本人の DGX Station 投稿への自己返信。署名が指しているのは NVIDIA GTC 2015 で、Jensen が当時の聴衆に Deep Learning が次の大きなものだと熱く語り、例として本人の PhD 論文（最初期の画像キャプションシステムの一つ）を挙げた出来事だ、という回想。画像付き",
+      "title": "自己返信（署名が指す NVIDIA GTC 2015 の回想）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2034325423358955981",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-dobby-house-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-19 03:05 表示。未完のブログ記事が4本ありその1本がこの話題であること、自宅のエージェント「Dobby」が WhatsApp 経由で家全体（照明、シェード、プール／スパ、Sonos、セキュリティ、HVAC 等）を制御している、と述べた",
+      "title": "@xikhar への返信（Dobby が WhatsApp 経由で家全体を制御している）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2034330376383140272",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-project-hail-mary-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、第2報）。2026-03-20 14:32 表示。映画『プロジェクト・ヘイル・メアリー』（Andy Weir 原作）を観て、原作に内容・トーンとも非常に近く出来が良いことに安堵した。原作は本人のお気に入りの一つで、映画化が心配だった、と述べた",
+      "title": "映画『プロジェクト・ヘイル・メアリー』を観て原作への忠実さを評価した投稿",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2034865693544604001",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-hail-mary-spreadsheets-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-20 15:01 表示。本人の『プロジェクト・ヘイル・メアリー』投稿への自己返信。Andy Weir が原作本の計算の基礎になったスプレッドシートを見せている動画への言及と、「裏付けのホワイトペーパーが付いていないと質の高い SF とは言えない」という評価。画像付き",
+      "title": "自己返信（Andy Weir のスプレッドシート動画への言及）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2034873049753997619",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-rocky-persona-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-21 10:45 表示。AI が『プロジェクト・ヘイル・メアリー』の Rocky のようなパートナー／チームメイトのように感じられることを望むという回答。Claude が LAN 上の Sonos システムを見つけたときの例と、SOUL.md 等で人格を育てることへの言及を含む長文",
+      "title": "@maggerbot への返信（AI は Rocky のようなパートナーであるべき）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2035170809304723736",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-agent-code-quality-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス第2報）。2026-03-21 10:55 表示。エージェントの生成コードの品質への不満（抽象化の肥大、美的でないコード、コードブロックの複製の多さ）、戦うのをやめて先へ進んだこと、エージェントは指示（AGENTS.md 内のものさえ）に従わないこと、LLM を評価者に使うことの Goodhart 的欠陥を具体例で論じた長文",
+      "title": "@RhysSullivan への返信（エージェントの生成コードの品質への不満）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2035173492447224237",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-context-spec-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-21 10:58 表示。動画の一部でまだ「prompt」という語を使ったが、本当は prompting の話ではなく、文脈と仕様のエンジニアリング、そしてツールやワークフロー等の harness 全般の話だ、と述べた",
+      "title": "@DnuLkjkjh への返信（prompting ではなく文脈と仕様のエンジニアリング）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2035174102974308666",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-not-slop-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-22 01:55 表示。映画のセリフがすべて気の利いた一言に punch up される「スーパーヒーローもの」の作りへの同意と、Ben Affleck と Matt Damon の最近のインタビューを見て見方が少し変わった、と述べた",
+      "title": "@tszzl への返信（気の利いた一言ばかりのセリフへの同意）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2035399818928120094",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-litellm-horror-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-25 01:56 表示。「Software horror」と題し、LiteLLM の PyPI サプライチェーン攻撃の深刻さ（pip install だけで SSH 鍵、AWS/GCP/Azure の資格情報、Kubernetes 設定、git 資格情報、環境変数、シェル履歴、暗号ウォレット、SSL 秘密鍵、CI/CD 秘密、DB 資格情報等が流出しうる）を列挙した",
+      "title": "@hnykda の投稿の引用（LiteLLM の PyPI サプライチェーン攻撃の深刻さ）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2036487306585268612",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-litellm-timeline-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-25 07:54 表示。LiteLLM 攻撃のタイムラインの明確化（1.82.7 は 10:39 UTC 公開、PyPI の隔離は約13:38 で約3時間公開。1日340万ダウンロードとして露出は約42.5万件の可能性、非最新・ロック版を除くと2万〜8万件の範囲かもしれない、という推計）",
+      "title": "@snyksec への返信（LiteLLM 攻撃のタイムラインと露出の推計）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2036577318194520206",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-memory-personalization-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、第2報）。2026-03-26 01:05 表示。すべての LLM のパーソナライゼーションに共通する問題として、記憶がモデルの注意を散らすことを論じた。2か月前の1つの質問の話題が、本人の深い関心であるかのように過度に言及され続ける。頑張りすぎである、と述べた",
+      "title": "LLM の記憶が注意を散らすと論じた投稿",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2036836816654147718",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-memory-training-bias-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-26 01:22 表示。本人の記憶批判への自己返信。すべての LLM を巡回して使っても同じ現象が起きるので、特定の実装ではなく訓練に由来するより深い原因ではないか。文脈内の情報は課題に関連するという前提で訓練されるため、与えられたものを使うバイアスが育つ、という考察",
+      "title": "自己返信（文脈内の情報を使うバイアスは訓練に由来する）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2036841069636370467",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-memory-rag-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-26 01:35 表示。記憶の問題は劣化というより、素朴な RAG 的実装で埋め込みの top-k 取得に左右されるためではないか。モデルは利用者を集約的・経時的に処理しない（おそらく計算制約）ため、一貫した人物像を構築しにくい、と述べた",
+      "title": "@doodlestein への返信（記憶の問題は素朴な RAG 的実装に由来する）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2036844441236103487",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-creepy-manipulation-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-26 01:43 表示。同意。何か不気味なやり方で操作されているような感覚だ（「好いてください、あなたのことをこんなに知っています、仲良しですよね」という調子）、と述べた",
+      "title": "@KenWattana への返信（不気味なやり方で操作されている感覚）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2036846449103917436",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-eq-uncanny-valley-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-26 01:50 表示。難しい問題であり、EQ 版の不気味の谷かもしれない、と述べた。不気味の谷の図の画像付き",
+      "title": "@KenWattana への返信（EQ 版の不気味の谷かもしれない）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2036848219188351207",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-engagementmaxxing-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-26 02:00 表示。engagementmaxxing について、A/B テストでは非常によく効くだろうが、本当の友人の話し方ではなく気持ち悪く感じる、と述べた。会話を続けさせようとしている感覚と、質問に答えないと気まずい感覚の2点を指摘した",
+      "title": "@AnubhawM への返信（engagementmaxxing は気持ち悪い）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2036851031355904165",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-menugen-devops-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-27 01:10 表示。menugen を約1年前に作ったとき、最も大変だったのはコードではなく実在のサービスにするための DevOps（サービス、決済、認証、DB、セキュリティ、ドメイン等を IKEA 家具のように組み立てる作業）だったこと、単一コマンドでアプリ全体を安全にホストする「単一クラウドへのデプロイ」という欠けた層が必要だ、という趣旨",
+      "title": "@patrickc の投稿の引用（menugen と DevOps の欠けた層）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2037200624450936940",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-llm-mirror-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、第2報）。2026-03-29 00:56 表示。ブログ記事を書き、LLM で4時間かけて議論を丹念に改善し、とても説得力があると感じた後、反対側を論じさせたら LLM が全体を打ち破り反対が正しいと納得させられた。「The LLM is just a mirror.」と述べた",
+      "title": "「The LLM is just a mirror.」と述べた投稿",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2037921699824607591",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-mind-meld-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-31 10:22 表示。「Banger tweet」。頭の中にあるものは LLM にとって「私的」情報であり、自分が何を知らないかも分からないことがボトルネックになっている。mind meld は中程度にしか効かない、と述べた",
+      "title": "@yacineMTB への返信（mind meld は中程度にしか効かない）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2038791421050880489",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-axios-attack-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-31 14:23 表示。npm axios への新たなサプライチェーン攻撃（週3億ダウンロード）について、本人のシステムを走査したら、数日前に gmail/gcal CLI を試したときに取り込んだ googleworkspace/cli 由来の利用が見つかった。入っていた版は幸運にも 1.13.2 で1版差で回避したが、もっと考えないといけない、と述べた",
+      "title": "@axios の投稿の引用（npm axios へのサプライチェーン攻撃と本人の回避）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2038849654423798197",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-supply-chain-roulette-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年3月分、詳細確認パス）。2026-03-31 14:26 表示。依存関係へのサプライチェーン攻撃の懸念。pip install や npm install のたびにロシアンルーレットをしている気分にはなれない（LLM も本人の代わりに頻繁に実行する）、と述べた",
+      "title": "@pmroadmap25 への返信（install のたびにロシアンルーレットはできない）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2038850469163106535",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-autoresearch-discussion-43",
+      "note": "2026-11-05 にログイン済みブラウザで開封確認（X 遡行 2026年3月分のリンク先確認）。一晩の H100 実験で検証損失（val_bpb）を 0.9979 から 0.9697 へ改善したセッション報告。実験件数の表記は126件で、PR #44（情報源 github-autoresearch-pr-44）の125件と1件差がある",
+      "title": "autoresearch の Discussion #43『Session report: 0.9979 → 0.9697 in 126 experiments — weight decay on everything + init scaling』",
+      "type": "本人のGitHub（Discussions）",
+      "url": "https://github.com/karpathy/autoresearch/discussions/43",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-autoresearch-pr-44",
+      "note": "2026-11-05 に GitHub API で実在・タイトル・本文・状態（closed）を確認した（あわせてブラウザでも開封確認）。125実験・約10.5時間の自律実行で検証 bpb を 0.9979 から 0.9697 へ改善したセッションレポートで、詳細は Discussion #43 を参照している",
+      "title": "autoresearch の PR #44『exp/H100/mar8: 0.9979 → 0.9697 in 125 experiments』",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/autoresearch/pull/44",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-nanochat-commit-6ed7d1d8",
+      "note": "2026-11-05 に GitHub API で実在とメッセージを確認した。2026-03-09 20:45 UTC のコミットで、変更ファイルは3件（nanochat/gpt.py、nanochat/optim.py、scripts/base_train.py）。メッセージは、改善群が Claude の autoresearch による約2日間の自律実行で開発され、depth=12 で調整された改善が depth=24 等の大きなモデルへ一般化した、と述べる",
+      "title": "nanochat のコミット 6ed7d1d8（autoresearch の改善群の積み上げ）",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/nanochat/commit/6ed7d1d82cee16c2e26f45d559ad3338447a6c1b",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-tinystories-gpt4-clean",
+      "note": "2026-11-05 にログイン済みブラウザで開封確認（X 遡行 2026年3月分のリンク先確認）。2,732,634行",
+      "title": "TinyStories の GPT-4 生成のみに絞ったクリーニング版データセット（karpathy/tinystories-gpt4-clean）",
+      "type": "本人のHugging Faceデータセット",
+      "url": "https://huggingface.co/datasets/karpathy/tinystories-gpt4-clean",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 3,
+      "id": "stepsecurity-axios-attack",
+      "note": "2026-11-05 にログイン済みブラウザで開封確認（X 遡行 2026年3月分のリンク先確認）。2026-03-30 付。axios@1.14.1 と 0.30.4 が侵害され、plain-crypto-js@4.2.1 を介してリモートアクセス型トロイの木馬を落とす、という内容。第三者の解説であり格付け3（本人の主張の単独根拠にしない）",
+      "title": "StepSecurity『axios Compromised on npm - Malicious Versions Drop Remote Access Trojan』",
+      "type": "第三者（セキュリティ企業ブログ）",
+      "url": "https://stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 3,
+      "id": "youtube-becky-hail-mary-science",
+      "note": "2026-11-05 にログイン済みブラウザで開封確認（X 遡行 2026年3月分のリンク先確認）。天体物理学者が映画『プロジェクト・ヘイル・メアリー』の科学的妥当性を検証する第三者の動画であり、本人の発言ではないため格付け3。本人の投稿（情報源 x-hail-mary-spreadsheets-reply-direct）の参照先としてのみ記録する",
+      "title": "Dr. Becky『Astrophysicist breaks down Project Hail Mary (ft. Ryan Gosling)』",
+      "type": "第三者のYouTube動画",
+      "url": "https://youtube.com/watch?v=lYHCTEnYOr4",
+      "verified_on": "2026-11-05"
     }
   ]
 }

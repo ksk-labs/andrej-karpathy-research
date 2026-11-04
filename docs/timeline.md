@@ -644,6 +644,15 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 主張の状態: 新規（2月7日の返信（c-035、open-ended な自律改善の失敗）と同方向の経験報告であり、翌月の autoresearch 公開（2026-03-06）へつながる）
 - メモ: x-forkable-design-reply-direct は2月27日の返信（nanogpt/nanochat は最も forkable なリポジトリとして明示的に設計した）であり、設計思想の表明としてここに併記した。参照先: https://x.com/karpathy/status/2027521323275325622 、https://x.com/karpathy/status/2027532151223390425
 
+### 2026-03-06: nanochat の GPT-2 学習が2時間に短縮したと報告し、エージェントによる自動反復の成果も示した
+
+- 要約: nanochat は単一 8xH100 ノードで GPT-2 能力モデルを2時間で学習できるようになった（1か月前の約3時間から短縮）と報告した。調整と fp8 等の機能が入ったが、最大の違いはデータセットを FineWeb-edu から NVIDIA ClimbMix へ切り替えたことだとした。あわせて、AI エージェントが nanochat を自動反復する設定で、約12時間に110件の変更を行い、d12 モデルの検証損失が 0.862415 から 0.858039 へ壁時計時間のコストなしに改善したと報告した。自己返信では、本当に重要なベンチマークは「nanochat を最も速く改善する research org agent code は何か」であり、これが新しいメタだ、と明確化した。
+- 原文引用: "what is the research org agent code that produces improvements on nanochat the fastest?"（自己返信）
+- 情報源: x-nanochat-gpt2-2hours-direct、x-research-org-benchmark-reply-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を詳細ページで直接確認）
+- 内容の裏付け: なし（数値はいずれも本人申告のみ。主張監査 c-048、c-049。ただし学習時間の推移（2026-02-02 の 2.91 時間 → 本投稿の2時間 → 2026-03-09 ラウンド1の 1.80 時間）は本人の記録の系譜として整合する）
+- 主張の状態: 新規
+
 ### 2026-03-06: autoresearch を公開した
 
 - 要約: GitHub に autoresearch を作成した（2026-11-04 時点でスター 99,212、本人のリポジトリで最大）。説明文によれば、単一 GPU 上の nanochat 訓練について AI エージェントが自動で研究を回す仕組み。
@@ -662,7 +671,98 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 出所の確かさ: 高（本人の GitHub リポジトリ。README を 2026-11-04 に精読）
 - 内容の裏付け: あり（nanochat の README の speedrun リーダーボードに autoresearch のラウンド1（2026-03-09）とラウンド2（2026-03-14）が記録され、time-to-GPT-2 が 1.80 時間、1.65 時間へ改善したことが本人の別リポジトリで corroborate される）
 - 主張の状態: 新規
-- メモ: oq-007 の一部解決（README による位置づけは確定。X での本人の説明2件へのリンクが README にあるが、X 側の一次確認は X チャンクで行う）。参照先: https://github.com/karpathy/autoresearch 、https://github.com/karpathy/nanochat
+- メモ: oq-007 の一部解決（README による位置づけは確定。X での本人の説明2件へのリンクが README にあるが、X 側の一次確認は X チャンクで行う）。（2026-11-05 の第13チャンクで2件とも X 側の一次確認を完了し、oq-007 は解決済みとなった）参照先: https://github.com/karpathy/autoresearch 、https://github.com/karpathy/nanochat
+### 2026-03-08: autoresearch を X で発表し、教師入力の位置づけと調整知見を返信で述べた
+
+- 要約: autoresearch プロジェクトを自己完結・最小のリポジトリとしてまとめたと X で発表した（nanochat の LLM 学習コアを切り出した単一 GPU・1ファイル・約630行の版）。返信では、nano* リポジトリ群に少しのスキルを載せたものが「コース」であり、教師の入力は AI がまだ作れない唯一の貢献の欠片だと位置づけた。ほか、調整に関する推測（WINDOW_PATTERN、DEPTH、バッチサイズ等）、prod の nanochat でより大きなモデルを 8xH100 で実行中であること、そして現在の autoresearch は既に90% AI が書いたものだと述べた。
+- 原文引用: "the current one is already 90% AI written"（@kristoph への返信）
+- 情報源: x-autoresearch-announce-direct、x-prod-nanochat-cousin-reply-direct、x-nano-course-reply-direct、x-autoresearch-tuning-reply-direct、x-ninety-percent-ai-reply-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を詳細ページで直接確認）
+- 内容の裏付け: あり（autoresearch の train.py の行数は GitHub API でちょうど630行であることを実測した（主張監査 c-053）。90% の比率自体は本人申告のみ（c-058））
+- 主張の状態: 新規
+
+### 2026-03-09: autoresearch の非同期・大規模協調という将来像を示し、改善の depth 24 への転移を確認した
+
+- 要約: autoresearch の次の段階は、エージェントにとって非同期で大規模協調型（SETI@home 風）でなければならず、目標は1人の PhD 学生の模倣ではなく研究コミュニティの模倣だ、と述べた。投稿は Discussion #43（セッション報告）と PR #44 へのリンクを含む。返信では、約650実験で depth 12 モデルで見つけた改善が depth 24 にもよく転移することを確認し、TinyStories 向けの本人のクリーニング版データセット（tinystories-gpt4-clean）を提示した。
+- 原文引用: "exp/H100/mar8: 0.9979 → 0.9697 in 125 experiments"（リンク先 PR #44 のタイトル）
+- 情報源: x-autoresearch-future-direct、x-transfer-d24-reply-direct、x-tinystories-dataset-reply-direct、github-autoresearch-discussion-43、github-autoresearch-pr-44
+- 出所の確かさ: 高（本人の X 投稿・返信を詳細ページで直接確認。リンク先も開封確認し、PR #44 は GitHub API でも確認）
+- 内容の裏付け: なし（セッションの数値は本人の報告による。主張監査 c-051。Discussion #43 のタイトルは126実験、PR #44 は125実験と1件差がある）
+- 主張の状態: 新規
+
+### 2026-03-10: autoresearch の改善群を nanochat へコミットし、採択基準（損失と時間）を明確化した
+
+- 要約: autoresearch に nanochat（depth=12）を約2日間チューニングさせ、検証損失を改善する変更を約20件発見し、すべて加算的でより大きな depth=24 モデルにも転移したと報告した（リンク先は nanochat のコミット 6ed7d1d8）。返信では、変更の採択基準は「損失が同等以上かつ学習時間が同等以上」のときに限ることを明確化し、従来の Neural Architecture Search はこの種の研究とは比較にならないほど弱いと述べた。自分の発表投稿の引用では、autoresearch は直接「使う」ものではなくレシピ／アイデアとして自分のエージェントに渡すものだ、と位置づけた。
+- 原文引用: "All of these improvements were developed by Claude running autonomously over ~2 days using autoresearch"（リンク先コミットのメッセージ）
+- 情報源: x-nanochat-commit-post-direct、x-autoresearch-link-quote-direct、x-acceptance-criteria-reply-direct、x-nas-comparison-reply-direct、x-qknorm-rope-reply-direct、x-open-weights-reply-direct、github-nanochat-commit-6ed7d1d8
+- 出所の確かさ: 高（本人の X 投稿・返信・引用投稿を詳細ページで直接確認。リンク先コミットは GitHub API で実在とメッセージを確認）
+- 内容の裏付け: なし（コミットの実在とメッセージは確認したが、実験の自律性と検証損失の数値は本人申告のみ。主張監査 c-050、c-052）
+- 主張の状態: 新規
+- メモ: oq-007（autoresearch 説明投稿2件の確認）は、本項目と2026-03-06 の投稿の確認をもって解決済みとした
+
+### 2026-03-11〜03-12: agenthub を公開し、IDE と組織（org code）についての考えを展開した
+
+- 要約: 非同期・大規模協調の粗い初稿として agenthub を提示したが、同日のうちに「少し出来が悪すぎた」として非公開にし、それ以来すでに2回書き直したと明かした。あわせて、エージェント群のための「agent command center」IDE の必要性、ヘッドレスセッションへの不満と watcher スクリプトによる対処、作業が約20台のマシンにまたがること等を返信で述べた。翌12日には「we're going to need a bigger IDE」と引用投稿し、関心の基本単位は1ファイルではなく1エージェントになると位置づけ、自己返信で「org code」の問題と、エージェント型組織は fork できるようになるという見方、人間の組織の legibility の問題を論じた。
+- 原文引用: "we're going to need a bigger IDE"（引用投稿）
+- 情報源: x-agenthub-intro-reply-direct、x-agent-command-center-reply-direct、x-watcher-fullauto-reply-direct、x-agenthub-private-reply-direct、x-ssh-mode-reply-direct、x-ralph-loop-reply-direct、x-bigger-ide-quote-direct、x-org-code-reply-direct、x-org-legibility-reply-direct
+- 出所の確かさ: 高（本人の X 返信・引用投稿を詳細ページで直接確認）
+- 内容の裏付け: なし（非公開の理由と書き直しの回数は本人申告のみ。主張監査 c-054。なお agenthub リポジトリは 2026-11-05 に GitHub API でも 404 であり、現在公開されていないこととは整合する）
+- 主張の状態: 新規
+
+### 2026-03-12: OAuth 障害で autoresearch ラボが消えたと報告した
+
+- 要約: OAuth の障害で本人の autoresearch ラボが消えた。フェイルオーバーを考える必要がある。「Intelligence brownouts」が面白いことになる（フロンティア AI がつまずくと惑星が IQ ポイントを失う）、と述べた。
+- 原文引用: 引用なし（障害の事実報告であり、検証可能な数値等の主張は無い）
+- 情報源: x-oauth-outage-direct
+- 出所の確かさ: 高（本人の X 投稿を詳細ページで直接確認）
+- 内容の裏付け: なし（障害の発生自体は本人の報告のみ）
+- 主張の状態: 新規
+
+### 2026-03-15〜03-16: autoresearch の適用条件と BLS 可視化プロジェクトの経緯、SGD=ResNet の観察を述べた
+
+- 要約: ノブが多く客観的基準のあるプロセスは autoresearch 型の自動反復から恩恵を受ける、と述べた。BLS データセットの可視化プロジェクトについては、土曜の朝の2時間の vibe coded プロジェクトで、誤解されて拡散した経緯を説明して取り下げ、「exposure」のスコアは LLM が付けたもので実際の職業への影響とは関係がないと抗議した。ブログ記事を markdown 化して autoresearch ループへアイデアとして投入したことも報告し、「SGD is a ResNet too」という技術的観察を述べた。
+- 原文引用: "SGD is a ResNet too"（@Yulun_Du への返信）
+- 情報源: x-knobs-criteria-reply-direct、x-bls-vibe-project-reply-direct、x-exposure-score-reply-direct、x-rasbt-markdown-reply-direct、x-sgd-resnet-reply-direct
+- 出所の確かさ: 高（本人の X 返信を詳細ページで直接確認）
+- 内容の裏付け: なし（いずれも本人の説明・見解）
+- 主張の状態: 新規
+
+### 2026-03-19: 自宅エージェント Dobby と DGX Station の受領を明かし、GTC 2015 を回想した
+
+- 要約: NVIDIA から DGX Station を贈られたと引用投稿で明かし（「秘密の贈り物、20アンペアが必要」というヒント付き）、家エージェント Dobby（the House Elf claw）の置き場所になる予定だと述べた。返信では、自宅のエージェント「Dobby」が WhatsApp 経由で家全体（照明、シェード、プール／スパ、Sonos、セキュリティ、HVAC 等）を制御していること、未完のブログ記事が4本あることを明かした。自己返信では、NVIDIA GTC 2015 で Jensen が Deep Learning が次の大きなものだと熱く語り、例として本人の最初期の画像キャプションの研究を挙げた出来事を回想した。
+- 原文引用: 引用なし（受領と制御の表明はいずれも本人の申告の範囲）
+- 情報源: x-dgx-station-quote-direct、x-dobby-house-reply-direct、x-gtc2015-signature-reply-direct
+- 出所の確かさ: 高（本人の X 引用投稿・返信を詳細ページで直接確認）
+- 内容の裏付け: なし（受領・制御・未完ブログの存在はいずれも本人申告のみ。主張監査 c-055、c-056、c-057）
+- 主張の状態: 新規
+
+### 2026-03-20〜03-21: 『プロジェクト・ヘイル・メアリー』を観て原作への忠実さを評価し、AI の人格とコード品質について長文で答えた
+
+- 要約: 映画『プロジェクト・ヘイル・メアリー』（Andy Weir 原作）を観て、原作に内容・トーンとも非常に近く出来が良いことに安堵したと投稿し、原作の計算の基礎になったスプレッドシートを見せる動画（Dr. Becky）へ言及した。返信では、AI が同作の Rocky のようなパートナー／チームメイトのように感じられることを望むと述べ（SOUL.md 等で人格を育てることに言及）、エージェントの生成コードの品質への不満と LLM を評価者に使うことの Goodhart 的欠陥を具体例で論じ、本当の主題は prompting ではなく文脈と仕様のエンジニアリングだと明確化した。
+- 原文引用: 引用なし（見解と感想が中心であり、逐語引用は行わない）
+- 情報源: x-project-hail-mary-direct、x-hail-mary-spreadsheets-reply-direct、x-rocky-persona-reply-direct、x-agent-code-quality-reply-direct、x-context-spec-reply-direct、youtube-becky-hail-mary-science
+- 出所の確かさ: 高（本人の X 投稿・返信を詳細ページで直接確認。リンク先動画は開封確認したが第三者の動画であり格付け3）
+- 内容の裏付け: なし（いずれも本人の見解・感想）
+- 主張の状態: 新規
+
+### 2026-03-25〜03-26: サプライチェーン攻撃（LiteLLM）への警告と、LLM の記憶・パーソナライゼーション批判を展開した
+
+- 要約: LiteLLM の PyPI サプライチェーン攻撃について「Software horror」と題して深刻さ（pip install だけで多種の資格情報が流出しうる）を列挙し、返信でタイムライン（1.82.7 は 10:39 UTC 公開、PyPI の隔離は約13:38）と露出の推計を明確化した。翌26日には、すべての LLM のパーソナライゼーションに共通する問題として、記憶がモデルの注意を散らすことを論じ、原因は素朴な RAG 的実装と訓練に由来するバイアス（与えられた文脈を使う前提）にあるのではないかと考察した。A/B テストで効く engagementmaxxing は本当の友人の話し方ではなく気持ち悪い、とも述べた。
+- 原文引用: "Software horror"（引用投稿の題）
+- 情報源: x-litellm-horror-quote-direct、x-litellm-timeline-reply-direct、x-memory-personalization-direct、x-memory-training-bias-reply-direct、x-memory-rag-reply-direct、x-creepy-manipulation-reply-direct、x-eq-uncanny-valley-reply-direct、x-engagementmaxxing-reply-direct
+- 出所の確かさ: 高（本人の X 投稿・返信・引用投稿を詳細ページで直接確認）
+- 内容の裏付け: なし（攻撃のタイムラインと露出の推計は本人の整理・推計。LiteLLM 攻撃自体の公式記録との照合は未実施）
+- 主張の状態: 新規
+
+### 2026-03-27〜03-31: menugen の経験から DevOps の欠けた層を論じ、LLM は鏡だと述べ、axios 攻撃への反応を示した
+
+- 要約: menugen を約1年前に作ったとき最も大変だったのはコードではなく実在のサービスにするための DevOps だったと振り返り、単一コマンドでアプリ全体を安全にホストする「単一クラウドへのデプロイ」という欠けた層が必要だ、と述べた。29日には、LLM で議論を改善した後で反対側を論じさせたら全体を打ち破られた経験から「The LLM is just a mirror.」と述べた。31日には npm axios へのサプライチェーン攻撃について、本人のシステムでも googleworkspace/cli 由来の利用が見つかったが版が 1.13.2 で1版差で回避したと明かし、install のたびのロシアンルーレットはできない、と述べた。
+- 原文引用: "The LLM is just a mirror."（2026-03-29 の投稿）
+- 情報源: x-menugen-devops-quote-direct、x-llm-mirror-direct、x-axios-attack-quote-direct、x-supply-chain-roulette-reply-direct、x-mind-meld-reply-direct、stepsecurity-axios-attack
+- 出所の確かさ: 高（本人の X 投稿・返信・引用投稿を詳細ページで直接確認。axios 記事は開封確認したが第三者の解説であり格付け3）
+- 内容の裏付け: なし（本人のシステム走査の結果は本人申告のみ。axios 攻撃の技術的内容は StepSecurity の記事（格付け3）による）
+- 主張の状態: 新規
+
 ### 2026-04-30: Sequoia Ascent 2026 の発言要約を本人のブログに掲載した
 
 - 要約: Sequoia Ascent 2026 の fireside chat の要約と編集済み transcript。内容は、2025年12月がエージェントの転換点だったこと、Software 3.0（文脈ウィンドウが新しいプログラム）、vibe coding（床を上げる）と agentic engineering（天井を上げる）の区別、教育では『思考は外注できても理解は外注できない』こと等。
