@@ -2736,6 +2736,60 @@
       "type": "本人のX返信（直接確認）",
       "url": "https://x.com/karpathy/status/2115848784664252756",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-hackertube-announce-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年11月分）。2026-11-02 03:14 JST 表示。通常投稿（画像付き）。週末ハック「HackerTube」の発表。YouTube の推薦への不満から、Claude に Hacker News の20年分・4,300万件のコメントをフィルタさせ、繰り返し推薦される動画6,454本に絞った視聴サイト hackertube.org を公開した。所要は Opus 5.5 で約2時間。制作は Claude Code（Mac デスクトップアプリ）と Opus 5.5 Medium effort のみで、本人の手作業は Google Cloud の API キー作成・VPS 起動・ドメイン購入のみであり、更新・セキュリティ強化・デプロイ・最適化は Claude に任せたという。リンク先は本人の成果物サイト https://hackertube.org/（開封確認し、情報源 hackertube-org として登録）。構築の先行記録は 2026-10-31 の本人のブログ（blog-bear-hackertube）。主張監査 c-068",
+      "title": "Karpathy のX投稿 2026-11-02（週末ハック「HackerTube」を発表）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2116957135661945283",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-hackertube-preprocessing-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年11月分）。2026-11-02 04:08 JST 表示。@eyadnour への返信。HackerTube の前処理の内訳を開示した。4,300万件のコメントは URL・正規表現・スパム除去で大幅に絞り、残りのみ Sonnet＋CC Workflow（サブトークン使用）に送った。残った推薦コメントは親切で有益な性格だという観察。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-11-02（HackerTube の前処理の内訳を開示）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2116970707867566106",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-arxiv-sanity-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年11月分）。2026-11-02 04:43 JST 表示。@RagavanThurair への返信。旧 arxiv sanity への郷愁に対し、維持作業が多すぎて閉鎖せざるを得なかった（今日ならずっと楽だったはず）と経歴を回顧し、同じ精神のものとして alphaxiv.org を愛用していると述べた。リンク先は https://www.alphaxiv.org/（開封確認。第三者のサイトのため情報源としては登録せず URL の記録に留める）。主張監査 c-069",
+      "title": "Karpathy のX投稿 2026-11-02（旧 arxiv sanity の閉鎖の回顧と alphaxiv への言及）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2116979365242429721",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-hackertube-prompt-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年11月分）。2026-11-02 04:46 JST 表示。@davegoldblatt への返信。「Open Source?」への返信として、HackerTube 制作時に Claude へ投げたプロンプトそのもの（おはようの挨拶から始まり、HN で繰り返し推薦された動画に限定した YouTube 風サイトを作ってほしい、間違いはしないで、という趣旨の短い一文）を引用して開示した。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-11-02（HackerTube 制作プロンプトそのものを開示）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2116980174667583602",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-browser-extension-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年11月分）。2026-11-03 10:38 JST 表示。@pondorasti への返信。Claude Code に、動画中間のフレームをサムネイル表示しユーザー投稿版との切り替えトグル付きのブラウザ拡張を作ってデプロイさせる、という具体的な指示文を提示し、うまくいくと述べる方法提示。HackerTube のサムネイル設計（動画中間の代表フレーム）の応用にあたる。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-11-03（ブラウザ拡張を Claude Code に作らせる方法を提示）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2117431189074330032",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hackertube-org",
+      "note": "本人の週末ハック HackerTube の成果物サイト。2026-11-05 にログイン済みブラウザで開封して実在と内容を確認した（X 遡行 2026年11月分）。タイトル「HackerTube」。HN が繰り返し勧める YouTube 動画を集めたログイン不要の視聴サイト。関係: 構築は 2026-10-31 の本人のブログ記録（blog-bear-hackertube）で記録され、2026-11-02 の本人の X 投稿（x-hackertube-announce-direct）で発表された。2026-11-04 の精査時点では 404（Something went wrong）が返っていたが、今回は開封できた。主張監査 c-068 では、成果物が公開されていることと掲載本数の表示の一部確認の材料とした（母数や制作過程の数値は本人申告のみ）",
+      "title": "HackerTube（hackertube.org、HN が繰り返し勧める YouTube 動画を集めた視聴サイト）",
+      "type": "本人の成果物サイト",
+      "url": "https://hackertube.org/",
+      "verified_on": "2026-11-05"
     }
   ]
 }
