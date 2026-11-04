@@ -864,6 +864,240 @@
    "type": "本人のX投稿（直接確認）",
    "url": "https://x.com/karpathy/status/2017442712388309406",
    "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-nanochat-gpt2-under-100-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-01 05:55 JST 表示。「nanochat で GPT-2 級 LLM を $100 未満（約$73、8xH100 1台で約3時間）で学習できるようになった。GPT-2 は、LLM スタックが初めて認識可能な現代的形態で揃った転機として最も好きなモデルだ」と述べた。画像付き。リンク先は nanochat の Discussions #481（github-nanochat-discussion-481）。",
+   "title": "nanochat で GPT-2 級 LLM を $100 未満で学習可能にしたと発表した投稿",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2017703360393318587",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-nanochat-discussion-481",
+   "note": "2026-11-04 に GitHub API で実在と本文を確認。2026-02-01 の X 投稿（x-nanochat-gpt2-under-100-direct）のリンク先で、Announcements カテゴリの本人の投稿。本文では、GPT-2（1.5B）の当時コスト約$43,000 に対し、nanochat では単一 8xH100 ノード約3時間・$73 で GPT-2 の性能を超え、約600倍のコスト削減になったと本人が記している（数値は本人の記録）。",
+   "title": "Beating GPT-2 for <<$100: the nanochat journey（nanochat Discussions #481）",
+   "type": "本人のGitHub（Discussions）",
+   "url": "https://github.com/karpathy/nanochat/discussions/481",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-rss-smartest-people-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-02 表示。RSS について「Actually maybe some of the smartest people…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
+   "title": "RSS についての投稿（断片のみ確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2018043254986703167",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-gusarich-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-02 表示。「I think at minimum…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
+   "title": "@Gusarich への返信（断片のみ確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2018044839250833912",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-orosandrei-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-02 表示。「I suspect a lot of the same people…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
+   "title": "@orosandrei への返信（断片のみ確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2018048149903048980",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-jiayuan-jy-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-02 表示。オープンソースに関する文脈で「You might be surprised…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
+   "title": "オープンソースに関する @jiayuan_jy への返信（断片のみ確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2018051650523677171",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-nanochat-fp8-291h-quote-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-04 表示。自分の2月1日の投稿を引用し、「fp8 学習を有効化して time to GPT-2 が +4.3% 改善し 2.91 時間になった」と述べた。",
+   "title": "fp8 学習で time to GPT-2 が 2.91 時間になったと述べた引用投稿",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2018804068874064198",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-nanochat-blackwell-fp8-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-04 表示。@black_samorez への返信で、nanochat の Blackwell 対応と fp8 学習について述べた。",
+   "title": "nanochat の Blackwell 対応と fp8 学習についての返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2018810178519638131",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-vibe-coding-anniversary-quote-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-05 表示。自分の vibe coding 投稿（2025年2月）を引用し、1周年として多く引用されたことへ、あの投稿はシャワー中の思いつきの投げ捨てツイートだったという趣旨で振り返った（主張監査 c-015、c-034）。",
+   "title": "vibe coding 投稿から1年の振り返りの引用投稿",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2019137879310836075",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-d12-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-05 表示。@_xjdr への返信。「L on d12…」と d12 について述べた。検索表示の断片のみ確認しており、全文は未確認。",
+   "title": "d12 についての返信（断片のみ確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2019229264277893554",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-trigger-happy-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-05 表示。@_xjdr への返信。「I'm quite trigger-happy…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
+   "title": "trigger-happy についての返信（断片のみ確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2019232009240121412",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-nanochat-open-ended-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-07 04:13 JST 表示。@Yuchenj_UW への返信。モデルに nanochat を open-ended に反復改善させる使い方を試して基本的に失敗したこと、現在のモデルはその水準に無いこと、監督付き（モデルにタスクを与え人間が監督する形）なら多くができるが放置すると脱線すること、nanochat を研究ツールとして使ってほしいのが執筆動機の一つだと述べた。",
+   "title": "モデルに nanochat を open-ended に回させる試みは失敗したと述べた返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2019851952033771710",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-deepwiki-malleability-quote-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 02:12 JST 表示。自分の2025-07-06の投稿を引用し「On DeepWiki and increasing malleability of software」と、DeepWiki への謝意と使い方の変遷を長文で述べた。",
+   "title": "DeepWiki とソフトウェアの可鍛性についての引用投稿（長文）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2021633574089416993",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-deepwiki-risks-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 02:23 JST 表示。@ens_pyrz への返信。DeepWiki のリスクに言及しつつ、ライブラリや依存関係自体が供給網攻撃などのリスク源や保守負担にもなりうると述べた。",
+   "title": "DeepWiki のリスクと依存関係のリスクについての返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021636275120583096",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-docs-plus-plus-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 02:29 JST 表示。@marksaroufim への返信。「ほぼすべてのコードベースが突然、半分が useful library code（legacy）、半分が docs++ になった。torchao リポジトリは公式の fp8 学習ドキュメントより、PyTorch で fp8 学習をする方法のずっと良いドキュメントだ」と述べた。",
+   "title": "コードベースは useful library code と docs++ に分かれるという返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021637660532764999",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-blocking-accounts-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 02:47 JST 表示。@pussymonious への返信。「It's so obvious and annoying isn't it. Sometimes I try to block the accounts which is just a total waste of time.」と述べた。",
+   "title": "迷惑アカウントのブロックについての返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021642321100677434",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-microgpt-announce-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 06:14 JST 表示。「New art project. Train and inference GPT in 243 lines of pure, dependency-free Python.」と発表し、これが GPT の学習と推論に必要なアルゴリズム内容のすべてであり、他はすべて効率のためだ、これ以上簡略化できないと述べた。リンク先は microgpt の gist（github-gist-microgpt）。同日のうちに 200 行へ簡略化された（x-micrograd-simplified-200-reply-direct）。",
+   "title": "microgpt を発表した投稿（243行）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2021694437152157847",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-microgpt-how-it-works-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 06:18 JST 表示。microgpt スレッドへの自己返信。仕組みとして、LLM のアーキテクチャと損失関数全体を最も原子的な数学演算（+, *, **, log, exp）まで分解し、小さなスカラー値 autograd エンジン（micrograd）が勾配を計算し、最適化は Adam だと説明した。",
+   "title": "microgpt の仕組みを説明した自己返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021695367507529825",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-microgpt-html-mirror-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 10:19 JST 表示。microgpt スレッドへの自己返信。変更を加えた上で、1ページに収めるため gist のミラーを karpathy.ai/microgpt.html に置いたと述べた（リンク先は 2026-11-04 に展開して確定）。",
+   "title": "microgpt.html のミラーについての自己返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021756066678419508",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-microgpt-hallucinated-names-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 13:47 JST 表示。@WaffleStar3838 への返信。MacBook で約3分学習した microgpt が生成（「hallucinate」）した20件の名前サンプルを示し、ハイパーパラメータはあまり調整していないが、もっと改善できるはずだと述べた。",
+   "title": "microgpt が生成した名前サンプルを示した返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021759456544272783",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-micrograd-simplified-200-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 17:21 JST 表示。microgpt スレッドへの自己返信。テスト時計算を増やしたことで自分の micrograd がさらに劇的に簡略化できることに気づき（各演算は局所勾配を返し、backward() が大域勾配との乗算＝連鎖を担う形）、microgpt は 243 行から 200 行（約18%減）になり、3カラム構成に美しく収まったと述べた。コード画像付き。",
+   "title": "micrograd の簡略化で microgpt が 200 行になったと述べた自己返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021862247568642485",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-microgpt-200-lines-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-12 19:16 JST 表示。@Newaiworld_ への返信。「it's down 200 lines now, i realized i was *still* overcomplicating things. but it's past midnight and i'm calling it here now.」と述べた。",
+   "title": "microgpt が 200 行になったと述べた返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021864021008560464",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-microgpt-brush-strokes-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-13 02:22 JST 表示。@bee_human_ への返信（@naval 宛スレッド内）。microgpt について、あと数筆の加筆（あるいは数筆少なく）で本当に近づいたとし、「200行の、呼吸できるコメント付きコード」で、概念部分だけを削ってきたと述べた。",
+   "title": "microgpt 200行についての返信（筆致の比喩）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2021998329899757908",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-simile-angel-quote-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-13 05:12 JST 表示。@joon_s_pk の Simile ローンチ投稿を引用して祝辞を述べ、自分が小口の angel として関与していることを明かした。通常話す LLM は単一の作り込まれた人格を持つが、原理的には LLM の既定の人格はもっと柔軟でユーザーに適応でき、多様な人格（実在の人物を含む）を多くの目的のために実体化できるはずであり、驚くほど豊かな問題領域だとした。",
+   "title": "Simile への angel 関与を明かした引用投稿",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2022041235188580788",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-formal-methods-critical-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-17 04:41 JST 表示。@EthanHe_42 への返信。形式手法は critical regions には非常に魅力的だが、それ以外については実務上どうかと留保した。親投稿は形式手法・プログラミング言語に関するもの。",
+   "title": "形式手法は critical regions に魅力的だと述べた返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2023482796619231308",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-llm-translation-quote-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-17 04:15 JST 表示。@Thom_Wolf の投稿（2026-02-16、AI が支配するソフトウェア世界での構造変化。Anthropic の Opus 4.6 による C コンパイラ構築ブログへのカードを含む）を引用。LLM がソフトウェアの制約の景観を完全に変えるため、プログラミング言語と形式手法にとって非常に面白い時代だとし、C から Rust への移植の勢いや COBOL 等のレガシーコードの更新への関心を兆候として挙げた。LLM は新規生成より翻訳が特に得意で、その理由は（1）元のコードベースが非常に詳細なプロンプトとして働く、（2）具体的なテストを書く際の参照になる、ためだとした。Rust でさえ LLM 向けの目標言語として最適ではなく、全ソフトウェアの大部分が何度も書き直されるだろうと述べた。",
+   "title": "LLM は翻訳が得意で全ソフトウェアの書き直しが進むと述べた引用投稿",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2023476423055601903",
+   "verified_on": "2026-11-04"
   }
  ]
 }

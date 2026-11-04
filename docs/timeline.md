@@ -524,6 +524,43 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 主張の状態: 新規
 - メモ: 本人が自分のエージェントをエージェント専用 SNS に参加させたという、エージェント活用の実践面の記録。参照先: https://x.com/karpathy/status/2017442712388309406
 
+### 2026-02-01: nanochat で GPT-2 級 LLM を $100 未満で学習可能にしたと発表した
+
+- 要約: nanochat で GPT-2 級 LLM を $100 未満（約$73、単一 8xH100 ノードで約3時間）で学習できるようになったと X で発表し、詳細を nanochat の Discussions #481 に記した。GPT-2 は「LLM スタックが初めて認識可能な現代的形態で揃った」転機として最も好きなモデルであり、GPT-2 を安く学習することは長年の個人的な執着だとした。Discussion 本文では、2019年の GPT-2（1.5B）の学習コストを約$43,000 と見積もり、今回で約600倍のコスト削減、各年でコストが前年の約40%に下がってきたと記した。
+- 原文引用: "Beating GPT-2 for <<$100"（リンク先 Discussion の題名）
+- 情報源: x-nanochat-gpt2-under-100-direct、github-nanochat-discussion-481、github-karpathy-nanochat
+- 出所の確かさ: 高（本人の X 投稿を直接確認し、リンク先の本人の Discussion 投稿の本文を GitHub API で確認）
+- 内容の裏付け: あり（本人の Discussion #481 の数値（$73・約3時間・約600倍）が X 投稿と一致する。ただし数値の根拠は本人の記録であり、第三者の再現確認は無い。主張監査 c-032）
+- 主張の状態: 新規（対象: GPT-2 級の学習コスト。2026-01-09 の「GPT-2 再現は約$500」とは対象・条件が異なる可能性があり、主張監査 c-032 で未照合として保持）
+- メモ: 2026-01-08 の nanochat miniseries v1（連載）と 2025-10-13 の nanochat 公開の系譜の到達点。参照先: https://x.com/karpathy/status/2017703360393318587 、https://github.com/karpathy/nanochat/discussions/481
+### 2026-02-04: fp8 学習で time to GPT-2 が 2.91 時間になったと報告した
+
+- 要約: 自分の2月1日の投稿を引用し、fp8 学習を有効化して time to GPT-2 が +4.3% 改善し 2.91 時間になったと述べた。同日、@black_samorez への返信でも nanochat の Blackwell 対応と fp8 学習について述べた。
+- 原文引用: "Enabled fp8 training for +4.3% improvement to 'time to GPT-2'"（要旨の範囲での引用）
+- 情報源: x-nanochat-fp8-291h-quote-direct、x-nanochat-blackwell-fp8-reply-direct
+- 出所の確かさ: 高（本人の X 引用投稿と返信を直接確認）
+- 内容の裏付け: なし（数値は本人申告のみ。主張監査 c-033）
+- 主張の状態: 新規（2月1日の $73・約3時間の申告の続報。nanochat README のリーダーボード（主張監査 c-021）とは別経路の数値）
+- メモ: time to GPT-2 は後の autoresearch（2026-03-06）でも中核指標になる。参照先: https://x.com/karpathy/status/2018804068874064198
+### 2026-02-05: vibe coding 投稿から1年を振り返った
+
+- 要約: 自分の vibe coding 投稿（2025年2月）が1周年として多く引用されたことへの引用投稿で、あの投稿はシャワー中の思いつきの投げ捨てツイートだったという趣旨で振り返り、Twitter アカウントを持って17年になることにも触れた。
+- 原文引用: "This was a shower of thoughts throwaway tweet"（要旨の範囲での引用）
+- 情報源: x-vibe-coding-anniversary-quote-direct
+- 出所の確かさ: 高（本人の X 引用投稿を直接確認）
+- 内容の裏付け: なし（振り返りの内容は本人申告。主張監査 c-034）
+- 主張の状態: 再確認された（対象: 『vibe coding』は本人が2025年2月に造語した（主張監査 c-015）。原典投稿が2025年2月のものであることが、本人の振り返りからも裏付けられた。当面の遡行範囲は2026年分のため、原典自体は範囲外として保持する）
+- メモ: 参照先: https://x.com/karpathy/status/2019137879310836075
+### 2026-02-07: モデルによる nanochat の open-ended な自律改善は失敗したと返信した
+
+- 要約: @Yuchenj_UW への返信で、モデルに nanochat を open-ended に反復改善させる使い方を試して基本的に失敗したと述べた。現在のモデルはその水準になく、監督付き（モデルにタスクを与え人間がそこにいて監督する形）なら多くができるが、放置すると脱線するとした。あわせて、nanochat を研究ツールとしてそのように使ってほしいことが、nanochat を書いた主動機の一つだと明かした。
+- 原文引用: "left to its own devices, it will just go off the rails"（要旨の範囲での引用）
+- 情報源: x-nanochat-open-ended-reply-direct
+- 出所の確かさ: 高（本人の X 返信を直接確認）
+- 内容の裏付け: なし（試行経験の報告は本人申告。主張監査 c-035）
+- 主張の状態: 新規
+- メモ: 後の autoresearch（2026-03-06）が「単一ファイルだけを変更・固定時間予算・改善したら残す」という制約付きの設計を採る前段にあたる経験の表明。参照先: https://x.com/karpathy/status/2019851952033771710
+
 ### 2026-02-12: microgpt を公開した
 
 - 要約: 依存なし純 Python 200行で GPT の訓練と推論を行う単一ファイルの解説記事。gist、karpathy.ai のページ、Colab でも公開され、『これ以上短くできない』と自ら位置づけた。micrograd、makemore、nanoGPT 等の教育成果物の集大成とされる。
@@ -533,6 +570,34 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: あり（github-gist-microgpt。第3チャンクで gist の raw を実測し、200行・標準ライブラリのみであることを確認。主張監査 c-016）
 - 主張の状態: 新規
 - メモ: 参照先: https://karpathy.github.io/2026/02/12/microgpt/ 、https://karpathy.ai/microgpt.html
+### 2026-02-12: X で microgpt を発表し、同日のうちに 243 行から 200 行へ簡略化した
+
+- 要約: 同日のブログ記事（上の項目）と並行し、X で「New art project」として microgpt を発表した。発表時点では「243行の純粋な依存なし Python」で、これが GPT の学習と推論に必要なアルゴリズム内容のすべてであり他は効率のためだと述べた。その後スレッドで仕組み（原子的な数学演算への分解と micrograd による勾配計算）を説明し、テスト時計算を増やしたことで micrograd がさらに簡略化できることに気づき、同日 17:21 には 243 行から 200 行（約18%減）になったと報告、19:16 にも 200 行への到達を述べた。同日未明には、自分の2025-07-06の投稿を引用して DeepWiki とソフトウェアの可鍛性（malleability）を長文で論じ、@marksaroufim への返信では、LLM 時代のコードベースは「useful library code（legacy）」と「docs++」に二分され、torchao リポジトリが公式ドキュメントより良い fp8 学習のドキュメントになっていると述べた。
+- 原文引用: "New art project. Train and inference GPT in 243 lines"（発表投稿の冒頭）
+- 情報源: x-microgpt-announce-direct、x-microgpt-how-it-works-reply-direct、x-micrograd-simplified-200-reply-direct、x-microgpt-200-lines-reply-direct、x-deepwiki-malleability-quote-direct、x-docs-plus-plus-reply-direct、blog-ghio-microgpt、github-gist-microgpt
+- 出所の確かさ: 高（本人の X 投稿・返信を直接確認。gist の現行内容は第3チャンクで実測済み）
+- 内容の裏付け: あり（現行の200行・標準ライブラリのみであることは gist の raw 実測で確認（主張監査 c-016）。243行という発表時点の数値自体は本人申告のみ（主張監査 c-036））
+- 主張の状態: 再確認された（対象: microgpt は200行。同日のブログ記事の「200行」という記述は、X 上の発表（243行）から同日中に簡略化が進んだ結果であることが経緯として加わった）
+- メモ: ブログ記事の項目（2026-02-12: microgpt を公開した）と同日の X 側の記録。参照先: https://x.com/karpathy/status/2021694437152157847 、https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95
+### 2026-02-13: Simile への angel 関与を明かした
+
+- 要約: @joon_s_pk の Simile ローンチ投稿を引用して祝辞を述べ、自分が小口の angel として関与していることを明かした（「and I am excited to be involved as a small angel」）。あわせて、通常話す LLM は単一の作り込まれた人格を持つが、原理的には LLM の既定の人格はもっと柔軟でユーザーに適応でき、多様な人格（実在の人物を含む）を多くの目的のために実体化できるはずであり、これは驚くほど豊かな問題領域だと述べた。同日、microgpt について「200行の、呼吸できるコメント付きコード」だとも返信した。
+- 原文引用: "It's a surprisingly rich problem"（要旨の範囲での引用）
+- 情報源: x-simile-angel-quote-direct、x-microgpt-brush-strokes-reply-direct
+- 出所の確かさ: 高（本人の X 引用投稿を直接確認）
+- 内容の裏付け: なし（angel 関与は本人申告のみ。主張監査 c-037）
+- 主張の状態: 新規
+- メモ: 本人のスタートアップ関与の記録。参照先: https://x.com/karpathy/status/2022041235188580788
+### 2026-02-17: LLM は新規生成より翻訳が得意で、全ソフトウェアの書き直しが進むと述べた
+
+- 要約: @Thom_Wolf の投稿を引用し、LLM がソフトウェアの制約の景観を完全に変えるため、プログラミング言語と形式手法にとって非常に面白い時代だと述べた。兆候として、C から Rust への移植の勢いや、COBOL 等のレガシーコード更新への関心を挙げ、LLM は新規生成より翻訳が特に得意だ（元のコードベースが非常に詳細なプロンプトとして働き、具体的なテストを書く参照にもなるため）とした。Rust でさえ LLM 向けの目標言語として最適ではなく、どのような言語が最適か、人間への配慮をどこまで残すかが新しい問いであり、全ソフトウェアの大部分が何度も書き直されるだろうと述べた。同日の返信では、形式手法は critical regions には非常に魅力的だが、それ以外については実務上どうかと留保した。
+- 原文引用: "LLMs are *especially* good at translation compared to de novo generation"（要旨の範囲での引用）
+- 情報源: x-llm-translation-quote-direct、x-formal-methods-critical-reply-direct
+- 出所の確かさ: 高（本人の X 引用投稿を直接確認）
+- 内容の裏付け: なし（見立てと経験の表明。主張監査 c-038）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/karpathy/status/2023476423055601903
+
 ### 2026-03-06: autoresearch を公開した
 
 - 要約: GitHub に autoresearch を作成した（2026-11-04 時点でスター 99,212、本人のリポジトリで最大）。説明文によれば、単一 GPU 上の nanochat 訓練について AI エージェントが自動で研究を回す仕組み。
