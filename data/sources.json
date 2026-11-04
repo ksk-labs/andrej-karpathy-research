@@ -2520,6 +2520,87 @@
       "type": "本人のX返信（直接確認）",
       "url": "https://x.com/karpathy/status/2081193667529003247",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-lotr-opus5-threejs-post-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年8月分）。2026-08-02 12:00 JST 表示。通常投稿（スレッド起点、動画添付あり）。LLM のテストは「自転車に乗るペリカンの SVG」の領域を離れつつあるという主張。『指輪物語』の冒頭段落を与え、1M トークン予算（約$10）で Opus 5 に three.js 描画を依頼したところ、約2時間で約5,500行のコードを書き物語を手続き的に描画した。誰も時間をかけて書かないカスタムなものを LLM が開くことへの評価とハイパーカスタムな世界への期待の一方、世界／ゲーム領域は LLM の弱み（動画を効率的・ネイティブに知覚できない、ゲームをプレイして作業を監査できない）を露呈すると指摘。主張監査 c-066 の根拠。本人の文章中に外部リンクは無い（動画添付の再生確認は未実施）",
+      "title": "Karpathy のX投稿 2026-08-02（Opus 5 に1M トークンで『指輪物語』の three.js 描画を依頼した実験）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2083749667410727319",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-lotr-elevenlabs-voice-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年8月分）。2026-08-02 12:26 JST 表示。@cunkpyber への返信。8月2日の『指輪物語』three.js 作品の音声は ElevenLabs を使った。LLM は API を容易に使えるが、ここでは声にこだわり本人が手動で行った、という制作方法の申告。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-08-02（『指輪物語』作品の音声は ElevenLabs で手動制作）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2083756186663551388",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-lotr-source-published-selfreply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年8月分）。2026-08-03 01:10 JST 表示。8月2日のスレッドへの自己返信。@simonw の「ペリカン・オン・バイシクル」テストへの言及と、ソースをブラウザで再生・フォーク可能な形で公開したという告知。リンク先は Simon Willison の記事「The last six months in LLMs, illustrated by pelicans on bicycles」（https://simonwillison.net/2025/Jun/6/six-months-in-llms/、開封確認）と、本人の成果物ページ karpathy.ai/lotr-movie/（情報源 karpathy-ai-lotr-movie、開封確認）の2件。GTA VI より前に「GTA Hobbiton」が出るという冗談を含む",
+      "title": "Karpathy のX投稿 2026-08-03（『指輪物語』作品のソースを公開した告知）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2083948654377996480",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-procedural-videotovideo-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年8月分）。2026-08-03 05:45 JST 表示。@rainisto、@DavidmComfort への返信。ストーリーボードと制御には手続き的コードを、質感と見た目には video-to-video モデルを使うという組み合わせへの賛同。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-08-03（手続き的コードと video-to-video の組み合わせへの賛同）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2084017844455690558",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-program-length-vloss-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年8月分）。2026-08-03 08:20 JST 表示。@MattBeton への返信。いずれ ngram（テーブル）や決定木が、より小さいプログラム長（プログラム＋重みの合計）で優れた log 確率を与えるようになるのではないかという問い。25KB のユーザー空間で最良の検証損失モデルは何か、という問題提起。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-08-03（プログラム長あたりの検証損失をめぐる問い）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2084056739197108667",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-talking-to-computers-future-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年8月分）。2026-08-11 01:15 JST 表示。@jack_w_rae への返信。歴史的に、コンピュータに他の人間に話すように話しかけられなかった時代は奇妙に感じられるだろう、という展望。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-08-11（コンピュータへの話しかけ方をめぐる歴史的展望）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2086848998204473743",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-abstraction-breakdown-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年8月分）。2026-08-21 01:39 JST 表示。@ChrisJMcCormick への返信。エージェントが計算・単純作業・検証の多くを担える今、抽象化を壊すことが次第に魅力的になっている。多くの抽象化は、知性と注意力が有限だった世界の制約のために作られた、という主張。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-08-21（抽象化を壊すことが魅力的になっている）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2090478783895929036",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-microgpt-spec-ir-selfreply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年8月分）。2026-08-21 01:41 JST 表示。@ChrisJMcCormick 宛スレッドへの自己返信。外挿すると、spec は microgpt（スカラー値の Python と for ループ等）のようなもので、残りはすべてコンパイルの問題であり、PyTorch 等は出来の悪い IR にすぎない、という見方。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-08-21（spec は microgpt のようなもので、PyTorch は出来の悪い IR）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2090479399842054610",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "karpathy-ai-lotr-movie",
+      "note": "本人の公式サイト karpathy.ai 上の成果物ページ「A Long-expected Party」。2026-11-05 にログイン済みブラウザで開封して実在と内容を確認した（X 遡行 2026年8月分）。『指輪物語』第1章を題材に、LLM（Opus 5）が生成した three.js コードをブラウザで再生・フォーク可能な形で公開した映像作品のページ。関係: 2026-08-02 の実験投稿（x-lotr-opus5-threejs-post-direct）の成果物にあたり、2026-08-03 の本人の自己返信（x-lotr-source-published-selfreply-direct）からリンクされた。主張監査 c-066 では、成果物が公開されていることの確認材料とした（数値の内訳は本人申告のみ）",
+      "title": "A Long-expected Party（karpathy.ai/lotr-movie、『指輪物語』の three.js 映像作品）",
+      "type": "本人の公式サイト（成果物ページ）",
+      "url": "https://karpathy.ai/lotr-movie/",
+      "verified_on": "2026-11-05"
     }
   ]
 }
