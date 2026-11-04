@@ -2601,6 +2601,69 @@
       "type": "本人の公式サイト（成果物ページ）",
       "url": "https://karpathy.ai/lotr-movie/",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-megastructures-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年9月分）。2026-09-12 23:15 JST 表示。@rikarends への返信。大規模ソフトウェア工学プロジェクト（Linux 等）を「デジタルの巨大構造物（megastructures）」と常々見てきたという見方。見えないことが欺瞞的で、オフィスを歩いても画面を見てボタンを押す人々が散らばっているだけの間の抜けた光景になる、という指摘。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-09-12（ソフトウェアは「デジタルの巨大構造物」）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2098777547265950015",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-code-viz-3d-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年9月分）。2026-09-12 23:32 JST 表示。@rikarends への返信。コードの可視化は3Dであるべきだという構想。コードのモジュールを空間に集積させ、内部には private なデータ／コードを、境界には呼び出し側へ接続する public インターフェースを描き、共同作業者が飛び回って diff を放つような表現。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-09-12（コードの可視化は3Dであるべきだという構想）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2098781917076504752",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-stackoverflow-llm-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年9月分）。2026-09-13 02:37 JST 表示。@rcx86 への返信。StackOverflow で学習させることを思いついていれば、LLM がプロンプト可能な汎用 Q&A エンジンになると気づいたはずだった、という回顧。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-09-13（StackOverflow で学習させていればという回顧）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2098828290152944093",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-pareto-latency-demand-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年9月分）。2026-09-22 04:55 JST 表示。@willdepue への返信。ある種のモデルは、LLM のパレート最適曲線上の一点であり、より高い知性への競争のために投資が不足していた領域（思考なし・単一トークン・低遅延で許容できる知性）に、大きな顕在化した潜在需要があったという見解。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-09-22（低遅延・単一トークン領域の潜在需要というパレート曲線の見解）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2102124533729955960",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-gta-from-images-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年9月分）。2026-09-23 04:46 JST 表示。@alexalbert__ への返信。画像から GTA 的世界を作るアイデアへの愛好。任意の画像・動画（例: 1906年サンフランシスコの有名な歴史的映像）から本格的なカスタム GTA を構築し、その世界に入って動き回る構想。2026年8月の『指輪物語』three.js 実験（x-lotr-opus5-threejs-post-direct）の系譜に連なる関心。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-09-23（画像から GTA 的世界を構築する構想）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2102484651072016848",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-gi-si-terminology-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年9月分）。2026-09-26 01:56 JST 表示。@mitsuhiko への返信。AGI が ASI を導くという用語法は10年来のほぼ標準的な用語であり、Artificial を落とせば（冗長で、よりクリーン）GI／SI になる、という用語上の主張。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-09-26（AGI／ASI を GI／SI と略す用語論）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2103528977583546678",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-anthropic-threat-report-post",
+      "note": "Karpathy の勤務先 Anthropic の公式アカウント @AnthropicAI の投稿。これまでで最も詳細な脅威情報レポートの公表告知。2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）で確認した（X 遡行 2026年9月分）。2026-09-11 02:13 JST 表示。Karpathy がこの投稿をリポストした行動の記録として時系列へ登録するための根拠（リポスト行動は JST 9月11日 02:13〜09:00 の検索窓口で絞り込み、正確な時刻は未確認）。リンク先のレポート本体 https://www.anthropic.com/threat-intelligence-report-september-2026（タイトル「Detecting and countering misuse of AI: September 2026」。2025年12月〜2026年8月に Claude の悪用を妨害した7分野の事例）もカードから開封確認した",
+      "title": "Anthropic 公式のX投稿 2026-09-11（脅威情報レポートの公表告知）",
+      "type": "Anthropic公式のX投稿",
+      "url": "https://x.com/AnthropicAI/status/2098097512544444447",
+      "verified_on": "2026-11-05"
     }
   ]
 }
