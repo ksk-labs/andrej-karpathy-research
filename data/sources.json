@@ -2421,6 +2421,33 @@
       "type": "公式サイト（OpenAI）",
       "url": "https://openai.com/index/vpt/",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-claude-fable5-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年6月分）。2026-06-10 03:10 JST 表示。@claudeai の Claude Fable 5 発表投稿（引用元 2064394151441863006）への引用。Fable 5 は Mythos と同一の基盤モデルにセーフガードを追加したものだという説明、ベンチマークはすべてで SOTA かつ大差であること、長時間セッションで「本当に作業する」感覚がありメジャーバージョンアップに値する飛躍だという評価、Jevons のパラドックスにより能力向上で利用は増えるという見方を示した。外部リンクは無い。2026-05-20 の Anthropic 加入後、本人が勤務先の製品について言及し始めた時期の投稿であり、主張監査 c-064 の根拠",
+      "title": "Karpathy のX投稿 2026-06-10（Claude Fable 5 への評価）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2064409694761054332",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-claude-tag-third-redesign-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年6月分）。2026-06-24 07:26 JST 表示。@claudeai の「Introducing Claude Tag」投稿への引用（引用元の status ID は未取得）。Claude Tag は組織全体の人間活動と並列（inline）に Claude がチームへ加わる新しいパラダイムだという主張を示し、LLM UI/UX の第3の大きな再設計（第1は訪れるウェブサイト、第2はダウンロードするアプリ、第3は自己完結・持続・非同期で組織全体のツールと文脈を持つ実体）という位置づけを示した。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-06-24（Claude Tag は LLM UI/UX の第3の再設計）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2069547676849557725",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-claude-tag-slack-work-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年6月分）。2026-06-24 11:01 JST 表示。@salomon_diei への返信。Claude Tag とみられる製品について、基本アイデアは簡単で v0 はハッカソン級だが、本製品は企業級デプロイで「実際に動く」水準に近く、社内の実験と反復の結果であると述べた。大半のコードを書き、深く統合され、マルチプレイヤーで全員がマネージャー感覚になる働き方であり、Slack 上の LLM Q&A＋RAG でも OpenClaw 類似でもなく全く異なる働き方だとして、「自分は今や Slack から仕事をしている」という本人の作業実態の申告を含む。外部リンクは無い",
+      "title": "Karpathy のX投稿 2026-06-24（Claude Tag の企業級デプロイと「Slack から仕事をしている」）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2069601818540392669",
+      "verified_on": "2026-11-05"
     }
   ]
 }
