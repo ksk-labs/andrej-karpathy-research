@@ -259,10 +259,10 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/llama2.c
 ### 2023-11-23: 一般向け講演『Intro to Large Language Models』を公開した
 
-- 要約: 本人チャンネルに1時間の LLM 入門講演を公開。LLM の訓練の全体像から RLHF、jailbreak までを一般向けに通しで説明する、彼の LLM 解説の基準点となる動画。
-- 原文引用: 引用なし（動画の内容の精査は字幕・音声の確認が残るため、ここでは公開の事実と位置づけのみを記録する）
-- 情報源: yt-intro-llms
-- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認）
+- 要約: 本人チャンネルに1時間の LLM 入門講演を公開（元は Scale AI のイベントでの30分講演を再録したものだと冒頭で述べる）。LLM はパラメータファイルと実行コードの「2ファイル」だという枠組みで、Llama 2（70B）を例に推論と訓練（訓練はインターネットの圧縮）、LLM OS の比喩、System 1 と System 2、jailbreak や prompt injection 等のセキュリティまでを一般向けに通しで説明する、彼の LLM 解説の基準点となる動画。
+- 原文引用: 引用なし（内容は第三者の字幕由来書き起こしで確認した範囲であり、公式字幕・音声の直接確認は未了のため逐語引用はしない）
+- 情報源: yt-intro-llms、candobear-intro-llms-transcript
+- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認。内容の骨子は第三者の書き起こしによる確認であり、逐語の確かさは未確認）
 - 内容の裏付け: 対象外（動画の公開自体が主題）
 - 主張の状態: 新規
 - メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=zjkBMFhNj_g
@@ -334,19 +334,19 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 
 ### 2025-02-06: 『Deep Dive into LLMs like ChatGPT』を公開した
 
-- 要約: 一般向けの LLM 深掘り動画（約3時間31分とされる）。事前学習から SFT、強化学習までの仕組みを、数式ではなく仕組みの理解として通しで解説する長編。
-- 原文引用: 引用なし（内容の精査は字幕・音声の確認が残るため、公開の事実と位置づけのみを記録する）
-- 情報源: yt-deep-dive-llms
-- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認）
+- 要約: 一般向けの LLM 深掘り動画（約3時間31分）。事前学習（FineWeb 等のデータ構築、tokenization、神経網の訓練と推論）から SFT、強化学習と思考モデル、LLM の心理学と hallucination、将来展望までを、数式ではなく仕組みの理解として通しで解説する長編。
+- 原文引用: 引用なし（内容は第三者の字幕由来書き起こしで確認した範囲であり、公式字幕・音声の直接確認は未了のため逐語引用はしない。書き起こしは自動字幕由来で "Chachi PT" 等の誤りを含む）
+- 情報源: yt-deep-dive-llms、opentools-deep-dive-transcript
+- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認。内容の骨子は第三者の書き起こしによる確認であり、逐語の確かさは未確認）
 - 内容の裏付け: 対象外（動画の公開自体が主題）
 - 主張の状態: 新規
 - メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=7xTGNNLPyMI
 ### 2025-02-28: 『How I use LLMs』を公開した
 
-- 要約: 本人の LLM の使い方を実演・解説した動画（約2時間11分とされる）。彼の AI 活用の実践（対話相手としての使い方、学習や調べ物への組み込み方等）を本人がまとめて示した一次資料として位置づける。
-- 原文引用: 引用なし（内容の精査は字幕・音声の確認が残るため、公開の事実と位置づけのみを記録する）
-- 情報源: yt-how-i-use-llms
-- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認）
+- 要約: 本人の LLM の使い方を実演・解説した動画（約2時間11分）。『Deep Dive into LLMs』の続編の実用編であり、主要 LLM サービス（ChatGPT、Claude、Gemini、Grok 等）の比較、tool use、thinking models の使い分け等を本人がまとめて示した、彼の AI 活用の実践の一次資料として位置づける。
+- 原文引用: 引用なし（内容は第三者の字幕由来書き起こしで確認した範囲であり、公式字幕・音声の直接確認は未了のため逐語引用はしない）
+- 情報源: yt-how-i-use-llms、usetranscribe-how-i-use-llms
+- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認。内容の骨子は第三者の書き起こしによる確認であり、逐語の確かさは未確認）
 - 内容の裏付け: 対象外（動画の公開自体が主題）
 - 主張の状態: 新規
 - メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=EWvNQjAaOHw
@@ -380,13 +380,13 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 
 ### 2025-06-17: YC AI Startup School で『Software Is Changing (Again)』を講演し、Software 3.0 を提唱した
 
-- 要約: Software 3.0 の原典と目される講演（動画は Y Combinator 公式チャンネルに 2025-06-19 公開）。2件の第三者書き起こしの一致する範囲では、Software 1.0＝コード、2.0＝重み、3.0＝英語のプロンプトが LLM をプログラムすることであり、LLM は utility／fab／OS の性質を併せ持つ新しい計算機だとした。『people spirits』としての LLM の心理学、部分的な自動化のアプリ設計、Iron Man suit の比喩（自律性のスライダー）も骨子に含まれる。
-- 原文引用: 引用なし（本チャンクでは動画の音声自体を確認していないため、逐語引用はしない。書き起こしは第三者のもの）
-- 情報源: yc-software-is-changing-again、singjupost-software-3-0-transcript、blog-bear-sequoia-ascent-2026
-- 出所の確かさ: 中（講演の実在と日付は YC 公式チャンネルの動画で確認できるが、発言内容は第三者の書き起こし2件の一致による。動画の格付け規則により、音声確認までは内容を格付け3相当として扱う）
-- 内容の裏付け: なし（本人が 2026-04-30 の Sequoia 要約で Software 3.0 を自らの概念として再述していることが、概念の存在についての本人の裏付けになる。主張監査 c-023）
+- 要約: Software 3.0 の原典たる講演（動画は Y Combinator 公式チャンネルに 2025-06-19 公開）。Software 1.0＝コード、2.0＝重み、3.0＝英語のプロンプトが LLM をプログラムすることであり、LLM は utility／fab／OS の性質を併せ持つ新しい計算機で、その計算はいま「1960年代」相当のタイムシェアリング期にあるとした。『people spirits』としての LLM の心理学（記憶の偏り、ハルシネーション、gullibility 等）、部分自律アプリの設計（Cursor、Perplexity を例に、文脈管理と複数モデルの編成、GUI による監査、autonomy slider）、生成‐検証ループを速く回すことと「AI をリードに繋ぐ」こと、Tesla Autopilot の教訓を踏まえた「decade of agents」、Iron Man の suit の比喩、vibe coding と MenuGen、エージェント向けに作ること（llms.txt の提案）までを骨子とする。
+- 原文引用: 引用なし（動画の音声自体は未確認のため、逐語引用はしない。書き起こしは第三者のもの）
+- 情報源: yc-software-is-changing-again、singjupost-software-3-0-transcript、ulisten-software-3-0-transcript、videotobe-software-3-0-transcript、blog-bear-sequoia-ascent-2026
+- 出所の確かさ: 中（講演の実在と日付は YC 公式チャンネルの動画で確認できる。発言内容は 2026-11-04 の精査で第三者の書き起こし4件（singjupost、uListen、videotobe、pastebin）の一致により骨子を確認した。動画の格付け規則により、音声確認までは内容を格付け3相当として扱う）
+- 内容の裏付け: なし（本人が 2026-04-30 の Sequoia 要約で Software 3.0 を自らの概念として再述していることが、概念の存在についての本人の裏付けになる。主張監査 c-023 は書き起こし4件の一致により独立裏付けありへ更新済み）
 - 主張の状態: 再確認された（対象: Software 2.0 の枠組み（2017）を 3.0 へ拡張）
-- メモ: 留保: 編集の有無と完全性は未確認。原典の音声確認（本人チャンネル外の講演の確認作業）は今後の動画精査で行う。参照先: https://www.youtube.com/watch?v=LCEmiRjPEtQ
+- メモ: 留保: 編集の有無と完全性は未確認。音声確認は未了（2026-11-04 の精査で yt-dlp は YouTube のボットチェックにより字幕取得が遮断され、timedtext は到達不可だった）。参照先: https://www.youtube.com/watch?v=LCEmiRjPEtQ
 ### 2025-10-01: LLM は動物ではなく幽霊（ghosts）を召喚するものだと論じた
 
 - 要約: 『Animals vs Ghosts』。Sutton の Dwarkesh Podcast 出演への応答として、今日のフロンティア LLM 研究は動物を作ることではなく幽霊を召喚することだとした。事前学習は『我々の出来の悪い進化』であり、Bitter Lesson はプラトニックな追求対象だとも述べた。

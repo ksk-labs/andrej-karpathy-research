@@ -607,7 +607,7 @@
   {
    "grade": 1,
    "id": "yt-intro-llms",
-   "note": "2023-11-23（JST）公開。一般向け1時間の LLM 入門講演。",
+   "note": "2023-11-23（JST）公開。一般向け1時間の LLM 入門講演。2026-11-04 の精査（第7チャンク）で、第三者の字幕由来書き起こし（candobear-intro-llms-transcript）により内容の骨子（LLM はパラメータファイルと実行コードの2ファイル、訓練はインターネットの圧縮、LLM OS の比喩、System 1 と System 2、jailbreak 等のセキュリティ）を確認した。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。",
    "title": "[1hr Talk] Intro to Large Language Models",
    "type": "本人のYouTube動画",
    "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
@@ -634,7 +634,7 @@
   {
    "grade": 1,
    "id": "yt-deep-dive-llms",
-   "note": "2025-02-06（JST）公開。一般向けの LLM 深掘り（約3時間31分とされる。長さは動画ページでの確認が残る）。",
+   "note": "2025-02-06（JST）公開。一般向けの LLM 深掘り（約3時間31分）。2026-11-04 の精査（第7チャンク）で、第三者の字幕由来書き起こし（opentools-deep-dive-transcript）により内容の骨子（事前学習のデータ構築と tokenization、ベースモデル、SFT、RLHF、thinking models、LLM の心理学と hallucination）を確認した。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。",
    "title": "Deep Dive into LLMs like ChatGPT",
    "type": "本人のYouTube動画",
    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
@@ -643,7 +643,7 @@
   {
    "grade": 1,
    "id": "yt-how-i-use-llms",
-   "note": "2025-02-28（JST）公開。本人の LLM の使い方の実演・解説（約2時間11分とされる）。彼の AI 活用法の一次資料。",
+   "note": "2025-02-28（JST）公開。本人の LLM の使い方の実演・解説（約2時間11分）。彼の AI 活用法の一次資料。2026-11-04 の精査（第7チャンク）で、第三者の字幕由来書き起こし（usetranscribe-how-i-use-llms）と章立ての要約により、主要 LLM サービスの比較、tool use、thinking models の使い分け等の構成を確認した。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。",
    "title": "How I use LLMs",
    "type": "本人のYouTube動画",
    "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
@@ -652,7 +652,7 @@
   {
    "grade": 3,
    "id": "yc-software-is-changing-again",
-   "note": "Y Combinator 公式チャンネルに 2025-06-19 公開。2025-06-17 の YC AI Startup School での keynote とされ、Software 3.0 の原典と目される。本チャンクでは音声自体の確認をしていないため、発言内容の根拠としては格付け3として扱い、音声確認後に格上げを検討する。実在とイベントの対応は複数の書き起こしの一致と本人の Sequoia 要約（blog-bear-sequoia-ascent-2026）での Software 3.0 言及で corroborate した。",
+   "note": "Y Combinator 公式チャンネルに 2025-06-19 公開。2025-06-17 の YC AI Startup School での keynote とされ、Software 3.0 の原典と目される。本チャンクでは音声自体の確認をしていないため、発言内容の根拠としては格付け3として扱い、音声確認後に格上げを検討する。実在とイベントの対応は複数の書き起こしの一致と本人の Sequoia 要約（blog-bear-sequoia-ascent-2026）での Software 3.0 言及で corroborate した。2026-11-04 の精査（第7チャンク）で、書き起こしは計4件（singjupost、uListen、videotobe、pastebin）となり、Software 3.0 の定義部をはじめ骨子の文言が相互に一致することを確認した。ただし音声の直接確認は未了のため、格付け3のまま据え置く。",
    "title": "Andrej Karpathy: Software Is Changing (Again) - Y Combinator",
    "type": "講演動画（第三者チャンネル）",
    "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
@@ -670,7 +670,7 @@
   {
    "grade": 1,
    "id": "github-gist-microgpt",
-   "note": "microgpt のコード本体（gist）。2026-11-04 に raw を取得して実測: 200行（splitlines 基準、最終行に改行なし）、import は標準ライブラリ（os、math、random、urllib.request）のみで、依存なし純 Python という本人の主張と一致した。",
+   "note": "microgpt のコード本体（gist）。2026-11-04 に raw を取得して実測: 200行（splitlines 基準、最終行に改行なし）、import は標準ライブラリ（os、math、random、urllib.request）のみで、依存なし純 Python という本人の主張と一致した。2026-11-04 の精査（第7チャンク）で gist のリビジョン履歴13件（2026-02-11〜02-16）を取得したが、各リビジョンの内容取得は GitHub API が 502 を返して失敗し、243行版の直接実測は未了（主張監査 c-036）。",
    "title": "karpathy/microgpt (gist)",
    "type": "本人のGitHub（gist）",
    "url": "https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95",
@@ -1097,6 +1097,78 @@
    "title": "LLM は翻訳が得意で全ソフトウェアの書き直しが進むと述べた引用投稿",
    "type": "本人のX引用投稿（直接確認）",
    "url": "https://x.com/karpathy/status/2023476423055601903",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "tesla-ai-day-2021",
+   "note": "Tesla 公式チャンネルに公開された AI Day（2021-08-19）のイベント記録。本人が Director of AI として Autopilot のビジョンについて講演したことが、イベント記録と複数媒体の同時期報道で確認できる。2026-11-04 の精査（第7チャンク）で登録し、主張監査 c-002 の裏付けに使った。",
+   "title": "Tesla AI Day (2021) - Tesla 公式チャンネル",
+   "type": "講演動画（企業公式チャンネル）",
+   "url": "https://www.youtube.com/watch?v=j0z4FweCy4M",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "paper-ilsvrc-2015",
+   "note": "本人共著の査読論文（International Journal of Computer Vision、2015）。Section 6.4（Table 9）に、Annotator A1 の人間の誤り率 5.1%（テスト画像1500枚）と、同じサンプルでの GoogLeNet の誤り率 6.8%（全テストセットでは 6.7%）が記録されている。2026-11-04 の精査（第7チャンク）で照合し、主張監査 c-010 の裏付けに使った。",
+   "title": "ImageNet Large Scale Visual Recognition Challenge (Russakovsky et al., arXiv:1409.0575)",
+   "type": "学術論文（共著）",
+   "url": "https://arxiv.org/abs/1409.0575",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "ulisten-software-3-0-transcript",
+   "note": "YC 講演『Software Is Changing (Again)』の全文書き起こし（8,347語。字幕由来とみられる）。2026-11-04 の精査（第7チャンク）で singjupost 版・videotobe 版・pastebin 版と定義部を突き合わせ、一致を確認した。第三者の生成物のため格付け3。",
+   "title": "Software Is Changing (Again) 書き起こし (uListen)",
+   "type": "第三者の書き起こし",
+   "url": "https://ulisten.ai/channels/y-combinator/andrej-karpathy-software-is-changing-again_LCEmiRjPEtQ/transcript",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "videotobe-software-3-0-transcript",
+   "note": "YC 講演『Software Is Changing (Again)』の別の全文書き起こし。定義部の文言が singjupost 版・uListen 版と一致することを 2026-11-04 の精査（第7チャンク）で確認した。第三者の生成物のため格付け3。",
+   "title": "Software Is Changing (Again) 書き起こし (videotobe)",
+   "type": "第三者の書き起こし",
+   "url": "https://videotobe.com/play/youtube/LCEmiRjPEtQ",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "opentools-deep-dive-transcript",
+   "note": "『Deep Dive into LLMs like ChatGPT』の全文書き起こし（YouTube 自動字幕由来）と AI 要約を併載するページで、サイト側も字幕の誤りの可能性を注記している。2026-11-04 の精査（第7チャンク）で内容の骨子の確認に使用した。逐語の根拠には使わない。",
+   "title": "Deep Dive into LLMs like ChatGPT 書き起こし (opentools.ai)",
+   "type": "第三者の書き起こし",
+   "url": "https://opentools.ai/youtube-summary/deep-dive-into-llms-like-chatgpt",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "candobear-intro-llms-transcript",
+   "note": "『Intro to Large Language Models』の字幕由来の全文書き起こし。2026-11-04 の精査（第7チャンク）で内容の骨子の確認に使用した。逐語の根拠には使わない。",
+   "title": "Intro to Large Language Models 書き起こし (candobear)",
+   "type": "第三者の書き起こし",
+   "url": "https://gpt.candobear.com/videos/andrej-karpathy-intro-to-large-language-models",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "usetranscribe-how-i-use-llms",
+   "note": "『How I use LLMs』の字幕由来の全文書き起こし（PDF、131分）。2026-11-04 の精査（第7チャンク）で冒頭と構成の確認に使用した。逐語の根拠には使わない。",
+   "title": "How I use LLMs 書き起こし (usetranscribe)",
+   "type": "第三者の書き起こし",
+   "url": "https://www.usetranscribe.io/yt/EWvNQjAaOHw/transcript.pdf",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 2,
+   "id": "techfundingnews-simile-series-a",
+   "note": "Simile の Series B を報じる記事で、Series A（2026-02-12、Index Ventures 主導、$100M）の個人投資家として本人の名を挙げる。他媒体（Sourcery、Implicator、Substack 等）の投資家一覧とも一致する。2026-11-04 の精査（第7チャンク）で登録し、主張監査 c-037 の裏付けに使った。",
+   "title": "Simile bags $200M at $2B, five months after $100M Series A (TechFundingNews)",
+   "type": "媒体記事（資金調達の報道）",
+   "url": "https://techfundingnews.com/simile-bags-200m-at-2b-five-months-after-100m-series-a-to-predict-what-humans-will-do-before-ai-gets-it-wrong/",
    "verified_on": "2026-11-04"
   }
  ]

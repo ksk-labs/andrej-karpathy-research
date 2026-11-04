@@ -33,7 +33,8 @@
 - 手がかり: Medium プロフィールの一覧表示は 8 件まで確認できた。Software 2.0 は Medium（2017-11-11）が原典であることを確認済み。
 - 進展（2026-11-04、第2チャンク）: Software 2.0（medium-software-2-0）と backprop 論（medium-backprop）は全文精読した。Medium のアーカイブページは到達できず、プロフィール一覧で確認できたのは8件のまま（残り6件は題名と抜粋のみ確認し、本文精読は未了）。Software 3.0 については、Sequoia Ascent 2026 の要約（blog-bear-sequoia-ascent-2026、2026-04-30）に定義の整理が載るが、これは LLM 生成の要約であり原典ではない。原典と目される講演の一次確認は YouTube チャンクで行う。
 - 進展（2026-11-04、第3チャンク）: Medium は全8件で確定した。公式 RSS（medium.com/feed/@karpathy）が 2015-11-15 の最古記事から 2017-11-11 の Software 2.0 まで全8件の全文（content）を含んでおり、プロフィールで確認していた8件と一致した。残り6件は RSS の全文で精読し、個別の情報源として登録した（medium-vr、medium-iclr-arxiv-sanity、medium-trends-ml、medium-icml-stats、medium-alphago、medium-cs183c）。Software 3.0 の原典は 2025-06-17 の YC AI Startup School 講演『Software Is Changing (Again)』（Y Combinator 公式チャンネル、2025-06-19 公開）と特定した。ただし動画の音声自体の確認はしておらず、発言内容は第三者書き起こし2件の一致に依る（主張監査 c-023）。
-- 状態: 一部解決（Medium は解決。Software 3.0 は原典を特定したが音声確認が未了）
+- 進展（2026-11-04、第7チャンク）: Software 3.0 の発言内容について、書き起こしが計4件（singjupost、uListen、videotobe、pastebin）となり、定義部と骨子の文言が相互に一致することを確認した（主張監査 c-023 は独立裏付けありへ更新）。残る作業は音声の直接確認のみで、字幕取得経路の確保が課題として残る（2026-11-04 の精査で yt-dlp は YouTube のボットチェックにより遮断され、video.google.com の timedtext は到達不可だった）。また講演棚卸しの手がかりとして、blumify.io に『The Future of AI Is a Graph』（動画 ID Rlk0GLRWwTI、「OpenAI 復帰の1週間後」の講演とされる）の書き起こしがあり、State of GPT（Microsoft Build 2023）とは別物かどうか未同定のまま残る。
+- 状態: 一部解決（Medium は解決。Software 3.0 は原典を特定し内容の骨子も書き起こし4件で確認したが、音声確認が未了）
 
 ### oq-007: autoresearch の位置づけと本人の説明
 
