@@ -128,6 +128,34 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（教育論の表明が主題）
 - 主張の状態: 新規
 - メモ: この『leaky abstraction』の枠組みは2019年の訓練レシピ記事で再び使われる（再確認）。参照先: https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b
+
+### 2017-01-17: VR は『まだその時ではない』と、技術の時期尚早を論じた
+
+- 要約: 『Virtual Reality: still not quite there, again.』1990年代末の最初の VR 体験以来の回顧として、VR は想像しやすいが実行が難しい技術であり、時期が来るまで待つしかなかったとした。本人の技術の成熟に対する見方（誇張された予期と長い停滞）を示す初期の文章。
+- 原文引用: "some technical advances are too easy to imagine, but too hard to execute"（要旨の範囲での引用）
+- 情報源: medium-vr
+- 出所の確かさ: 高（本人の Medium の一次記録。2026-11-04 に公式 RSS の全文で精読）
+- 内容の裏付け: 対象外（技術観の表明）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.medium.com/virtual-reality-still-not-quite-there-again-5f51f2b43867
+### 2017-04-07: arxiv-sanity のデータで論文審査と ML 動向を分析した
+
+- 要約: 自作の論文管理基盤 arxiv-sanity を使った分析2件。ICLR 2017 の採否と利用者のライブラリ登録数を突き合わせ（2017-03-14）、論文28,303件のデータでフレームワーク言及率などの ML 動向を観察した（2017-04-07）。論文の洪水を個人の道具で捌くという本人の基盤志向の初期例。
+- 原文引用: "it is a battle between top down and bottom up"（ICLR 記事。要旨の範囲での引用）
+- 情報源: medium-iclr-arxiv-sanity、medium-trends-ml
+- 出所の確かさ: 高（本人の Medium の一次記録。2026-11-04 に公式 RSS の全文で精読）
+- 内容の裏付け: なし（本人の集計の報告）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.medium.com/iclr-2017-vs-arxiv-sanity-d1488ac5c131 、https://karpathy.medium.com/a-peek-at-trends-in-machine-learning-ab8a1085a106
+### 2017-05-31: AlphaGo は標準技術の新規な組み合わせであり、基本的な突破ではないと評価した
+
+- 要約: 『AlphaGo, in context』。AlphaGo の構成要素（行動クローン、REINFORCE、価値関数、MCTS）は比較的標準的で、組み合わせの新規さと実行の見事さが本体であり、RL の基本的なアルゴリズムの突破ではないとした。あわせて AlphaGo は囲碁だけの狭い AI であることも明記した。
+- 原文引用: "AlphaGo does not by itself use any fundamental algorithmic breakthroughs"（要旨の範囲での引用）
+- 情報源: medium-alphago
+- 出所の確かさ: 高（本人の Medium の一次記録。2026-11-04 に公式 RSS の全文で精読）
+- 内容の裏付け: 対象外（評価の表明）
+- 主張の状態: 新規
+- メモ: 参照先: https://karpathy.medium.com/alphago-in-context-c47718cb95a5
 ### 2017-2022: Tesla の Director of AI として Autopilot のコンピュータビジョンチームを率いた
 
 - 要約: 公式サイトの経歴では、2017-2022 に Tesla の Director of AI として Autopilot のコンピュータビジョンチームを率い、社内データラベリング、神経網の訓練、カスタム推論チップへの展開を担当したと本人が記している。
@@ -164,6 +192,25 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（工程論の表明が主題）
 - 主張の状態: 再確認された（対象: backprop／神経網訓練は leaky abstraction という2016年の主張）
 - メモ: 参照先: https://karpathy.github.io/2019/04/25/recipe/
+
+### 2020-04-13: micrograd を公開した（最小の autograd エンジン）
+
+- 要約: スカラー値だけを扱う autograd エンジンを約100行、神経網ライブラリを約50行で実装した教育用リポジトリ。後方伝播を DAG 上の逆モード自動微分として最小形で示す。README は後に、この設計を発展させた microgpt を『完全なアルゴリズムの単一ファイル』として参照する。
+- 原文引用: "A tiny Autograd engine (with a bite!)"（README の冒頭）
+- 情報源: github-karpathy-micrograd
+- 出所の確かさ: 高（本人の GitHub リポジトリ。README を 2026-11-04 に精読）
+- 内容の裏付け: なし（行数等の数値は主張監査 c-018）
+- 主張の状態: 新規
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/micrograd
+### 2020-08-17: minGPT を公開した（最小で教育的な GPT 実装）
+
+- 要約: GPT の訓練と推論の PyTorch 再実装。『GPT は複雑なモデルではない』としてモデル定義を約300行に収め、小さく読みやすく教育的にすることを狙った。後の注記（2023-01）で semi-archived とし、教育一辺倒から『teeth（実用的な切れ味）』を持つ方向へ転じた後継 nanoGPT を明示した。
+- 原文引用: "minGPT tries to be small, clean, interpretable and educational"
+- 情報源: github-karpathy-mingpt
+- 出所の確かさ: 高（本人の GitHub リポジトリ。README を 2026-11-04 に精読）
+- 内容の裏付け: 対象外（設計方針の表明）
+- 主張の状態: 新規
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/minGPT
 ### 2021-03-27: 短編小説『Forward Pass』を公開した
 
 - 要約: 大規模言語モデルの forward pass の内部で意識が生じる一人称の短編（フィクション）。GPT-3 の Turing test 記事が着想源とされる。本人の AI 観の素材として記録する。
@@ -182,6 +229,43 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（本人の再現実験の報告。数値の独立裏付けは主張監査 c-012）
 - 主張の状態: 新規
 - メモ: 再現コードは karpathy/lecun1989-repro（GitHub 棚卸しで登録済み）。参照先: https://karpathy.github.io/2022/03/14/lecun1989/
+
+### 2022-08-17: 動画講義シリーズ『Neural Networks: Zero to Hero』を開始した
+
+- 要約: YouTube で micrograd 講義を開始し、以降 makemore 5講（bigram、MLP、BatchNorm、手計算 backprop、WaveNet)、GPT の一からの実装（2023-01-18)、GPT Tokenizer（2024-02-21）まで全8講を公開した。対応ノートブックは nn-zero-to-hero リポジトリ（2022-09-08 作成）に集約される。『一からコードを書きながら共に訓練する』形式が本人の教育法の中核。
+- 原文引用: "A course on neural networks that starts all the way at the basics."（nn-zero-to-hero README）
+- 情報源: yt-micrograd-lecture、yt-makemore-intro、yt-makemore-mlp、yt-makemore-batchnorm、yt-makemore-backprop-ninja、yt-makemore-wavenet、yt-build-gpt、yt-gpt-tokenizer、github-karpathy-nn-zero-to-hero
+- 出所の確かさ: 高（本人の YouTube チャンネルの動画一覧を 2026-11-04 にチャンネルページと公式 RSS で確定し、対応リポジトリの README を精読）
+- 内容の裏付け: あり（各講義の対応コードが micrograd、makemore、minbpe 等のリポジトリとして実在する）
+- 主張の状態: 新規
+- メモ: 動画の台帳は data/videos-ledger.jsonl。参照先: https://github.com/karpathy/nn-zero-to-hero
+### 2022-12-28: nanoGPT を公開した（教育から『teeth』への転向）
+
+- 要約: minGPT の書き直し。単純さと読みやすさを保ちつつ、教育専用から中規模 GPT の実訓練（GPT-2 124M を 8xA100 で約4日）を再現できる実用性を優先した（train.py と model.py が各約300行）。2025-11 の README 更新では旧式化（deprecated）を宣言し、後継として nanochat を案内している。
+- 原文引用: "a rewrite of minGPT that prioritizes teeth over education"
+- 情報源: github-karpathy-nanogpt
+- 出所の確かさ: 高（本人の GitHub リポジトリ。README を 2026-11-04 に精読）
+- 内容の裏付け: なし（訓練日数等の数値は主張監査 c-019）
+- 主張の状態: 新規
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/nanoGPT
+### 2023-07-23: llama2.c を公開した（Llama 2 推論を素の C 1ファイルで）
+
+- 要約: Llama 2 アーキテクチャを PyTorch で訓練し、推論は約700行の素の C 単一ファイル（run.c）で行う『fullstack』な最小実装。領域を狭くすれば（TinyStories）小さなモデルでも驚くほど強い性能が出るという設計判断を明示した。llama.cpp への対抗として、単純・最小・教育的であることを選んだとしている。
+- 原文引用: "I wanted something super simple, minimal, and educational"（要旨の範囲での引用）
+- 情報源: github-karpathy-llama2-c
+- 出所の確かさ: 高（本人の GitHub リポジトリ。README を 2026-11-04 に精読）
+- 内容の裏付け: 対象外（リポジトリ自体のメタデータと設計の表明）
+- 主張の状態: 新規
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/llama2.c
+### 2023-11-23: 一般向け講演『Intro to Large Language Models』を公開した
+
+- 要約: 本人チャンネルに1時間の LLM 入門講演を公開。LLM の訓練の全体像から RLHF、jailbreak までを一般向けに通しで説明する、彼の LLM 解説の基準点となる動画。
+- 原文引用: 引用なし（動画の内容の精査は字幕・音声の確認が残るため、ここでは公開の事実と位置づけのみを記録する）
+- 情報源: yt-intro-llms
+- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認）
+- 内容の裏付け: 対象外（動画の公開自体が主題）
+- 主張の状態: 新規
+- メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=zjkBMFhNj_g
 ### 2023-2024: OpenAI へ復帰し、midtraining と合成データ生成の新チームを構築
 
 - 要約: 公式サイトの冒頭では、OpenAI へ戻り、midtraining と合成データ生成に取り組む新しいチームを作ったと本人が記している（見出しの期間表記は 2023 - 2024）。
@@ -191,6 +275,25 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし
 - 主張の状態: 新規
 - メモ: 退任の時期と経緯の一次確認は未了。参照先: https://karpathy.ai/
+
+### 2024-02-21: 『Let's build the GPT Tokenizer』講義と minbpe を公開した
+
+- 要約: Zero to Hero 第8講で GPT 系トークナイザを一から実装し、LLM の多くの問題は tokenization に遡れると指摘した。対応コード minbpe は 2024-02-16 に公開されたバイトレベル BPE の最小実装（Basic／Regex／GPT4 の3実装）。
+- 原文引用: "The Tokenizer is a necessary and pervasive component of Large Language Models"（nn-zero-to-hero README の講義説明。要旨の範囲での引用）
+- 情報源: yt-gpt-tokenizer、github-karpathy-minbpe
+- 出所の確かさ: 高（本人の YouTube と GitHub。README を 2026-11-04 に精読）
+- 内容の裏付け: あり（講義と対応コードの双方が実在する）
+- 主張の状態: 新規
+- メモ: 参照先: https://www.youtube.com/watch?v=zduSFxRajkE 、https://github.com/karpathy/minbpe
+### 2024-04-08: llm.c を公開した（素の C/CUDA による LLM 訓練）
+
+- 要約: PyTorch や cPython に依存せず、素の C/CUDA で LLM 訓練を行うリポジトリ。GPT-2／GPT-3 系の再現を主眼とし、PyTorch 参照実装（nanoGPT の変形）を併置する。約1,000行の CPU 参照実装（train_gpt2.c）を『clean code』として持ち、README は当時 PyTorch Nightly より約7%速いと記す。
+- 原文引用: "LLMs in simple, pure C/CUDA"（README の冒頭）
+- 情報源: github-karpathy-llm-c
+- 出所の確かさ: 高（本人の GitHub リポジトリ。README を 2026-11-04 に精読）
+- 内容の裏付け: なし（速度の数値は本人の README の記述のまま。主張監査 c-020）
+- 主張の状態: 新規
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/llm.c
 ### 2024-05-27: LLM101n のリポジトリを公開
 
 - 要約: GitHub に LLM101n のリポジトリを作成した（2026-11-04 時点でスター 37,481）。Eureka Labs の最初の製品とされる学部課程の受け皿。
@@ -199,7 +302,17 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 出所の確かさ: 高（GitHub のプラットフォームメタデータ）
 - 内容の裏付け: あり（eurekalabs-site が LLM101n を最初の製品と明記）
 - 主張の状態: 新規
-- メモ: リポジトリの現在の状態（アーカイブか否か等）は oq-002。参照先: https://github.com/karpathy/LLM101n
+- メモ: リポジトリの状態は 2026-11-04 に確定した。README は『this course does not yet exist. It is current being developed by Eureka Labs. Until it is ready I am archiving this repo』と明記し、GitHub API でも archived: true を確認した（oq-002 の一部解決）。参照先: https://github.com/karpathy/LLM101n
+
+### 2024-06-10: 『Let's reproduce GPT-2 (124M)』講義を公開した
+
+- 要約: build-nanogpt リポジトリの段階的で清書されたコミット履歴に沿い、空のファイルから GPT-2（124M）の再現までを歩く講義動画。今日では再現は約1時間・約10ドルで足りるという時代の変化も README で指摘している。
+- 原文引用: "reproducing it is a matter of ~1hr and ~$10"（build-nanogpt README。要旨の範囲での引用）
+- 情報源: yt-reproduce-gpt2、github-karpathy-build-nanogpt
+- 出所の確かさ: 高（本人の YouTube と GitHub。README を 2026-11-04 に精読）
+- 内容の裏付け: なし（時間と費用は本人の記述のまま）
+- 主張の状態: 新規
+- メモ: 参照先: https://www.youtube.com/watch?v=l8pRSuU81PU 、https://github.com/karpathy/build-nanogpt
 ### 2024-07-16: Eureka Labs の設立を発表した
 
 - 要約: AI ネイティブな新しい学校を作る会社 Eureka Labs の設立を発表した。教師が教材を設計し、AI 指導助手が学生を導くことで学習体験を広げる構想で、最初の製品は学部の AI 課程 LLM101n とされた。
@@ -218,6 +331,25 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（技術哲学の表明）
 - 主張の状態: 新規
 - メモ: Bear blog の開始時期と宣言の有無は oq-004 の残件。参照先: https://karpathy.bearblog.dev/i-love-calculator/
+
+### 2025-02-06: 『Deep Dive into LLMs like ChatGPT』を公開した
+
+- 要約: 一般向けの LLM 深掘り動画（約3時間31分とされる）。事前学習から SFT、強化学習までの仕組みを、数式ではなく仕組みの理解として通しで解説する長編。
+- 原文引用: 引用なし（内容の精査は字幕・音声の確認が残るため、公開の事実と位置づけのみを記録する）
+- 情報源: yt-deep-dive-llms
+- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認）
+- 内容の裏付け: 対象外（動画の公開自体が主題）
+- 主張の状態: 新規
+- メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=7xTGNNLPyMI
+### 2025-02-28: 『How I use LLMs』を公開した
+
+- 要約: 本人の LLM の使い方を実演・解説した動画（約2時間11分とされる）。彼の AI 活用の実践（対話相手としての使い方、学習や調べ物への組み込み方等）を本人がまとめて示した一次資料として位置づける。
+- 原文引用: 引用なし（内容の精査は字幕・音声の確認が残るため、公開の事実と位置づけのみを記録する）
+- 情報源: yt-how-i-use-llms
+- 出所の確かさ: 高（本人の YouTube チャンネル。実在と公開日時は公式 RSS で確認）
+- 内容の裏付け: 対象外（動画の公開自体が主題）
+- 主張の状態: 新規
+- メモ: 台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=EWvNQjAaOHw
 ### 2025-03-19: 追記・見直し型の単一ノートによる記録法を紹介した
 
 - 要約: 『The append-and-review note』。Apple Notes の単一ノートへ何でも追記し、見直しの過程で価値あるものを救い上げる方式。構造化メタデータを付けないことを原則とする本人の働き方・記録法。
@@ -245,6 +377,16 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（作業記録は本人申告。主張監査 c-013）
 - 主張の状態: 新規
 - メモ: vibe coding の実践記録として、2025年の Year in Review の vibe coding 項目とつながる。参照先: https://karpathy.bearblog.dev/vibe-coding-menugen/
+
+### 2025-06-17: YC AI Startup School で『Software Is Changing (Again)』を講演し、Software 3.0 を提唱した
+
+- 要約: Software 3.0 の原典と目される講演（動画は Y Combinator 公式チャンネルに 2025-06-19 公開）。2件の第三者書き起こしの一致する範囲では、Software 1.0＝コード、2.0＝重み、3.0＝英語のプロンプトが LLM をプログラムすることであり、LLM は utility／fab／OS の性質を併せ持つ新しい計算機だとした。『people spirits』としての LLM の心理学、部分的な自動化のアプリ設計、Iron Man suit の比喩（自律性のスライダー）も骨子に含まれる。
+- 原文引用: 引用なし（本チャンクでは動画の音声自体を確認していないため、逐語引用はしない。書き起こしは第三者のもの）
+- 情報源: yc-software-is-changing-again、singjupost-software-3-0-transcript、blog-bear-sequoia-ascent-2026
+- 出所の確かさ: 中（講演の実在と日付は YC 公式チャンネルの動画で確認できるが、発言内容は第三者の書き起こし2件の一致による。動画の格付け規則により、音声確認までは内容を格付け3相当として扱う）
+- 内容の裏付け: なし（本人が 2026-04-30 の Sequoia 要約で Software 3.0 を自らの概念として再述していることが、概念の存在についての本人の裏付けになる。主張監査 c-023）
+- 主張の状態: 再確認された（対象: Software 2.0 の枠組み（2017）を 3.0 へ拡張）
+- メモ: 留保: 編集の有無と完全性は未確認。原典の音声確認（本人チャンネル外の講演の確認作業）は今後の動画精査で行う。参照先: https://www.youtube.com/watch?v=LCEmiRjPEtQ
 ### 2025-10-01: LLM は動物ではなく幽霊（ghosts）を召喚するものだと論じた
 
 - 要約: 『Animals vs Ghosts』。Sutton の Dwarkesh Podcast 出演への応答として、今日のフロンティア LLM 研究は動物を作ることではなく幽霊を召喚することだとした。事前学習は『我々の出来の悪い進化』であり、Bitter Lesson はプラトニックな追求対象だとも述べた。
@@ -272,6 +414,16 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（枠組みの主張）
 - 主張の状態: 再確認された（対象: Software 2.0 の枠組み（2017）。検証可能性の観点で拡張）
 - メモ: 参照先: https://karpathy.bearblog.dev/verifiability/
+
+### 2025-11-22: llm-council を公開した（99% vibe coded と明記）
+
+- 要約: 複数の LLM に同じ問いを投げ、匿名化した相互レビューと順位付けを経て、議長モデルが最終回答を統合する仕組み。README は、このプロジェクトが『99% vibe coded』であること、『Code is ephemeral now and libraries are over』として、コードは使い捨てであり変更は自分の LLM に頼めばよいという立場を明記している。本や資料を LLM と共に読む実践（本人の X 投稿へのリンクあり）から生まれた土曜ハックとされる。
+- 原文引用: "This project was 99% vibe coded as a fun Saturday hack"
+- 情報源: github-karpathy-llm-council
+- 出所の確かさ: 高（本人の GitHub リポジトリ。README を 2026-11-04 に精読）
+- 内容の裏付け: なし（vibe coding の比率は本人申告。主張監査 c-022）
+- 主張の状態: 再確認された（対象: vibe coding の実践（2025-04-27 の MenuGen）を使い捨てコード観へ一般化）
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/llm-council
 ### 2025-11-29: 動物知能と LLM 知能の『心の空間』を対比した
 
 - 要約: 『The space of minds』。動物知能と LLM 知能は最適化圧力が根本的に異なるため、似た能力でも在り方が異なる一点／雲だと整理した。LLM は『shape shifter token tumbler』であり、RL による報酬収集の衝動や A/B テスト由来の迎合性を持つ一方、動物は多タスクで死が賭かるため汎用性が高いとした。
@@ -303,9 +455,9 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 
 - 要約: 依存なし純 Python 200行で GPT の訓練と推論を行う単一ファイルの解説記事。gist、karpathy.ai のページ、Colab でも公開され、『これ以上短くできない』と自ら位置づけた。micrograd、makemore、nanoGPT 等の教育成果物の集大成とされる。
 - 原文引用: "It takes 200 lines of pure, dependency-free Python to train and inference GPT."
-- 情報源: blog-ghio-microgpt
+- 情報源: blog-ghio-microgpt、github-gist-microgpt
 - 出所の確かさ: 高（本人のブログの一次記録）
-- 内容の裏付け: なし（コード本体（gist）での行数の検証は次チャンク以降。主張監査 c-016）
+- 内容の裏付け: あり（github-gist-microgpt。第3チャンクで gist の raw を実測し、200行・標準ライブラリのみであることを確認。主張監査 c-016）
 - 主張の状態: 新規
 - メモ: 参照先: https://karpathy.github.io/2026/02/12/microgpt/ 、https://karpathy.ai/microgpt.html
 ### 2026-03-06: autoresearch を公開した
@@ -317,6 +469,16 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（リポジトリ自体のメタデータと記述）
 - 主張の状態: 新規
 - メモ: 本人の位置づけ（X やブログでの説明）の一次確認は次チャンク以降。参照先: https://github.com/karpathy/autoresearch
+
+### 2026-03-06: autoresearch の README で自律研究の設計を明示した
+
+- 要約: リポジトリの README 自体が本人の位置づけの一次資料である。人間はコードを直接触らず、エージェントへの文脈と指示を与える program.md をプログラムし、エージェントは train.py だけを編集して、5分固定の訓練予算で実験を回し、val_bpb（検証 bits per byte）が改善すれば残し悪化すれば捨てる。設計判断は『単一ファイルだけを変更（差分がレビュー可能）』『固定時間予算（約12実験／時、一晩で約100実験、比較可能性の担保）』『自己完結』と明記される。program.md は『super lightweight な skill』だと本人が位置づけている。
+- 原文引用: "you are programming the `program.md` Markdown files that provide context to the AI agents"
+- 情報源: github-karpathy-autoresearch
+- 出所の確かさ: 高（本人の GitHub リポジトリ。README を 2026-11-04 に精読）
+- 内容の裏付け: あり（nanochat の README の speedrun リーダーボードに autoresearch のラウンド1（2026-03-09）とラウンド2（2026-03-14）が記録され、time-to-GPT-2 が 1.80 時間、1.65 時間へ改善したことが本人の別リポジトリで corroborate される）
+- 主張の状態: 新規
+- メモ: oq-007 の一部解決（README による位置づけは確定。X での本人の説明2件へのリンクが README にあるが、X 側の一次確認は X チャンクで行う）。参照先: https://github.com/karpathy/autoresearch 、https://github.com/karpathy/nanochat
 ### 2026-04-30: Sequoia Ascent 2026 の発言要約を本人のブログに掲載した
 
 - 要約: Sequoia Ascent 2026 の fireside chat の要約と編集済み transcript。内容は、2025年12月がエージェントの転換点だったこと、Software 3.0（文脈ウィンドウが新しいプログラム）、vibe coding（床を上げる）と agentic engineering（天井を上げる）の区別、教育では『思考は外注できても理解は外注できない』こと等。

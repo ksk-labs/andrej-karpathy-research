@@ -450,6 +450,231 @@
    "type": "本人のサイト・ブログ",
    "url": "https://karpathy.bearblog.dev/hacker-tube/",
    "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-vr",
+   "note": "2017-01-17。VR は想像しやすいが実行が難しく『まだその時ではない』とする技術観。2026-11-04 に Medium 公式 RSS の全文で精読。",
+   "title": "Virtual Reality: still not quite there, again.",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/virtual-reality-still-not-quite-there-again-5f51f2b43867",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-iclr-arxiv-sanity",
+   "note": "2017-03-14。ICLR 2017 の採否と自作 arxiv-sanity のライブラリ登録数を突き合わせた分析。2026-11-04 に RSS 全文で精読。",
+   "title": "ICLR 2017 vs arxiv-sanity",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/iclr-2017-vs-arxiv-sanity-d1488ac5c131",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-trends-ml",
+   "note": "2017-04-07。arxiv-sanity の28,303件の論文データで ML の動向（フレームワーク言及率等）を観察した分析。2026-11-04 に RSS 全文で精読。",
+   "title": "A Peek at Trends in Machine Learning",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/a-peek-at-trends-in-machine-learning-ab8a1085a106",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-icml-stats",
+   "note": "2017-05-24。ICML 採択論文の機関別言及統計（Google 44件が最多、産業界比率は約14%とする計算）。2026-11-04 に RSS 全文で精読。",
+   "title": "ICML accepted papers institution stats",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/icml-accepted-papers-institution-stats-bad8d2943f5d",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-alphago",
+   "note": "2017-05-31。AlphaGo は標準技術の新規な組み合わせであり、基本的なアルゴリズムの突破ではないとし、狭い AI であることも指摘した評価。2026-11-04 に RSS 全文で精読。",
+   "title": "AlphaGo, in context",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/alphago-in-context-c47718cb95a5",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "medium-cs183c",
+   "note": "2015-11-15。Stanford CS183c の課題として、ゲスト講演（Patrick Collison 等）の要点を本人の言葉で整理した記録。2026-11-04 に RSS 全文で精読。",
+   "title": "CS183c Assignment #3",
+   "type": "本人のMedium",
+   "url": "https://karpathy.medium.com/cs183c-assignment-3-649181b07fa0",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-makemore",
+   "note": "2022-06-09 作成、スター 4,531（2026-11-04 に GitHub API で確認）。文字レベル言語モデル。Zero to Hero の makemore 講義群の対応コード。",
+   "title": "karpathy/makemore",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/makemore",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-lecun1989-repro",
+   "note": "2022-03-10 作成、スター 792（2026-11-04 に GitHub API で確認）。ブログ記事 blog-ghio-lecun1989 の再現コード。",
+   "title": "karpathy/lecun1989-repro",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/lecun1989-repro",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-hn-time-capsule",
+   "note": "2025-12-10 作成、スター 690（2026-11-04 に GitHub API で確認）。blog-bear-auto-grade-hn の成果物。",
+   "title": "karpathy/hn-time-capsule",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/hn-time-capsule",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-char-rnn",
+   "note": "2015-05-21 作成、スター 12,133（2026-11-04 に GitHub API で確認）。blog-ghio-rnn-effectiveness と同時公開された文字レベル RNN のコード。",
+   "title": "karpathy/char-rnn",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/char-rnn",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-micrograd-lecture",
+   "note": "2022-08-17（JST）公開。Zero to Hero 第1講。チャンネルページと公式 RSS で実在と公開日時を確認。対応コードは micrograd と nn-zero-to-hero。",
+   "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-makemore-intro",
+   "note": "2022-09-08（JST）公開。Zero to Hero 第2講（bigram 言語モデル、torch.Tensor 入門）。",
+   "title": "The spelled-out intro to language modeling: building makemore",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=PaCmpygFfXo",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-makemore-mlp",
+   "note": "2022-09-12（JST）公開。Zero to Hero 第3講（MLP、訓練の基礎、過学習等）。",
+   "title": "Building makemore Part 2: MLP",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-makemore-batchnorm",
+   "note": "2022-10-05（JST）公開。Zero to Hero 第4講（活性化・勾配の統計、BatchNorm）。",
+   "title": "Building makemore Part 3: Activations & Gradients, BatchNorm",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-makemore-backprop-ninja",
+   "note": "2022-10-12（JST）公開。Zero to Hero 第5講（autograd を使わず手で backprop する演習）。",
+   "title": "Building makemore Part 4: Becoming a Backprop Ninja",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-makemore-wavenet",
+   "note": "2022-11-21（JST）公開。Zero to Hero 第6講（WaveNet 風の畳み込み構造）。",
+   "title": "Building makemore Part 5: Building a WaveNet",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-build-gpt",
+   "note": "2023-01-18（JST）公開。Zero to Hero 第7講（GPT を一から実装）。",
+   "title": "Let's build GPT: from scratch, in code, spelled out.",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-intro-llms",
+   "note": "2023-11-23（JST）公開。一般向け1時間の LLM 入門講演。",
+   "title": "[1hr Talk] Intro to Large Language Models",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-gpt-tokenizer",
+   "note": "2024-02-21（JST）公開。Zero to Hero 第8講（BPE トークナイザ）。対応コードは minbpe。",
+   "title": "Let's build the GPT Tokenizer",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-reproduce-gpt2",
+   "note": "2024-06-10（JST）公開。build-nanogpt のコミット履歴に沿って GPT-2（124M）を再現する講義。llm.c の文脈でも参照される。",
+   "title": "Let's reproduce GPT-2 (124M)",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-deep-dive-llms",
+   "note": "2025-02-06（JST）公開。一般向けの LLM 深掘り（約3時間31分とされる。長さは動画ページでの確認が残る）。",
+   "title": "Deep Dive into LLMs like ChatGPT",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "yt-how-i-use-llms",
+   "note": "2025-02-28（JST）公開。本人の LLM の使い方の実演・解説（約2時間11分とされる）。彼の AI 活用法の一次資料。",
+   "title": "How I use LLMs",
+   "type": "本人のYouTube動画",
+   "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "yc-software-is-changing-again",
+   "note": "Y Combinator 公式チャンネルに 2025-06-19 公開。2025-06-17 の YC AI Startup School での keynote とされ、Software 3.0 の原典と目される。本チャンクでは音声自体の確認をしていないため、発言内容の根拠としては格付け3として扱い、音声確認後に格上げを検討する。実在とイベントの対応は複数の書き起こしの一致と本人の Sequoia 要約（blog-bear-sequoia-ascent-2026）での Software 3.0 言及で corroborate した。",
+   "title": "Andrej Karpathy: Software Is Changing (Again) - Y Combinator",
+   "type": "講演動画（第三者チャンネル）",
+   "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 3,
+   "id": "singjupost-software-3-0-transcript",
+   "note": "YC 講演の全文書き起こしとされる第三者ページ。uListen の書き起こしと骨子（Software 3.0 の定義、LLM を utility/fab/OS と見る整理、people spirits、Iron Man suit の比喩）が一致することを確認した。逐語引用の根拠にはしない。",
+   "title": "Andrej Karpathy: Software Is Changing (Again) - full transcript (Singju Post)",
+   "type": "第三者（書き起こし）",
+   "url": "https://singjupost.com/andrej-karpathy-software-is-changing-again/",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-gist-microgpt",
+   "note": "microgpt のコード本体（gist）。2026-11-04 に raw を取得して実測: 200行（splitlines 基準、最終行に改行なし）、import は標準ライブラリ（os、math、random、urllib.request）のみで、依存なし純 Python という本人の主張と一致した。",
+   "title": "karpathy/microgpt (gist)",
+   "type": "本人のGitHub（gist）",
+   "url": "https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95",
+   "verified_on": "2026-11-04"
   }
  ]
 }
