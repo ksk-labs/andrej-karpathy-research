@@ -598,6 +598,52 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/karpathy/status/2023476423055601903
 
+### 2026-02-20: 自分専用のソフトウェアを論じ、dreamer.com への関与を自己申告した
+
+- 要約: 自分専用のソフトウェア（bespoke software）について長文で論じた。安静時心拍数を50から45へ下げる8週間実験（Zone 2＋HIIT、2月19日〜4月16日）を自分用に作ったアプリで管理する例を挙げ、自分用ソフトは1人用・自分のデータ・自分の好みに最適化でき、一般向け製品のような妥協が不要だとした。同日の返信では、dreamer.com（AI ネイティブな個人ソフトウェアのアプリストア構想）への賛同を示し、「I do have an affiliation」と自ら関与があることを明かした。別の返信では、祖母がアプリを知る必要はなく、彼女の LLM エージェントが知ればよいのだとも述べた。
+- 原文引用: "I do have an affiliation"（返信の自己申告部分）
+- 情報源: x-bespoke-software-direct、x-dreamer-affiliation-reply-direct、x-grandma-llm-agent-reply-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を直接確認）
+- 内容の裏付け: なし（bespoke software は見立ての表明。dreamer.com への関与は本人申告のみ。主張監査 c-043）
+- 主張の状態: 新規
+- メモ: 自分用ソフトウェアの称揚は、2月21日の Mac mini と claw の実践（次の項目）と地続きの関心である。参照先: https://x.com/karpathy/status/2024583544157458452 、https://x.com/karpathy/status/2024660447182635411
+### 2026-02-21: Mac mini を購入して claw を試し、「chat、code の次は claw」と述べた
+
+- 要約: 週末に claw を本格的に触るため Mac mini を購入したと長文で述べた。OpenClaw の 400K 行の vibe coded なコードに私的データや鍵を渡すことへの懸念を示し、NanoClaw 等の信頼重視の別実装に触れ、「Mac mini is the perfect computer for me」とした。自己返信では「First there was chat, then there was code, now there is claw. Ez」と段階論を述べ、返信では、ソフトウェアの希少性マインドセットを批判し（ソフトが極めて安く豊富になれば既存ソフトの多くは意味をなさない）、重い処理は LLM プロバイダ側で行われ PicoClaw は $10 未満のハードで動くため M4 Mac mini（$599）は割がよいとも述べた。
+- 原文引用: "First there was chat, then there was code, now there is claw"（自己返信）
+- 情報源: x-mac-mini-claw-direct、x-chat-code-claw-direct、x-picoclaw-mac-mini-reply-direct、x-scarcity-mindset-reply-direct、x-app-store-psychosis-reply-direct、x-skills-maml-reply-direct、x-moltbook-carry-reply-direct、x-year-of-ai-psychosis-reply-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を直接確認）
+- 内容の裏付け: なし（見立てと購入・試行の申告。数値（400K 行、$10 未満、$599）は本人の記述のまま）
+- 主張の状態: 新規（1月31日の moltbook 参加とエージェント需要論の実践編に当たる）
+- メモ: 参照先: https://x.com/karpathy/status/2024987174077432126 、https://x.com/karpathy/status/2024997757757653224
+### 2026-02-25: 「Build. For. Agents.」と述べ、MatX への小さな関与を自己申告した
+
+- 要約: Polymarket の CLI についての投稿を引用し、CLI は「レガシー技術」だからこそエージェントがネイティブに使えると述べた。Claude と Codex に Polymarket CLI を入れてダッシュボードを約3分で作らせた経験を挙げ、「It's 2026. Build. For. Agents.」と結んだ。同日、MatX の @reinerpope の投稿を引用した長文では、トークン需要の津波の中で LLM 向けにメモリと計算を編成する機会（SRAM と DRAM の2プール）を論じ、MatX チームを「A++」と評して、自身は小さく関与していると明かした。返信では、skills と MCP/CLI は直接の競合ではなく設計空間の問題だとも述べた。
+- 原文引用: "It's 2026. Build. For. Agents."（引用投稿の結び）
+- 情報源: x-build-for-agents-quote-direct、x-matx-quote-direct、x-skills-mcp-cli-reply-direct、x-mech-interp-beauty-reply-direct
+- 出所の確かさ: 高（本人の X 引用投稿・返信を直接確認）
+- 内容の裏付け: なし（MatX への関与は本人申告のみ。主張監査 c-044。ダッシュボード作成の経験も本人申告）
+- 主張の状態: 新規
+- メモ: 本人のスタートアップ関与の記録（2月13日の Simile angel（c-037）と並ぶ）。参照先: https://x.com/karpathy/status/2026360908398862478 、https://x.com/karpathy/status/2026452488434651264
+### 2026-02-26: プログラミングの変化は12月に起きたと述べ、「prompters」は見当違いだとした
+
+- 要約: プログラミングの変化についての長文で、変化は通常の進歩ではなく特にこの12月に起きたものであり、エージェントは12月以前は基本的に動かなかったと述べた。コーディングはオーケストレーション、Claws、エージェント工学へ移り、方向性・判断・仕様の質がレバレッジになるとした。自投稿を引用した返信では、「"prompters" is doing it a disservice」として、上位層では深い技術的専門性が以前より大きな倍率になると述べ、別の返信では「It's not magic, it's delegation.」と要約した。
+- 原文引用: "prompters" is doing it a disservice（返信）
+- 情報源: x-december-change-direct、x-prompters-reply-direct、x-delegation-reply-direct、x-agent-context-reply-direct、x-gradient-descent-programmer-reply-direct、x-omarchy-reply-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を直接確認）
+- 内容の裏付け: なし（時期の特定と見立ては本人の表明。主張監査 c-045）
+- 主張の状態: 新規（1月27日の実践メモ（c-025）が示した転換の時期を「12月」と特定し直した表明として接続する）
+- メモ: 参照先: https://x.com/karpathy/status/2026731645169185220 、https://x.com/karpathy/status/2026743030280237562
+### 2026-02-28: 8エージェントで nanochat 実験を並列実行した結果を報告し、logit softcap は外せないと述べた
+
+- 要約: @Thom_Wolf の投稿を引用した長文で、8エージェント（Claude 4つと Codex 4つ）で nanochat の実験を並列実行した話を述べた。TLDR は「動かず、めちゃくちゃ」だが刺激的だといい、エージェントのアイデアはそのままでは悪く、スコープの明確な実装も苦手だとした。同日の返信では、logit softcap は nanochat の現状態では外せず、除去を試すと性能が悪化すると述べた。ほか、Cursor の Tab 補完と Agent リクエストの比率チャートを引用してエージェント利用の段階論に触れ、今も IDE を開いて外科的に編集しており、その観察がプロンプトの改善につながるとも返信した。
+- 原文引用: "only two "real" quantities make sense: time and $"（同日の @tacodevs への返信）
+- 情報源: x-eight-agents-nanochat-quote-direct、x-logit-softcap-reply-direct、x-cursor-agent-ratios-quote-direct、x-ide-surgical-edit-reply-direct、x-edit-correction-reply-direct、x-time-and-money-reply-direct、x-forkable-design-reply-direct
+- 出所の確かさ: 高（本人の X 引用投稿・返信を直接確認）
+- 内容の裏付け: なし（実験の結果報告と設計上の知見はいずれも本人申告のみ。主張監査 c-046、c-047）
+- 主張の状態: 新規（2月7日の返信（c-035、open-ended な自律改善の失敗）と同方向の経験報告であり、翌月の autoresearch 公開（2026-03-06）へつながる）
+- メモ: x-forkable-design-reply-direct は2月27日の返信（nanogpt/nanochat は最も forkable なリポジトリとして明示的に設計した）であり、設計思想の表明としてここに併記した。参照先: https://x.com/karpathy/status/2027521323275325622 、https://x.com/karpathy/status/2027532151223390425
+
 ### 2026-03-06: autoresearch を公開した
 
 - 要約: GitHub に autoresearch を作成した（2026-11-04 時点でスター 99,212、本人のリポジトリで最大）。説明文によれば、単一 GPU 上の nanochat 訓練について AI エージェントが自動で研究を回す仕組み。

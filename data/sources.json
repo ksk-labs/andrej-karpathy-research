@@ -1215,6 +1215,312 @@
    "type": "データセット公式リポジトリの議論（第三者）",
    "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/discussions/41",
    "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-bespoke-software-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-20 05:35 JST 表示。自分専用のソフトウェア（bespoke software）についての長文投稿（第3報で詳細ページの本文を確認し、その要旨）。安静時心拍数を50から45へ下げる8週間実験（Zone 2＋HIIT、2月19日〜4月16日）を、自分用に作ったアプリで管理する例を挙げ、自分用ソフトは1人用・自分のデータ・自分の好みに最適化でき、一般向け製品の妥協が不要だとした。ダッシュボードの画像1枚付き",
+   "title": "自分専用ソフトウェア（bespoke software）論を述べた長文投稿",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2024583544157458452",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-stevedakh-scared-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-20 06:29 JST 表示。@stevedakh への返信。「no i'm too scared, but i like the concept.」（全文）",
+   "title": "@stevedakh への返信（怖いが概念は好きだ）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024597250622857620",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-grandma-llm-agent-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-20 10:13 JST 表示。@lauriewired への返信。「Grandma certainly shouldn't have to know apps or that there is an app. Her LLM agent should.」（全文）",
+   "title": "@lauriewired への返信（祖母は LLM エージェントが知ればよい）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024653549263868347",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-dreamer-affiliation-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-20 10:40 JST 表示。@swyx と @dps への返信。dreamer.com（AI ネイティブな個人ソフトウェアのアプリストア構想）への賛同を示し、「I do have an affiliation」と自ら関与があることを自己申告した（主張監査 c-043）",
+   "title": "dreamer.com への賛同と自らの affiliation の自己申告を含む返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024660447182635411",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-config-vs-skill-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-20 14:51 JST 表示。@Gavriel_Cohen への返信。config vs skill philosophy への関心を示した（第3報の要旨）",
+   "title": "@Gavriel_Cohen への返信（config vs skill philosophy）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024723548984791405",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-scarcity-mindset-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-21 04:47 JST 表示。@kepano への返信。ソフトウェアの希少性マインドセットへの批判。AI がブラウザや C コンパイラをほぼ一発で作る時代に、ソフトウェアが極めて安く豊富になれば既存ソフトウェアの多くは意味をなさなくなる、という趣旨（第3報の要旨）",
+   "title": "@kepano への返信（ソフトウェアの希少性マインドセットへの批判）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024933972523057610",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-app-store-psychosis-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-21 04:57 JST 表示。@kepano への返信。「The higher tiers of AI psychosis are incompatible with today's \"App Store\"」（全文）",
+   "title": "@kepano への返信（App Store とは相容れない）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024936435816796165",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-mac-mini-claw-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-21 08:18 JST 表示。Mac mini の購入と claw についての長文投稿（第3報で詳細ページの本文を確認し、その要旨）。週末に claw を本格的に触るため Mac mini を購入した。OpenClaw の 400K 行の vibe coded なコードに私的データや鍵を渡すことへの懸念を述べ、NanoClaw 等の信頼重視の別実装に触れた。「Mac mini is the perfect computer for me」とした",
+   "title": "Mac mini を購入して claw を試すと述べた長文投稿",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2024987174077432126",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-picoclaw-mac-mini-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-21 08:31 JST 表示。@immaculatehole への返信。重い処理は LLM プロバイダのクラスタ側で行われ、PicoClaw は $10 未満のハードウェアで動き、M4 Mac mini（$599）はコストパフォーマンスが高いと述べた（第3報で全文を確認）",
+   "title": "@immaculatehole への返信（PicoClaw と Mac mini のコスパ）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024990400713556258",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-chat-code-claw-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-21 09:01 JST 表示。自己返信。「First there was chat, then there was code, now there is claw. Ez」（全文）",
+   "title": "自己返信（chat、code の次は claw）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024997757757653224",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-moltbook-carry-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-21 09:08 JST 表示。「Carry go back to moltbook!」と返信した（全文。返信先のアカウントは、検索表示では @Gayatola、詳細ページでは @LobsterVC と表示され、第3報では詳細ページの表記を採った）",
+   "title": "moltbook への言及を含む返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2024999678807519433",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-skills-maml-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-21 12:51 JST 表示。@Gavriel_Cohen への返信。skills system への関心を MAML（2017年のメタ学習）になぞらえ、モデルがスキル自体を学習する方向を示唆した（第3報の要旨）",
+   "title": "@Gavriel_Cohen への返信（skills system と MAML）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2025055650682994749",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-year-of-ai-psychosis-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-21 14:43 JST 表示。@nearcyan の「AI psychosis の年」という趣旨の投稿への返信（第3報で詳細ページの全文を確認）",
+   "title": "@nearcyan への返信（AI psychosis の年）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2025083968333476021",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-hn-comments-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-22 08:30 JST 表示。@steipete への返信。Hacker News のコメント欄の質の低下（毒性・皮肉・粗雑さ）への見解を述べた（第3報で全文を確認）",
+   "title": "@steipete への返信（HN コメント欄の質の低下）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2025352414648566071",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-weekend-claw-compute-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-24 11:41 JST 表示。@korbencopy への返信。週末の大きな成功（claw 関連の書き上げは未完）に触れ、DGX Spark を足しても計算資源は足りず「we're going to need a lot more compute where we're going」と述べた（第3報の要旨）",
+   "title": "@korbencopy への返信（週末の成功と計算資源の不足）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026125291379376196",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-gas-town-brilliant-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-24 14:22 JST 表示。@elvissun への返信。「Can't tell if brilliant or severe AI psychosis nice」（全文）",
+   "title": "@elvissun への返信（brilliant か AI psychosis か）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026165719193510142",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-gas-town-scale-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-25 01:34 JST 表示。@elvissun への返信。「on a scale from 1 to gas town」という物差しへの反応で、方向性への同意を示した（第3報で全文を確認）",
+   "title": "@elvissun への返信（gas town の物差し）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026334972609745018",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-build-for-agents-quote-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-25 03:17 JST 表示。@SuhailKakar の Polymarket CLI についての投稿を引用。CLI は「レガシー技術」だからこそエージェントがネイティブに使えるとし、Claude と Codex に Polymarket CLI を入れてダッシュボードを約3分で作らせた経験を挙げ、「It's 2026. Build. For. Agents.」と述べた（第3報の要旨。引用元には動画がある）",
+   "title": "Polymarket CLI を引用し「Build. For. Agents.」と述べた投稿",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2026360908398862478",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-skills-mcp-cli-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-25 03:42 JST 表示。@thekitze への返信。skills と MCP/CLI は直接の競合ではなく、計算の場所・状態の所在・言語固有性といった設計空間の問題だと述べた（第3報の要旨）",
+   "title": "@thekitze への返信（skills と MCP/CLI は競合ではない）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026367067407180063",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-mech-interp-beauty-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-25 07:43 JST 表示。@N8Programs への返信。mechanistic interpretability の入門として、小さなアルゴリズムの神経実装の美しさについて述べた（第3報の要旨。文脈は、343パラメータの手作り重みで10桁加算を100%達成した Qwen3 の投稿）",
+   "title": "@N8Programs への返信（小さなアルゴリズムの神経実装の美しさ）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026427750559744309",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-matx-quote-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-25 09:21 JST 表示。@reinerpope（MatX）の投稿を引用した長文投稿（第3報で詳細ページの本文を確認し、その要旨）。トークン需要の津波の中で、LLM 向けにメモリと計算を編成する機会があり、SRAM と DRAM の2プール構成に触れた。MatX チームを「A++」と評し、自身は小さく関与していると自己申告した。NVDA の時価総額 4.6T への言及がある（主張監査 c-044）",
+   "title": "MatX を引用し自らの小さな関与を述べた長文投稿",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2026452488434651264",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-gradient-descent-programmer-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-26 00:51 JST 表示。@adrian_valentim への返信。「95% of people misunderstand the tweet」として、gradient descent as a programmer（分散表現空間でのプログラミング）と今日の LLM プログラマ（テキスト空間）の対比を述べた（第3報で全文を確認）",
+   "title": "@adrian_valentim への返信（gradient descent as a programmer の誤解）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026686472980672741",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-december-change-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-26 03:50 JST 表示。プログラミングの変化についての長文投稿（第3報で詳細ページの本文を確認し、その要旨）。変化は通常の進歩ではなく特にこの12月に起きたもので、エージェントは12月以前は基本的に動かなかったとした。コーディングはオーケストレーション、Claws、エージェント工学へ移り、方向性・判断・仕様の質がレバレッジになると述べた（主張監査 c-045）",
+   "title": "プログラミングの変化は12月に起きたと述べた長文投稿",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2026731645169185220",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-delegation-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-26 04:04 JST 表示。@JohnHarper10070 への返信。「It's not magic, it's delegation.」明示的に理解しているほど速い、と述べた（全文）",
+   "title": "@JohnHarper10070 への返信（魔法ではなく委譲だ）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026735109077135652",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-agent-context-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-26 04:19 JST 表示。@rkobylinski への返信。UI・ネットワーク・並行性の文脈をエージェントが使える形にすること、テスト可能・観測可能・読みやすさが課題だと述べた（第3報の要旨）",
+   "title": "@rkobylinski への返信（エージェントが使える文脈の形）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026738848420737474",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-prompters-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-26 04:36 JST 表示。自分の投稿を引用しつつ @shikhr_ へ返信。「\"prompters\" is doing it a disservice」として、上位層では深い技術的専門性が以前より大きな倍率になると述べた（全文）",
+   "title": "「prompters」は見当違いだと述べた返信（自投稿の引用つき）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026743030280237562",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-omarchy-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-26 04:42 JST 表示。@dhh への返信。Omarchy への愛着を述べ、エージェントが Linux 利用の障壁を下げることへの希望を示した（全文）",
+   "title": "@dhh への返信（Omarchy への愛着）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2026744707418870054",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-forkable-design-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-27 04:10 JST 表示。@industriaalist への返信。「love it! :) nanogpt/nanochat were explicitly designed to be the most forkable repo, i love the different directions people take them in!」（全文）。第1報では非実質と判定されていたが、全文に nanogpt/nanochat の forkability の設計主張が含まれるため、実質的な投稿へ再判定した",
+   "title": "@industriaalist への返信（forkable な設計）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2027099040073286087",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-cursor-agent-ratios-quote-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-28 06:49 JST 表示。@mntruell（Cursor）の、Tab 補完と Agent リクエストの比率を示すチャートを引用。None → Tab → Agent → Parallel agents → Agent Teams という流れに触れた（第3報の要旨）",
+   "title": "Cursor の補完とエージェントの比率チャートを引用した投稿",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2027501331125239822",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-ide-surgical-edit-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-28 06:56 JST 表示。@WinterArc2125 への返信。今も IDE を開いて外科的に編集しており、IDE で見ること自体で問題に気づき、プロンプトが改善すると述べた（第3報の要旨。第1報にあった「真剣な仕事には Claude Code が要る」という要旨は本返信の内容ではなく、第1報の対応付けの誤りであり、本記述を正とする）",
+   "title": "@WinterArc2125 への返信（IDE で外科的に編集する）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2027503094016446499",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-edit-correction-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-28 06:57 JST 表示。自己返信。直前の @WinterArc2125 への返信の訂正であり、Edit 機能が返信には使えない点と、longer documents についての誤記を正した（全文）",
+   "title": "自己返信（直前の返信の訂正）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2027503354709217468",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-eight-agents-nanochat-quote-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-28 08:08 JST 表示。@Thom_Wolf の投稿を引用し、8エージェント（Claude 4つと Codex 4つ）で nanochat の実験を並列実行した話を述べた長文投稿（第3報で詳細ページの本文を確認し、その要旨）。TLDR は「動かず、めちゃくちゃ」だが刺激的だといい、エージェントのアイデアはそのままでは悪く、スコープの明確な実装も苦手だとした（主張監査 c-046）",
+   "title": "8エージェントで nanochat 実験を並列実行した結果を述べた長文の引用投稿",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2027521323275325622",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-time-and-money-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-28 08:37 JST 表示。@tacodevs への返信。「only two \"real\" quantities make sense: time and $」（全文。第1報にあった「真剣な仕事には最低限 Claude Code が要る」という要旨は本返信の内容ではなく、第1報の対応付けの誤りであり、本記述を正とする）",
+   "title": "@tacodevs への返信（意味を持つ量は時間と金だけだ）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2027528447665574104",
+   "verified_on": "2026-11-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-logit-softcap-reply-direct",
+   "note": "2026-11-05 04:39〜04:45 JST の走査（第3報）でログイン済みブラウザ（@muse_ksk セッション）の詳細ページにより直接確認（X 遡行 2026年2月分残部）。2026-02-28 08:51 JST 表示。@idzikbartosz への返信。logit softcap は nanochat の現状態では外せず、除去を試すと性能が悪化すると述べた（全文。主張監査 c-047）",
+   "title": "@idzikbartosz への返信（logit softcap は外せない）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2027532151223390425",
+   "verified_on": "2026-11-05"
   }
  ]
 }
