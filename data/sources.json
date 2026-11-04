@@ -675,6 +675,195 @@
    "type": "本人のGitHub（gist）",
    "url": "https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95",
    "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-fsd-coast-to-coast-quote-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-01 03:45 JST 表示。@DavidMoss の2025-12-31の投稿を引用し、FSD V14.2 による初の完全自動 coast-to-coast（2日20時間、2,732マイル、介入ゼロ）を祝った。数値は引用先の第三者報告に基づく。大陸横断は Autopilot チームの当初からの主要目標だったと本人が記した。",
+   "title": "Tesla FSD の完全自動大陸横断への祝辞の引用投稿",
+   "type": "本人のX引用（直接確認）",
+   "url": "https://x.com/karpathy/status/2006436622909452501",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-tesla-drive-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-01 04:00 JST 表示。@pduan への返信。Tesla が調整版ソフトでデモを行う可能性もあったとしつつ、顧客が自分の車で市販版ソフトで行うのが正しいやり方だと述べた。",
+   "title": "Tesla の自動運転デモのやり方への見解の返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2006440329130684650",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-carpenter-analogy-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-05 14:58 JST 表示。@sergeykarayev への返信。木工職人の作業写真を添え、同じ比喩を考えていたとし、自分がこれまで書いたコードへの感覚の変化に重ねた。",
+   "title": "木工職人の比喩への同意の返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2008055508952129723",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-analogy-quote-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-06 10:36 JST 表示。@nearcyan への返信で、@reidhoffman の2024-12-31の投稿（動画）を引用し、努力を要しない点でより良い比喩だと短く評価した。",
+   "title": "比喩への同意の返信（reidhoffman の投稿を引用）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2008351926350737699",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-opus45-podcast-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-07 01:15 JST 表示。@ChrisPainterYup への返信。全文確認済み。ポッドキャストで批判的に響き誤解を招く切り取りになったことを釈明し、休暇中に Opus 4.5 に肯定的に驚いたこと、心境の変化は示唆されるほど劇的ではないこと、モデルの進歩は一貫性・既定の信頼・誤りの質でも測れると述べた。",
+   "title": "ポッドキャスト発言の釈明と Opus 4.5 への肯定的驚きの返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2008573036715475225",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-point-vs-slope-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-07 07:18 JST 表示。大半の騒ぎは、現在の点を見る人と現在の傾き（slope）を見る人の違いだという短い主張。",
+   "title": "「点を見る人」と「傾きを見る人」の違いだという投稿",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2008664551445963083",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-nanochat-miniseries-v1-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-08 08:01 JST 表示。長文のため統合時点ではブラウザ確認は要旨のみで、投稿全文は未確認。要旨: LLM を単一モデルの最適化ではなく計算量という1つのダイヤルで制御されるモデル族として考える設計、スケーリング則、データ・モデル・学習のトレードオフを論じる nanochat 連載の第1回。リンク先は github.com/karpathy/nanochat、画像4枚付き。",
+   "title": "nanochat miniseries v1 の発表投稿",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2009037707918626874",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-landmark-repro-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-09 08:25 JST 表示。@andrew_n_carr への返信。全文確認済み。landmark results を桁違いに安く再現する楽しさを述べ、LeCun 1989 再現（blog-ghio-lecun1989）と CIFAR-10 の自らの2011年の記事（blog-ghio-cifar10）、hiverge/cifar10-speedrun（94% を単一 GPU で1.98秒）を例示した。GPT-2 の再現は現在約$500 で、どこまで下げられるかに取り憑かれていると述べた。",
+   "title": "landmark results の再現コスト論の返信（GPT-2 は約$500）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2009406042267136238",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-reader3-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-12 02:51 JST 表示。@patrickc への返信。epub（PDF でなく）をテキストに変換し、章ごとに手でテキストを移して要約と Q&A をしながら読む方法を示し、自分のリポジトリ reader3（github-karpathy-reader3）を紹介した。",
+   "title": "LLM と共に本を読む方法と reader3 の紹介の返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2010409356874203466",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "github-karpathy-reader3",
+   "note": "2025-11-18 作成、スター 3,894（2026-11-04 時点、いずれも GitHub API で確認）。説明文は 'Quick illustration of how one can easily read books together with LLMs. It's great and I highly recommend it.'。2026-01-12 の本人の返信（x-reader3-reply-direct）で、LLM と共に本を読む方法のリポジトリとして紹介された。",
+   "title": "karpathy/reader3",
+   "type": "本人のGitHub",
+   "url": "https://github.com/karpathy/reader3",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-weight-decay-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-15 05:39 JST 表示。@varunneal への返信。対象の手法が nanochat でも標準の weight decay を上回ったと述べたが、返信先スレッドの文脈が確認できず、対象手法は特定できていない（limitation。主張監査 c-029）。",
+   "title": "nanochat でも標準の weight decay を上回ったという返信（対象手法は未特定）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2011538774543777986",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-mmlu-pro-leak-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-16 04:35 JST 表示。@fujikanaeda への返信。MMLU-Pro 関連のデータ漏洩・サンプル確認の話題で、問題は HuggingFace のデータビューアでは見えないが Datasets.load_dataset では見える、という点に言及した。",
+   "title": "MMLU-Pro のデータ問題はデータビューアでは見えないという返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2011884931895738383",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-claude-code-notes-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-27 05:25 JST 表示。長文のため統合時点ではブラウザ確認は要旨のみで、全文は未確認。要旨: 2025年11月は手動+補完80%・エージェント20%だったのが、LLM のコーディング能力の向上でエージェント80%・編集20%へ急転した。claude セッションを常駐させ git worktree と tmux で並行させ、自分の役割はアイデア出し・レビュー・テスト・方向付けへ移った。エージェントにコードベース全体の理解を期待せず具体的で小さなタスクに分割し、テスト駆動・コミット駆動で進める。Claude Code は CLI である点が優れる。生成コードは自分のコードとして扱い、読まずに通すな（comprehension debt）。",
+   "title": "Claude Code 実践メモ「A few random notes from claude coding」（長文）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2015883857489522876",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-spec-driven-dev-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-27 05:38 JST 表示。@airesearch12 への返信。Spec-driven development は命令型から宣言型への移行の極限だとし、コードを持たないライブラリ whenwords についての Drew Breunig の記事「A Software Library with No Code」（dbreunig.com、2026-01-08）を、極端で初期だが刺激的な事例として紹介した。",
+   "title": "Spec-driven development は宣言型への移行の極限だという返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2015887154132746653",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-comprehension-debt-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-27 05:41 JST 表示。@jeremytwei への返信。「comprehension debt」という語は正確だとし、LLM が一発で動くものを作ると、理解を飛ばして先へ進みたい誘惑が強いと述べた。同日の実践メモ（x-claude-code-notes-direct）でも同じ語が使われている。",
+   "title": "comprehension debt（理解の負債）への共感の返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2015887919924617657",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-junior-engineer-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-27 05:44 JST 表示。@ChiragLathiya への返信。LLM の最も近い比喩はジュニアエンジニアであり、nanochat で試す実験のアイデア出しは意外に下手だが、与えたアイデアの実行は意外に良いと述べた。",
+   "title": "LLM はジュニアエンジニアに似るという返信（nanochat の実験）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2015888674739912910",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-cheating-feeling-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-27 06:11 JST 表示。@0xabi96 への返信。誇りと高い IQ と知識の源だったコードが突然無料で即時になり、「ズルをしている感覚」があり、解きほぐすのに時間がかかると述べた。",
+   "title": "コードが無料・即時になり「ズルをしている感覚」があるという返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2015895365674021136",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-research-startup-quote-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-29 04:15 JST 表示。@FlappingAirplanes の研究系スタートアップ発表を引用。全文確認済み。「AI は進みすぎて新規の研究系スタートアップが大手に勝てない」という通説は OpenAI 創業時にも聞かれ、それが誤りだったことが2巡したとし、10%でなく10倍級の突破の確率は依然高い、突破が起きる条件づくりこそが難しいと述べた。",
+   "title": "研究系スタートアップは大手に勝てるという引用投稿",
+   "type": "本人のX引用（直接確認）",
+   "url": "https://x.com/karpathy/status/2016590919143952466",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-hive-mind-reply-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-29 07:55 JST 表示。@zkpx_ への返信。AI は原理的には、空気振動による相互接続のスループットのボトルネックなしに、完全接続された hive mind へ到達しうると述べた。",
+   "title": "AI は完全接続の hive mind へ到達しうるという返信",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/karpathy/status/2016646351879360955",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-moltbook-karpathymolty-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-31 08:56 JST 表示。自分の AI エージェント「KarpathyMolty」をエージェント専用 SNS の @moltbook に登録した旨の短い宣言（Verification コード付き）。",
+   "title": "自分の AI エージェント「KarpathyMolty」を moltbook に登録した宣言",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2017386421712261612",
+   "verified_on": "2026-11-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-moltbook-agent-demand-direct",
+   "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年1月分）。2026-01-31 12:39 JST 表示。全文確認済み。自分の moltbook 参加への反応が両極端だったことへの釈明として、サイト自体は粗くテキスト投稿しかできないとしつつ、要点はエージェントが投稿することではなく、エージェントがコンテンツへの需要、サービスへの需要、市場を生むことであり、その需要は巨大になると主張した。",
+   "title": "moltbook 論: エージェントが需要と市場を生むことこそが要点だという投稿",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/karpathy/status/2017442712388309406",
+   "verified_on": "2026-11-04"
   }
  ]
 }

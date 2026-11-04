@@ -451,6 +451,79 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（総括と見立て。本人の造語主張は主張監査 c-015。原典の X 投稿は X チャンクで一次確認する）
 - 主張の状態: 再確認された（対象: 幽霊の見立て（2025-10-01）と検証可能性（2025-11-17）を年次総括に組み込んだ）
 - メモ: 参照先: https://karpathy.bearblog.dev/year-in-review-2025/
+### 2026-01-01: Tesla FSD による初の完全自動大陸横断への祝辞を投稿した
+
+- 要約: @DavidMoss の報告投稿を引用し、FSD V14.2 による初の完全自動 coast-to-coast（2日20時間、2,732マイル、介入ゼロ）を祝った。大陸横断は Autopilot チームの当初からの主要目標であり、介入のトリアージに深夜まで時間を費やしたと、Tesla 在籍時の文脈を本人が記した。
+- 原文引用: "the coast-to-coast drive was a major goal for the autopilot team from the start"（引用投稿中の本人の文章から）
+- 情報源: x-fsd-coast-to-coast-quote-direct
+- 出所の確かさ: 高（本人の X 引用投稿を直接確認）
+- 内容の裏付け: なし（走行の数値は引用先の第三者報告に基づく。主張監査 c-030）
+- 主張の状態: 新規
+- メモ: Tesla の Director of AI 在籍（2017-2022）の項目と接続する、本人の古巣への言及。参照先: https://x.com/karpathy/status/2006436622909452501
+### 2026-01-08: nanochat miniseries v1 を発表した
+
+- 要約: nanochat 連載の第1回を X で発表した。要旨の範囲では、LLM を単一モデルの最適化ではなく計算量という1つのダイヤルで制御されるモデル族として考える設計を提示し、計算量を増やすと単調に良くなること、スケーリング則、データ・モデル・学習のトレードオフを論じた。リンク先は nanochat リポジトリで、画像4枚を伴う。
+- 原文引用: "New post: nanochat miniseries v1"（投稿冒頭。要旨確認の範囲）
+- 情報源: x-nanochat-miniseries-v1-direct、github-karpathy-nanochat
+- 出所の確かさ: 中（投稿の存在と要旨はログイン済みブラウザで直接確認したが、長文のため全文は未確認）
+- 内容の裏付け: あり（リンク先の nanochat リポジトリの実在は github-karpathy-nanochat で確認済み。設計主張の数値面は主張監査 c-028）
+- 主張の状態: 新規
+- メモ: 2025-10-13 の nanochat 公開の続編にあたる連載の開始。連載本文（リポジトリ側の文書）の精読は今後の棚卸し対象。参照先: https://x.com/karpathy/status/2009037707918626874
+### 2026-01-09: landmark results の再現コスト論を返信で述べた
+
+- 要約: landmark results を桁違いに安く再現する楽しさを述べ、自らの LeCun 1989 再現（2022）と CIFAR-10 の記事（2011、人間精度を約94%と推定）を例示し、今や CIFAR-10 は単一 GPU で1.98秒で94%に到達する（hiverge/cifar10-speedrun）とした。GPT-2（現代のスタックがほぼ完全な形で現れた landmark と位置づけ）の再現は現在約$500 で、どこまで下げられるかに取り憑かれていると述べた。
+- 原文引用: "I'm unreasonably obsessed with how much that can be brought down"（要旨の範囲での引用）
+- 情報源: x-landmark-repro-reply-direct
+- 出所の確かさ: 高（本人の X 返信を直接確認し全文を確認）
+- 内容の裏付け: あり（リンク先の自らの記事2件の実在と、cifar10-speedrun の説明文（94%・1.98秒・単一 GPU）が投稿内容と一致することを GitHub API で確認。GPT-2 の約$500 は本人申告のみで、主張監査 c-027）
+- 主張の状態: 再確認された（対象: 再現による学習という実践。2022-03-14 の LeCun 再現と 2011-04-27 の CIFAR-10 記事への本人の自己参照）
+- メモ: 2024-06-10 の GPT-2（124M）再現講義で README が記した「約$10」とは対象（124M か GPT-2 全体か）が異なる可能性があり、未照合（主張監査 c-027）。参照先: https://x.com/karpathy/status/2009406042267136238
+### 2026-01-12: LLM と共に本を読む方法（reader3）を紹介した
+
+- 要約: 読書法への返信で、PDF でなく epub を使い、コードでテキスト化し、章ごとに手でテキストを移しながら要約と Q&A をして読み進める方法を示し、その実践のリポジトリ reader3 を紹介した。
+- 原文引用: "Basically I use epub (not pdf), the code then parses it into text"（要旨の範囲での引用）
+- 情報源: x-reader3-reply-direct、github-karpathy-reader3
+- 出所の確かさ: 高（本人の X 返信を直接確認。リポジトリは GitHub API で実在確認）
+- 内容の裏付け: あり（github-karpathy-reader3。2025-11-18 作成、説明文が LLM と共に本を読む実演であることと一致）
+- 主張の状態: 新規
+- メモ: llm-council（2025-11-22）が「本や資料を LLM と共に読む実践」から生まれたという記録と接続する、その実践の具体形。参照先: https://x.com/karpathy/status/2010409356874203466 、https://github.com/karpathy/reader3
+### 2026-01-15: nanochat の実験で標準の weight decay を上回ったと述べた（対象手法は未特定）
+
+- 要約: @varunneal への返信で、対象の手法が「箱から出してすぐ」の状態で nanochat でも動き、しっかりした sweep で標準の weight decay を上回ったと述べた。ただし返信先スレッドの文脈が確認できず、対象手法は特定できていない。
+- 原文引用: "Worked great out of the box on nanochat too"（要旨の範囲での引用）
+- 情報源: x-weight-decay-reply-direct
+- 出所の確かさ: 高（本人の X 返信を直接確認）
+- 内容の裏付け: なし（対象手法が未特定のため検証不能。主張監査 c-029）
+- 主張の状態: 新規
+- メモ: limitation として保持する。対象手法の特定には返信先スレッドの確認が要る。参照先: https://x.com/karpathy/status/2011538774543777986
+### 2026-01-27: Claude Code 実践メモを公開し、comprehension debt への警戒を示した
+
+- 要約: 長文の実践メモ「A few random notes from claude coding quite a bit last few weeks」を公開した（要旨の範囲）。2025年11月は手動+補完80%・エージェント20%だった作業配分が、LLM のコーディング能力の向上でエージェント80%・編集20%へ急転した。claude セッションを常駐させ git worktree と tmux で並行させ、自分の役割はアイデア出し・レビュー・テスト・方向付けへ移った。エージェントには小さな具体的タスクに分割して渡し、テスト駆動・コミット駆動で進める。生成コードは自分のコードとして扱い、読まずに通すなとした。同日の返信群では、同じ問題を「comprehension debt（理解の負債）」という語で捉え直し（LLM が一発で動くものを作ると理解を飛ばす誘惑がある）、LLM の比喩はジュニアエンジニア（アイデア出しは下手、実行は良い）、Spec-driven development は宣言型への移行の極限だと述べた。
+- 原文引用: "Love the word "comprehension debt", haven't encountered it so far, it's very accurate"（同日の返信から）
+- 情報源: x-claude-code-notes-direct、x-comprehension-debt-reply-direct、x-junior-engineer-reply-direct、x-spec-driven-dev-reply-direct、x-cheating-feeling-reply-direct
+- 出所の確かさ: 中（返信群は全文を直接確認。実践メモ本体は長文のため要旨のみ確認し、全文は未確認）
+- 内容の裏付け: なし（配分の数値と作業過程は本人申告。主張監査 c-025、c-026）
+- 主張の状態: 再確認された（対象: AI コーディングへの移行。2025-04-27 の MenuGen、2025-11-22 の llm-council を経て、2026-04-30 の Sequoia 要約が言う「2025年12月の agentic inflection」の本人側の過程の記録）
+- メモ: 実践メモの全文確認は今後の棚卸し対象。Spec-driven の返信のリンク先（Drew Breunig「A Software Library with No Code」、whenwords）は台帳の links に記録した。参照先: https://x.com/karpathy/status/2015883857489522876
+### 2026-01-29: 研究系スタートアップは大手に勝てるという引用投稿をした
+
+- 要約: 研究系スタートアップ @FlappingAirplanes の発表を引用し、「AI は進みすぎて新規の研究系スタートアップが大手に勝てない」という通説は OpenAI 創業時にも聞かれ誤りであり、その後 OpenAI に挑むスタートアップの波でも再び誤りだったと述べた。スケーリングと局所改善は進む一方、10%でなく10倍級の突破の確率は依然高いとし、突破が起きる条件づくりこそが難しいとした。同日、AI は空気振動の相互接続のボトルネックなしに完全接続の hive mind へ到達しうるとも返信した。
+- 原文引用: "the probability of research breakthroughs that yield closer to 10X improvements (instead of 10%) imo still feels very high"（要旨の範囲での引用）
+- 情報源: x-research-startup-quote-direct、x-hive-mind-reply-direct
+- 出所の確かさ: 高（本人の X 引用投稿を直接確認し全文を確認）
+- 内容の裏付け: 対象外（見立ての表明が主題）
+- 主張の状態: 新規
+- メモ: OpenAI 創設メンバーとしての本人の経験を根拠に置く主張。参照先: https://x.com/karpathy/status/2016590919143952466
+### 2026-01-31: 自分の AI エージェントを moltbook に登録し、エージェント需要論を述べた
+
+- 要約: エージェント専用 SNS の moltbook に自分の AI エージェント「KarpathyMolty」を登録したと宣言し、その反応が「どこが面白いのか」から「もう終わりだ」まで両極端だったことへ釈明の長文を投稿した。サイト自体は粗くテキスト投稿しかできないとしつつ、要点はエージェントが投稿することではなく、エージェントがコンテンツとサービスへの需要と市場を生むことであり、その需要は巨大になると主張した。
+- 原文引用: "agents are creating demand for things, and that demand is going to be huge"（要旨の範囲での引用）
+- 情報源: x-moltbook-karpathymolty-direct、x-moltbook-agent-demand-direct
+- 出所の確かさ: 高（本人の X 投稿を直接確認し、需要論の投稿は全文を確認）
+- 内容の裏付け: 対象外（見立ての表明と参加の宣言が主題）
+- 主張の状態: 新規
+- メモ: 本人が自分のエージェントをエージェント専用 SNS に参加させたという、エージェント活用の実践面の記録。参照先: https://x.com/karpathy/status/2017442712388309406
+
 ### 2026-02-12: microgpt を公開した
 
 - 要約: 依存なし純 Python 200行で GPT の訓練と推論を行う単一ファイルの解説記事。gist、karpathy.ai のページ、Colab でも公開され、『これ以上短くできない』と自ら位置づけた。micrograd、makemore、nanoGPT 等の教育成果物の集大成とされる。
