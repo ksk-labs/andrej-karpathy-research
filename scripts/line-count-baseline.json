@@ -1,5 +1,12 @@
 {
-  "exceptions": {},
+  "exceptions": {
+    "docs/timeline.md": {
+      "max_lines": 1500,
+      "reason": "時系列記録は、主張の変化を時系列で追う単一の台帳として1ファイルに収める設計であり、分割すると情報源 id の参照と主張の状態の接続が壊れるため。2026年分の X 遡行の残り（2月残部と3〜11月、月あたり約7項目・約80行）と月次追跡の追記を見込み、現行637行に約860行の増加余地を持たせた上限として登録する",
+      "recorded_on": "2026-11-04",
+      "source": "docs/project-record.md の構成（docs/timeline.md を時系列記録の台帳とする）と、scripts/check_line_counts.py の例外規定（凝集が正当なファイルは理由・出所つきで個別上限を登録できる）。2026-11-04 の第6チャンク統合で 637 行となり上限 600 行を超過して checks が failure になったことが登録の発端"
+    }
+  },
   "excluded": [
     "CHANGELOG.md"
   ],
