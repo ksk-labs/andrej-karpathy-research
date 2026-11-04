@@ -2358,6 +2358,69 @@
       "type": "本人のGitHub（gist）",
       "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-sequoia-ascent-points-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年5月分）。2026-05-01 02:28 JST 表示。@stephzhan の投稿（2026-04-30）への引用で、Sequoia Ascent 2026 のファイヤサイドチャットの要点を本人がまとめた長文。第1テーマ: LLM は既存作業の高速化にとどまらず、新しい地平として menugen（アプリ全体が LLM に取り込まれる）、.sh スクリプトではなく .md スキルをインストールすること、従来コードでは不可能な LLM 知識ベースがある。第2テーマ: LLM の jaggedness（10万行のコードベースを一貫してリファクタできる一方で、車を洗車場まで歩いて洗うよう指示するような失敗が併存）。検証可能性に加え、経済性（収益／TAM）が RL の学習データ分布を決める。第3テーマ: エージェントネイティブ経済（製品・サービスをセンサー／アクチュエーター／ロジックに分解し、情報を LLM に最大限読みやすくする。agentic engineering、採用、完全なニューラルコンピューティングの展望）。本人の文章中に外部リンクは無い。対談のブログ要約（blog-bear-sequoia-ascent-2026、2026-04-30 掲載）の内容とおおむね対応するが、こちらは本人の文章そのもの",
+      "title": "Karpathy のX投稿 2026-05-01（Sequoia Ascent 2026 対談の要点）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2049903821095354523",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-vpt-si-fdm1-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年5月分）。2026-05-01 03:35 JST 表示。@si_pbc への返信。VPT（Video PreTraining）が2022年に衝撃であり、SI がそのアイデアを FDM1 で知識労働／コンピュータ利用向けに発展させたことに興奮している、と述べた。リンク先は OpenAI の VPT 紹介ページ（openai-vpt、開封確認済み）。返信の親投稿の status ID は未取得",
+      "title": "Karpathy のX投稿 2026-05-01（VPT が2022年に衝撃だったことと SI の FDM1）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2049920650765377928",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-teacher-tokens-sft-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年5月分）。2026-05-02 00:47 JST 表示。@willcb への返信（文中に @FilipoGiovanni への言及あり）。よく機能するので非常に魅力的だが、概念空間に slop が漏れてそれが次第に特定しにくくなり、「ええい、出してしまえ」というインセンティブが大きい。それでも大抵の学生にとっては、教師トークンを SFT に使うことは差し引き有用だろう、と述べた。外部リンクは無い。返信の親投稿の status ID は未取得",
+      "title": "Karpathy のX投稿 2026-05-02（教師トークンを SFT に使うことの是非）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2050240810403410211",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-html-default-quote-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年5月分）。2026-05-12 01:20 JST 表示。@trq212 の投稿（2026-05-09）への引用で、クエリの最後に LLM へ「structure your response as HTML」と頼み、生成ファイルをブラウザで見る方法が非常によく機能するという長文。出力の進化を raw text → markdown（現在のデフォルト）→ HTML（グラフィック・レイアウト・インタラクティビティの柔軟性が高く、新しい良いデフォルトになりつつある）→ … → interactive neural videos/simulations と列挙し、拡散ニューラルネットが直接生成するインタラクティブ動画へ外挿した。入力は人間が好む音声、出力は AI からの視覚（脳の約3分の1は視覚専用の大規模並列プロセッサ）。画面上のものを指し示す／ジェスチャーする入力の必要性も挙げ、人間と AI の入出力の「mind meld」は進行中で、BCI に飛ぶ前にやるべきことが多い、と結論した。リンクは引用先（記事「Using Claude Code: The Unreasonable Effectiveness of HTML」への言及）と、文中リンク（モデルから画面の全ピクセルを直接ストリーミングするプロトタイプ「Flipbook」の紹介、@zan2434 の 2026-04-23 の投稿）の2件",
+      "title": "Karpathy のX投稿 2026-05-12（出力形式は HTML が新しいデフォルト）",
+      "type": "本人のX引用投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2053872850101285137",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-nanochat-video-8xh100-reply-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年5月分）。2026-05-18 12:24 JST 表示。@jino_rohit への返信。nanochat 動画を撮影していて、「まず好きなプロバイダで 8xH100 を起動せよ」という手順が視聴者全員をステップ1で詰まらせることに気づいた、と述べた。短いが教材制作上の気づきである。外部リンクは無い。返信の親投稿の status ID は未取得",
+      "title": "Karpathy のX投稿 2026-05-18（nanochat 動画撮影と 8xH100 起動の障壁）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/karpathy/status/2056214387980193909",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-anthropic-join-direct",
+      "note": "2026-11-05 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（X 遡行 2026年5月分）。2026-05-20 00:05 JST 表示。個人的な近況報告（Personal update）として Anthropic へ加入したことを発表した通常投稿。LLM のフロンティアにおける今後数年は特に形成的な時期になること、チームへ加わり R&D に戻ることをとても楽しみにしていること、教育への情熱は深く持ち続けておりいずれ教育の仕事を再開する計画であることを述べた。未解決の問い oq-001（2026 年の Anthropic 移籍とする第三者情報の真否）の解決根拠であり、主張監査 c-063 の根拠。外部リンクは無い。役職・担当チームの具体像は投稿に含まれていない",
+      "title": "Karpathy のX投稿 2026-05-20（Anthropic への加入発表）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2056753169888334312",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "openai-vpt",
+      "note": "OpenAI 公式の VPT（Video PreTraining）紹介ページ。タイトルは「Learning to play Minecraft with Video PreTraining」。2026-11-05 にログイン済みブラウザで開封してタイトルと内容を確認した（X 遡行 2026年5月分）。関係: 2026-05-01 の本人の X 返信（x-vpt-si-fdm1-reply-direct）からリンクされ、VPT が2022年に衝撃だったという本人の言及の対象にあたる",
+      "title": "Learning to play Minecraft with Video PreTraining（OpenAI 公式）",
+      "type": "公式サイト（OpenAI）",
+      "url": "https://openai.com/index/vpt/",
+      "verified_on": "2026-11-05"
     }
   ]
 }
