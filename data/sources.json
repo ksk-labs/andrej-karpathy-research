@@ -544,119 +544,119 @@
     {
       "grade": 1,
       "id": "yt-micrograd-lecture",
-      "note": "2022-08-17（JST）公開。Zero to Hero 第1講。チャンネルページと公式 RSS で実在と公開日時を確認。対応コードは micrograd と nn-zero-to-hero。",
+      "note": "2022-08-17（JST）公開。Zero to Hero 第1講。チャンネルページと公式 RSS で実在と公開日時を確認。対応コードは micrograd と nn-zero-to-hero。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-makemore-intro",
-      "note": "2022-09-08（JST）公開。Zero to Hero 第2講（bigram 言語モデル、torch.Tensor 入門）。",
+      "note": "2022-09-08（JST）公開。Zero to Hero 第2講（bigram 言語モデル、torch.Tensor 入門）。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "The spelled-out intro to language modeling: building makemore",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=PaCmpygFfXo",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-makemore-mlp",
-      "note": "2022-09-12（JST）公開。Zero to Hero 第3講（MLP、訓練の基礎、過学習等）。",
+      "note": "2022-09-12（JST）公開。Zero to Hero 第3講（MLP、訓練の基礎、過学習等）。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "Building makemore Part 2: MLP",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-makemore-batchnorm",
-      "note": "2022-10-05（JST）公開。Zero to Hero 第4講（活性化・勾配の統計、BatchNorm）。",
+      "note": "2022-10-05（JST）公開。Zero to Hero 第4講（活性化・勾配の統計、BatchNorm）。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "Building makemore Part 3: Activations & Gradients, BatchNorm",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-makemore-backprop-ninja",
-      "note": "2022-10-12（JST）公開。Zero to Hero 第5講（autograd を使わず手で backprop する演習）。",
+      "note": "2022-10-12（JST）公開。Zero to Hero 第5講（autograd を使わず手で backprop する演習）。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "Building makemore Part 4: Becoming a Backprop Ninja",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-makemore-wavenet",
-      "note": "2022-11-21（JST）公開。Zero to Hero 第6講（WaveNet 風の畳み込み構造）。",
+      "note": "2022-11-21（JST）公開。Zero to Hero 第6講（WaveNet 風の畳み込み構造）。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "Building makemore Part 5: Building a WaveNet",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-build-gpt",
-      "note": "2023-01-18（JST）公開。Zero to Hero 第7講（GPT を一から実装）。",
+      "note": "2023-01-18（JST）公開。Zero to Hero 第7講（GPT を一から実装）。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "Let's build GPT: from scratch, in code, spelled out.",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-intro-llms",
-      "note": "2023-11-23（JST）公開。一般向け1時間の LLM 入門講演。2026-11-04 の精査（第7チャンク）で、第三者の字幕由来書き起こし（candobear-intro-llms-transcript）により内容の骨子（LLM はパラメータファイルと実行コードの2ファイル、訓練はインターネットの圧縮、LLM OS の比喩、System 1 と System 2、jailbreak 等のセキュリティ）を確認した。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。",
+      "note": "2023-11-23（JST）公開。一般向け1時間の LLM 入門講演。2026-11-04 の精査（第7チャンク）で、第三者の字幕由来書き起こし（candobear-intro-llms-transcript）により内容の骨子（LLM はパラメータファイルと実行コードの2ファイル、訓練はインターネットの圧縮、LLM OS の比喩、System 1 と System 2、jailbreak 等のセキュリティ）を確認した。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "[1hr Talk] Intro to Large Language Models",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-gpt-tokenizer",
-      "note": "2024-02-21（JST）公開。Zero to Hero 第8講（BPE トークナイザ）。対応コードは minbpe。",
+      "note": "2024-02-21（JST）公開。Zero to Hero 第8講（BPE トークナイザ）。対応コードは minbpe。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "Let's build the GPT Tokenizer",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-reproduce-gpt2",
-      "note": "2024-06-10（JST）公開。build-nanogpt のコミット履歴に沿って GPT-2（124M）を再現する講義。llm.c の文脈でも参照される。",
+      "note": "2024-06-10（JST）公開。build-nanogpt のコミット履歴に沿って GPT-2（124M）を再現する講義。llm.c の文脈でも参照される。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "Let's reproduce GPT-2 (124M)",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-deep-dive-llms",
-      "note": "2025-02-06（JST）公開。一般向けの LLM 深掘り（約3時間31分）。2026-11-04 の精査（第7チャンク）で、第三者の字幕由来書き起こし（opentools-deep-dive-transcript）により内容の骨子（事前学習のデータ構築と tokenization、ベースモデル、SFT、RLHF、thinking models、LLM の心理学と hallucination）を確認した。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。",
+      "note": "2025-02-06（JST）公開。一般向けの LLM 深掘り（約3時間31分）。2026-11-04 の精査（第7チャンク）で、第三者の字幕由来書き起こし（opentools-deep-dive-transcript）により内容の骨子（事前学習のデータ構築と tokenization、ベースモデル、SFT、RLHF、thinking models、LLM の心理学と hallucination）を確認した。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "Deep Dive into LLMs like ChatGPT",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "yt-how-i-use-llms",
-      "note": "2025-02-28（JST）公開。本人の LLM の使い方の実演・解説（約2時間11分）。彼の AI 活用法の一次資料。2026-11-04 の精査（第7チャンク）で第三者の字幕由来書き起こしと章立ての要約により構成を確認し、第8チャンクで書き起こし全文（usetranscribe の PDF、全40ページ）を通読して内容を精査した（時系列の要約を拡充）。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。",
+      "note": "2025-02-28（JST）公開。本人の LLM の使い方の実演・解説（約2時間11分）。彼の AI 活用法の一次資料。2026-11-04 の精査（第7チャンク）で第三者の字幕由来書き起こしと章立ての要約により構成を確認し、第8チャンクで書き起こし全文（usetranscribe の PDF、全40ページ）を通読して内容を精査した（時系列の要約を拡充）。公式字幕・音声の直接確認は未了であり、逐語の根拠には使わない。 2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）と書き起こしにより全編を確認し、現行記録との相違点は無かった（書き起こしは .scratch/transcripts/）。逐語引用時は公式字幕との突き合わせを要する（whisper base の固有名詞誤認あり）。",
       "title": "How I use LLMs",
       "type": "本人のYouTube動画",
       "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
-      "grade": 3,
+      "grade": 1,
       "id": "yc-software-is-changing-again",
-      "note": "Y Combinator 公式チャンネルに 2025-06-19 公開。2025-06-17 の YC AI Startup School での keynote とされ、Software 3.0 の原典と目される。本チャンクでは音声自体の確認をしていないため、発言内容の根拠としては格付け3として扱い、音声確認後に格上げを検討する。実在とイベントの対応は複数の書き起こしの一致と本人の Sequoia 要約（blog-bear-sequoia-ascent-2026）での Software 3.0 言及で corroborate した。2026-11-04 の精査（第7チャンク）で、書き起こしは計4件（singjupost、uListen、videotobe、pastebin）となり、Software 3.0 の定義部をはじめ骨子の文言が相互に一致することを確認した。ただし音声の直接確認は未了のため、格付け3のまま据え置く。",
+      "note": "Y Combinator 公式チャンネルに 2025-06-19 公開。2025-06-17 の YC AI Startup School での keynote とされ、Software 3.0 の原典。2026-11-05 の動画音声確認で、音声そのもの（Invidious プロキシ経由、サイズは告知値と一致）から Software 3.0 の定義部（202〜210秒「your prompts are now programs that program the LLM」「these prompts are written in English」）をはじめ、people spirits、autonomy slider、Iron Man suit の比喩等の骨子を直接確認した。司会の紹介と本人の登壇構成から話者は本人と判断できる（声紋等の機器的照合はしていない）。書き起こしは faster-whisper base によるため固有名詞に誤認があり、逐語引用時は公式字幕との突き合わせを要する。編集・完全性の留保: 公式チャンネルの全編講演であり、全編の書き起こしで骨子を確認したが、原典（イベント公式の録画）との突き合わせは未実施。",
       "title": "Andrej Karpathy: Software Is Changing (Again) - Y Combinator",
       "type": "講演動画（第三者チャンネル）",
       "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 3,
@@ -886,38 +886,29 @@
     {
       "grade": 1,
       "id": "x-rss-smartest-people-direct",
-      "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-02 表示。RSS について「Actually maybe some of the smartest people…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
-      "title": "RSS についての投稿（断片のみ確認）",
+      "note": "2026-11-05 の棚卸しで詳細ページにより全文を確認（X 遡行 2026年2月分）。RSS/Atom への回帰を述べる投稿で、リンク先は HN で人気のブログ92件の RSS フィード一覧の gist（https://gist.github.com/emschwartz/e6d2bf860ccc367fe37ff953ba6de66b）。従来の「リンクなし」は誤りだった。",
+      "title": "RSS についての投稿（全文確認済み）",
       "type": "本人のX投稿（直接確認）",
       "url": "https://x.com/karpathy/status/2018043254986703167",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "x-gusarich-reply-direct",
-      "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-02 表示。「I think at minimum…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
-      "title": "@Gusarich への返信（断片のみ確認）",
+      "note": "2026-11-05 の棚卸しで詳細ページにより全文を確認（X 遡行 2026年2月分）。自分は能動的にバカになっている気がする、LLM は brain rot になり、それは測定可能だ、という内容。リンク先は LLM の brain rot に関する論文ページ（https://llm-brain-rot.github.io）。従来の断片要旨は誤りだった。",
+      "title": "@Gusarich への返信（全文確認済み）",
       "type": "本人のX返信（直接確認）",
       "url": "https://x.com/karpathy/status/2018044839250833912",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "x-orosandrei-reply-direct",
-      "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-02 表示。「I suspect a lot of the same people…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
-      "title": "@orosandrei への返信（断片のみ確認）",
+      "note": "2026-11-05 の棚卸しで詳細ページにより全文を確認（X 遡行 2026年2月分）。Substack への複雑な思い（言論を高めた点は評価するが、別の walled garden で slopification と engagement 最大化のダークパターンに侵されている）。従来の断片要旨は誤りだった。",
+      "title": "@orosandrei への返信（全文確認済み）",
       "type": "本人のX返信（直接確認）",
       "url": "https://x.com/karpathy/status/2018048149903048980",
-      "verified_on": "2026-11-04"
-    },
-    {
-      "grade": 1,
-      "id": "x-jiayuan-jy-reply-direct",
-      "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-02 表示。オープンソースに関する文脈で「You might be surprised…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
-      "title": "オープンソースに関する @jiayuan_jy への返信（断片のみ確認）",
-      "type": "本人のX返信（直接確認）",
-      "url": "https://x.com/karpathy/status/2018051650523677171",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
@@ -949,20 +940,20 @@
     {
       "grade": 1,
       "id": "x-d12-reply-direct",
-      "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-05 表示。@_xjdr への返信。「L on d12…」と d12 について述べた。検索表示の断片のみ確認しており、全文は未確認。",
-      "title": "d12 についての返信（断片のみ確認）",
+      "note": "2026-11-05 の棚卸しで詳細ページにより全文を確認（X 遡行 2026年2月分）。d12 speedrun で全ての面で負けた（ステップ・時間・FLOPs で悪く、VRAM 使用が多く tok/s も遅い。条件は relu^2 と Param+FLOPs を揃えたもの）。チャート画像付き。従来の断片要旨は誤りだった。",
+      "title": "d12 についての返信（全文確認済み）",
       "type": "本人のX返信（直接確認）",
       "url": "https://x.com/karpathy/status/2019229264277893554",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,
       "id": "x-trigger-happy-reply-direct",
-      "note": "2026-11-04 にログイン済みブラウザ（@muse_ksk セッション）で直接確認（X 遡行 2026年2月分）。2026-02-05 表示。@_xjdr への返信。「I'm quite trigger-happy…」と述べた。検索表示の断片のみ確認しており、全文は未確認。",
-      "title": "trigger-happy についての返信（断片のみ確認）",
+      "note": "2026-11-05 の棚卸しで詳細ページにより全文を確認（X 遡行 2026年2月分）。Twitter で見つけたものをすぐ nanochat で試すことに trigger-happy で、夕食の間 GPU を忙しくするため大きめのモデル（SwiGLU GPT-2）を試す、という内容。従来の断片要旨は誤りだった。",
+      "title": "trigger-happy についての返信（全文確認済み）",
       "type": "本人のX返信（直接確認）",
       "url": "https://x.com/karpathy/status/2019232009240121412",
-      "verified_on": "2026-11-04"
+      "verified_on": "2026-11-05"
     },
     {
       "grade": 1,

@@ -4,19 +4,13 @@
 
 ## 未解決
 
-### oq-002: Eureka Labs と LLM101n の現況
-
-- 問い: Eureka Labs は現在も活動しているか。LLM101n はどこまで公開され、デジタル／物理コホートは実施されたか。nanochat は LLM101n の到達点という本人の位置づけでよいか。
-- 手がかり: 公式サイトは 2024-07-16 の発表文の形で確認できた（現在も同じ内容かは未確認）。GitHub 組織 EurekaLabsAI の公開リポジトリは 0 件で、教材の公開は個人アカウント側。
-- 進展（2026-11-04、第3チャンク）: LLM101n リポジトリはアーカイブ済みであることを確定した。README は『this course does not yet exist. It is current being developed by Eureka Labs. Until it is ready I am archiving this repo』と明記し、GitHub API でも archived: true を確認した。シラバス全17章は公開されている。nanochat は README 上、LLM101n の到達点と明示されてはいないが、教育課程の実質的な後継実装として nanoGPT の後継に位置づけられている（nanoGPT README の 2025-11 更新）。Eureka Labs 自体の現在の活動状況とコホート実施の有無は未確認のまま。
-- 状態: 一部解決（LLM101n のアーカイブ状態は確定。会社自体の現況とコホートは未確認）
-
 ### oq-004: ブログの置き場の変遷（github.io、Medium、Bear）
 
 - 問い: 本人のブログは karpathy.github.io（2011-）→ Medium（2018-01 に移行宣言）→ Bear blog（2024-09-）と移ったのか。github.io には 2026-02-12 にも新記事（microgpt）があり、単純な一方向の移行ではない。各置き場の使い分けを本人が説明しているか。
 - 手がかり: github.io の一覧 23 件と Bear の一覧 13 件は 2026-11-04 に実測した。Medium の全件数は未確認（oq-006）。
 - 進展（2026-11-04、第2チャンク）: github.io 23件と Bear 13件の全件精読で、移行宣言（2018-01-20、blog-ghio-medium-notice）自体を確認した。宣言後も github.io には長編が載り続け（2019-04-25 訓練レシピ、2026-02-12 microgpt）、Bear は 2024-09-08 の記事から始まっているが、ブログ36件の範囲では Bear 開始の宣言や置き場の使い分けの説明は見つからなかった。つまり変遷は一方向の移行ではなく併用であり、残る問いは「使い分けを本人がどこか（X 等）で説明しているか」のみ。
-- 状態: 一部解決（併用であることはブログ精読で確定。使い分けの本人説明の有無は X チャンクで確認する）
+- 進展（2026-11-05、第22チャンク）: 棚卸しでは、ブログ36件の精読範囲で使い分けの説明が見つからなかったことを再確認した。X 等での説明の有無は未確認のまま残る（2026年分の X 遡行では、ブログの置き場の使い分けを説明する投稿は確認されなかったが、X 全期間の網羅的な検索ではないため「無い」とは断定しない）。
+- 状態: 一部解決（併用であることはブログ精読で確定。使い分けの本人説明の有無は X 等での確認が残件）
 
 ### oq-006: Medium の全記事と Software 3.0 の原典の所在
 
@@ -24,7 +18,9 @@
 - 手がかり: Medium プロフィールの一覧表示は 8 件まで確認できた。Software 2.0 は Medium（2017-11-11）が原典であることを確認済み。
 - 進展（2026-11-04、第2チャンク）: Software 2.0（medium-software-2-0）と backprop 論（medium-backprop）は全文精読した。Medium のアーカイブページは到達できず、プロフィール一覧で確認できたのは8件のまま（残り6件は題名と抜粋のみ確認し、本文精読は未了）。Software 3.0 については、Sequoia Ascent 2026 の要約（blog-bear-sequoia-ascent-2026、2026-04-30）に定義の整理が載るが、これは LLM 生成の要約であり原典ではない。原典と目される講演の一次確認は YouTube チャンクで行う。
 - 進展（2026-11-04、第3チャンク）: Medium は全8件で確定した。公式 RSS（medium.com/feed/@karpathy）が 2015-11-15 の最古記事から 2017-11-11 の Software 2.0 まで全8件の全文（content）を含んでおり、プロフィールで確認していた8件と一致した。残り6件は RSS の全文で精読し、個別の情報源として登録した（medium-vr、medium-iclr-arxiv-sanity、medium-trends-ml、medium-icml-stats、medium-alphago、medium-cs183c）。Software 3.0 の原典は 2025-06-17 の YC AI Startup School 講演『Software Is Changing (Again)』（Y Combinator 公式チャンネル、2025-06-19 公開）と特定した。ただし動画の音声自体の確認はしておらず、発言内容は第三者書き起こし2件の一致に依る（主張監査 c-023）。
+
 - 進展（2026-11-04、第7チャンク）: Software 3.0 の発言内容について、書き起こしが計4件（singjupost、uListen、videotobe、pastebin）となり、定義部と骨子の文言が相互に一致することを確認した（主張監査 c-023 は独立裏付けありへ更新）。残る作業は音声の直接確認のみで、字幕取得経路の確保が課題として残る（2026-11-04 の精査で yt-dlp は YouTube のボットチェックにより遮断され、video.google.com の timedtext は到達不可だった）。また講演棚卸しの手がかりとして、blumify.io に『The Future of AI Is a Graph』（動画 ID Rlk0GLRWwTI、「OpenAI 復帰の1週間後」の講演とされる）の書き起こしがあり、State of GPT（Microsoft Build 2023）とは別物かどうか未同定のまま残る。
+- 進展（2026-11-05、第22チャンク）: Software 3.0 の音声確認は完了した。2026-11-05 の動画音声確認で、音声そのものから定義部（202〜210秒）をはじめ骨子を直接確認し、情報源 yc-software-is-changing-again の格付けを3から1へ上げた（主張監査 c-023）。『The Future of AI Is a Graph』（動画 ID Rlk0GLRWwTI）と State of GPT（Microsoft Build 2023、動画 ID bZQun8Y4L2A）は別講演であることが音声確認で確定した。Rlk0GLRWwTI は、冒頭の自己紹介（Stanford での博士課程、OpenAI→Tesla→OpenAI 復帰「1週間前」）が音声で確認でき本人の講演であり、時期は OpenAI 復帰発表（2023年2月9日）から約1週間の 2023年2月中旬、会場は Stanford、形式は keynote と絞り込めた。ただしイベント名そのものへの言及は字幕・書き起こしの全文になく、特定には至っていない。候補として TreeHacks 2023（Stanford のハッカソン、2023年2月17〜19日開催。Devpost の公式ページで日程を確認）を未確認の手がかりとして記録するが、主催者側の一次確認が無いため断定しない。なお同動画の書き起こしにある「Scale のハッカソンで本人が審査した」という言及は講演内容の一部であり、会場の証拠ではないため候補の根拠にはしない。
 - 状態: 一部解決（Medium は解決。Software 3.0 は原典を特定し内容の骨子も書き起こし4件で確認したが、音声確認が未了）
 
 ## 解決済み
@@ -52,3 +48,11 @@
 - 結論: 本人チャンネル（@AndrejKarpathy、チャンネル ID UCXUPKJO5MZQN11PqgIvyuvQ）の動画タブの公開動画は全17件であり、一覧を確定した。
 - 根拠: チャンネルページ（youtube.com/@AndrejKarpathy/videos）の初期データに『17 videos』の表示と17件の動画 ID・タイトルが含まれていることを 2026-11-04 に取得して確認した。うち15件は公式 RSS フィードの公開日時とも一致し、残り2件（Stable Diffusion の生成映像2件）は第三者集計の表示日（2022-08-16）を台帳に注記付きで記録した。第三者集計（developereducators-karpathy-channel）の17件とも一致する。全件を data/videos-ledger.jsonl に台帳化し、実質的な13件（講義・講演12件＋YC 講演1件）を個別の情報源として登録した。
 - 留保: 動画タブの件数としての確定であり、Shorts やライブ配信タブが別に存在するかは確認していない。各動画の内容精査（字幕・音声）は今後の動画精査の対象。
+
+### oq-002: Eureka Labs と LLM101n の現況
+
+- 問い: Eureka Labs は現在も活動しているか。LLM101n はどこまで公開され、デジタル／物理コホートは実施されたか。nanochat は LLM101n の到達点という本人の位置づけでよいか。
+- 手がかり: 公式サイトは 2024-07-16 の発表文の形で確認できた（現在も同じ内容かは未確認）。GitHub 組織 EurekaLabsAI の公開リポジトリは 0 件で、教材の公開は個人アカウント側。
+- 進展（2026-11-04、第3チャンク）: LLM101n リポジトリはアーカイブ済みであることを確定した。README は『this course does not yet exist. It is current being developed by Eureka Labs. Until it is ready I am archiving this repo』と明記し、GitHub API でも archived: true を確認した。シラバス全17章は公開されている。nanochat は README 上、LLM101n の到達点と明示されてはいないが、教育課程の実質的な後継実装として nanoGPT の後継に位置づけられている（nanoGPT README の 2025-11 更新）。Eureka Labs 自体の現在の活動状況とコホート実施の有無は未確認のまま。
+- 進展（2026-11-05、第22チャンク）: 公式サイト https://eurekalabs.ai/ を 2026-11-05 に直接確認したところ、2024-07-16 の発表文のままで、「heads down building LLM101n」の文面を含み、発表後の更新やコホート実施の告知は無かった。会社の休止・閉鎖の公式発表も一次情報では確認できなかった。本人の 2026-05-20 の Anthropic 加入投稿では、教育への情熱を持ち続け「いずれ教育の仕事を再開する計画」と述べている。以上により、一次情報で確定できる範囲（LLM101n は未公開のままアーカイブされ、コホート実施の一次情報は無く、公式サイトは発表時のまま、閉鎖・休止の公式発表は無い）としては解決とする。会社登記等の私的側面は調査対象外であり、今後公式の発表があれば月次確認で拾う。
+- 状態: 解決済み（確定範囲。2026-11-05、第22チャンク）
