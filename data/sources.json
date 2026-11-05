@@ -2781,6 +2781,231 @@
       "type": "本人の成果物サイト",
       "url": "https://hackertube.org/",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-jobs",
+      "note": "BLS（米労働統計局）Occupational Outlook Handbook の342職種データを可視化する調査ツール。README を 2026-11-05 に精読（デモは karpathy.ai/jobs、AI Exposure スコアは LLM の概算であり職の消滅予測ではない旨が README に明記されている）。",
+      "title": "karpathy/jobs",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/jobs",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-rustbpe",
+      "note": "Rust による BPE トークナイザ訓練ライブラリ（『The missing tiktoken training code』）。README を 2026-11-05 に精読（Rust 化に ChatGPT と Claude Code Opus 4.5 の支援を受けた旨が明記されている）。",
+      "title": "karpathy/rustbpe",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/rustbpe",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-rendergit",
+      "note": "Git リポジトリを単一 HTML へ描画する CLI（Human View と LLM View）。README を 2026-11-05 に精読。",
+      "title": "karpathy/rendergit",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/rendergit",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-ng-video-lecture",
+      "note": "Zero to Hero 第7講（Let's build GPT）の講義コード（リポジトリ内の題名は nanogpt-lecture）。README を 2026-11-05 に精読。",
+      "title": "karpathy/ng-video-lecture",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/ng-video-lecture",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-neuraltalk2",
+      "note": "Torch による画像キャプション生成（CNN+RNN）。README を 2026-11-05 に精読。",
+      "title": "karpathy/neuraltalk2",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/neuraltalk2",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-neuraltalk",
+      "note": "Python+numpy による multimodal RNN の画像キャプション生成。deprecated で後継は neuraltalk2。README を 2026-11-05 に精読。",
+      "title": "karpathy/neuraltalk",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/neuraltalk",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-convnetjs",
+      "note": "ブラウザで動く JavaScript 深層学習ライブラリとデモ集。README を 2026-11-05 に精読。",
+      "title": "karpathy/convnetjs",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/convnetjs",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-arxiv-sanity-preserver",
+      "note": "arXiv 論文ブラウザ arxiv-sanity の本体。README を 2026-11-05 に精読（2021-11 の更新で arxiv-sanity-lite への移行を案内）。",
+      "title": "karpathy/arxiv-sanity-preserver",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/arxiv-sanity-preserver",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-arxiv-sanity-lite",
+      "note": "arxiv-sanity の軽量な書き直し（タグ別 SVM 推薦と日次メール）。README を 2026-11-05 に精読。",
+      "title": "karpathy/arxiv-sanity-lite",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/arxiv-sanity-lite",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-cryptos",
+      "note": "純 Python・依存ゼロの教育用 Bitcoin 実装（SHA-256、楕円曲線、ECDSA）。README を 2026-11-05 に精読。",
+      "title": "karpathy/cryptos",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/cryptos",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-profile-readme",
+      "note": "GitHub プロフィール README 用リポジトリ。中身は『I like deep neural nets.』の一文のみであることを 2026-11-05 に README を取得して確認した。",
+      "title": "karpathy/karpathy",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/karpathy",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-github-io",
+      "note": "本人のブログ（karpathy.github.io）の Jekyll ソース。README を 2026-11-05 に精読。記事本文の精読はブログ台帳（data/blog-ledger.jsonl）が正。",
+      "title": "karpathy/karpathy.github.io",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/karpathy.github.io",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-deep-vector-quantization",
+      "note": "VQ-VAE の訓練コード。README を 2026-11-05 に精読。",
+      "title": "karpathy/deep-vector-quantization",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/deep-vector-quantization",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-paper-notes",
+      "note": "論文へのランダムなノート置き場。README は一文のみ。2026-11-05 に確認。",
+      "title": "karpathy/paper-notes",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/paper-notes",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-pytorch-made",
+      "note": "MADE（Germain et al. 2015）の PyTorch 実装。README を 2026-11-05 に精読。",
+      "title": "karpathy/pytorch-made",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/pytorch-made",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-pytorch-normalizing-flows",
+      "note": "正規化フローの PyTorch 実装集。README を 2026-11-05 に精読。",
+      "title": "karpathy/pytorch-normalizing-flows",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/pytorch-normalizing-flows",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-randomfun",
+      "note": "ランダムなスクリプトとノートブックの置き場。README は一文のみ。2026-11-05 に確認。",
+      "title": "karpathy/randomfun",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/randomfun",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-recurrentjs",
+      "note": "JavaScript の RNN/LSTM ライブラリ（式グラフへの自動微分つき）。README を 2026-11-05 に精読。",
+      "title": "karpathy/recurrentjs",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/recurrentjs",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-reinforcejs",
+      "note": "JavaScript の強化学習ライブラリ（DP、TD、DQN、方策勾配）。README を 2026-11-05 に精読。",
+      "title": "karpathy/reinforcejs",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/reinforcejs",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-researchpooler",
+      "note": "初期（2011年）の学術論文の発見・分析自動化ツール群。README を 2026-11-05 に精読。",
+      "title": "karpathy/researchpooler",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/researchpooler",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-svmjs",
+      "note": "SMO による二値 SVM の JavaScript 実装。README を 2026-11-05 に精読。",
+      "title": "karpathy/svmjs",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/svmjs",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-tsnejs",
+      "note": "t-SNE の JavaScript 実装。README を 2026-11-05 に精読。",
+      "title": "karpathy/tsnejs",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/tsnejs",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-karpathy-ulogme",
+      "note": "コンピュータ利用統計の収集・可視化ツール。ブログ『Quantifying Productivity』の対応コード。README を 2026-11-05 に精読。",
+      "title": "karpathy/ulogme",
+      "type": "本人のGitHub",
+      "url": "https://github.com/karpathy/ulogme",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "ms-state-of-gpt-build-2023",
+      "note": "Microsoft 公式チャンネル（Microsoft Developer）に 2023-05-25 公開（yt-dlp のメタデータで 2026-11-05 に確認。タイトル『State of GPT | BRK216HFS』）。Microsoft Build 2023 での本人の講演『State of GPT』。2026-11-05 の動画音声確認で、司会の紹介と手動字幕の話者ラベルにより本人の講演であることを音声そのものから確認した。本人の発言内容については格付け1。アップローダーのタイトル・説明は格付け3相当として扱い、編集・完全性の留保として、公式チャンネルの全編講演ではあるがイベント公式の別録画との突き合わせは未実施であることを記録する。書き起こしと公式字幕は .scratch/transcripts/ に保存。",
+      "title": "State of GPT | BRK216HFS - Microsoft Developer（Microsoft Build 2023）",
+      "type": "講演動画（企業公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=bZQun8Y4L2A",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "perfology-future-of-ai-graph",
+      "note": "第三者チャンネル Perfology Clips に 2026-09-08 公開（yt-dlp のメタデータで 2026-11-05 に確認）。講演自体は本人が OpenAI 復帰直後と自己紹介していることから 2023年2月中旬、会場は Stanford、形式は keynote と絞り込めるが、イベント名は未特定（候補 TreeHacks 2023 は未確認の手がかり。docs/open-questions.md の oq-006）。2026-11-05 の動画音声確認で、冒頭の自己紹介を音声そのものから確認し、本人の講演であることを確定した。本人の発言内容については格付け1。アップローダーのタイトル・説明・要約は格付け3相当として扱い、編集・完全性の留保を記録する。書き起こしと公式字幕は .scratch/transcripts/ に保存。",
+      "title": "Andrej Karpathy: The Future of AI Is a Graph - Perfology Clips",
+      "type": "講演動画（第三者チャンネル）",
+      "url": "https://www.youtube.com/watch?v=Rlk0GLRWwTI",
+      "verified_on": "2026-11-05"
     }
   ]
 }

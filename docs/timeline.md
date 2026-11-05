@@ -248,6 +248,24 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（訓練日数等の数値は主張監査 c-019）
 - 主張の状態: 新規
 - メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/nanoGPT
+### 2023-02: 『The Future of AI Is a Graph』と題する講演を行った（時期は推定）
+
+- 要約: 深層学習の歴史と、attention を有向グラフ上のメッセージ伝達と見る Transformer のグラフ解釈、nanoGPT のウォークスルーなどを論じた keynote。冒頭で本人が OpenAI に復帰して約1週間であると自己紹介しており、復帰発表（2023-02-09）の約1週間後、2023年2月中旬の講演と推定できる。会場は Stanford。イベント名は特定できていない（候補 TreeHacks 2023 は未確認の手がかり）
+- 原文引用: 引用なし（冒頭の自己紹介は 2026-11-05 の動画音声確認で音声そのものから確認したが、逐語引用は公式字幕との突き合わせを要するため）
+- 情報源: perfology-future-of-ai-graph
+- 出所の確かさ: 高（本人の講演映像であり音声確認済み。ただし第三者チャンネル Perfology Clips の切り抜きであり、編集・完全性の留保つき。アップローダーのタイトル等は格付け3相当）
+- 内容の裏付け: 対象外（講演の存在と発言の記録が主題）
+- 主張の状態: 新規
+- メモ: 動画の YouTube 公開は 2026-09-08（切り抜きの投稿日であり講演日ではない）。イベント特定は docs/open-questions.md の oq-006。台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=Rlk0GLRWwTI
+### 2023-05-25: Microsoft Build 2023 で『State of GPT』を講演した
+
+- 要約: GPT の訓練レシピ（事前学習、教師ありファインチューニング、報酬モデリング、強化学習）とアシスタントの使い方を解説した講演。Microsoft 公式チャンネル（Microsoft Developer）に『State of GPT | BRK216HFS』として同日公開された
+- 原文引用: 引用なし（逐語引用は公式字幕との突き合わせを要するため）
+- 情報源: ms-state-of-gpt-build-2023
+- 出所の確かさ: 高（Microsoft 公式チャンネルの全編講演。2026-11-05 の動画音声確認で、司会の紹介と手動字幕の話者ラベルにより本人の講演と確認した）
+- 内容の裏付け: 対象外（講演の存在と発言の記録が主題）
+- 主張の状態: 新規
+- メモ: 公開日は yt-dlp のメタデータで 2026-11-05 に確認。台帳 data/videos-ledger.jsonl に記録。参照先: https://www.youtube.com/watch?v=bZQun8Y4L2A
 ### 2023-07-23: llama2.c を公開した（Llama 2 推論を素の C 1ファイルで）
 
 - 要約: Llama 2 アーキテクチャを PyTorch で訓練し、推論は約700行の素の C 単一ファイル（run.c）で行う『fullstack』な最小実装。領域を狭くすれば（TinyStories）小さなモデルでも驚くほど強い性能が出るという設計判断を明示した。llama.cpp への対抗として、単純・最小・教育的であることを選んだとしている。
@@ -415,6 +433,15 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 主張の状態: 再確認された（対象: Software 2.0 の枠組み（2017）。検証可能性の観点で拡張）
 - メモ: 参照先: https://karpathy.bearblog.dev/verifiability/
 
+### 2025-11-18: reader3 を公開した（GitHub 実測）
+
+- 要約: EPUB を章ごとに読み、章のテキストを LLM へ貼り付けて共に読むための軽量なセルフホスト型リーダー。LLM と共に本を読む実践の実演として公開され、後に 2026-01-12 の X 投稿で紹介された
+- 原文引用: "This project was 90% vibe coded"（README）
+- 情報源: github-karpathy-reader3
+- 出所の確かさ: 高（本人の GitHub リポジトリ。作成日は GitHub API で 2026-11-05 に実測し、README を同日に精読）
+- 内容の裏付け: 対象外（リポジトリ自体のメタデータと設計の表明）
+- 主張の状態: 新規
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/reader3
 ### 2025-11-22: llm-council を公開した（99% vibe coded と明記）
 
 - 要約: 複数の LLM に同じ問いを投げ、匿名化した相互レビューと順位付けを経て、議長モデルが最終回答を統合する仕組み。README は、このプロジェクトが『99% vibe coded』であること、『Code is ephemeral now and libraries are over』として、コードは使い捨てであり変更は自分の LLM に頼めばよいという立場を明記している。本や資料を LLM と共に読む実践（本人の X 投稿へのリンクあり）から生まれた土曜ハックとされる。
@@ -460,6 +487,15 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（走行の数値は引用先の第三者報告に基づく。主張監査 c-030）
 - 主張の状態: 新規
 - メモ: Tesla の Director of AI 在籍（2017-2022）の項目と接続する、本人の古巣への言及。参照先: https://x.com/karpathy/status/2006436622909452501
+### 2026-01-03: rustbpe を公開した（GitHub 実測）
+
+- 要約: 『The missing tiktoken training code』として、GPT 系 BPE トークナイザの訓練を Rust で実装し Python バインディングを付けたライブラリ。minbpe（教育用・Python のみ）の高速版という位置づけで、訓練後に tiktoken 形式へ書き出して推論に使うことを主用途とする。Rust 化には ChatGPT と Claude Code Opus 4.5 の支援を受けたと README に明記している
+- 原文引用: "The missing tiktoken training code"（README の副題）
+- 情報源: github-karpathy-rustbpe
+- 出所の確かさ: 高（本人の GitHub リポジトリ。作成日は GitHub API で 2026-11-05 に実測し、README を同日に精読）
+- 内容の裏付け: 対象外（リポジトリ自体のメタデータと設計の表明）
+- 主張の状態: 新規
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/rustbpe
 ### 2026-01-08: nanochat miniseries v1 を発表した
 
 - 要約: nanochat 連載の第1回を X で発表した。LLM を単一モデルの最適化ではなく、計算量という1つのダイヤルで制御され単調に良くなるモデル族として考える設計を提示した。nanochat は Chinchilla のプロットをほぼ再現するきれいなスケーリング則に従い、N（パラメータ）と D（トークン）の指数がともに約0.5で、モデルサイズと学習トークン数を結ぶ定数は Chinchilla の20に対し nanochat では8だとした。compute optimal なモデル群（miniseries、d10〜d20）を掃引して交わらない学習曲線を得て、全体のコストは約$100（8xH100 で約4時間）だった。GPT-2/3 との比較には validation loss ではなく DCLM 論文の CORE スコアを使い（GPT-2 は実測、GPT-3 は推定）、TLDR では「GPT-2 に matching するには現在約$500 かかるが、追加の作業で $100 未満にできるはず」とした。再現用スクリプト scaling_laws.sh と miniseries.sh が master にあると明記した。リンク先は nanochat リポジトリで、画像4枚（スケーリング則の図）を伴う。
@@ -718,6 +754,15 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（障害の発生自体は本人の報告のみ）
 - 主張の状態: 新規
 
+### 2026-03-14: jobs を公開した（GitHub 実測）
+
+- 要約: BLS（米労働統計局）Occupational Outlook Handbook の342職種のデータをスクレイプし、雇用者数に比例する treemap で可視化する調査ツール（US Job Market Visualizer）を公開した。LLM に各職種を採点させた『Digital AI Exposure』層を持ち、公開デモは karpathy.ai/jobs。翌日以降の X 投稿で、土曜の朝の2時間の vibe coded プロジェクトであり誤解されて拡散した経緯が説明された（2026-03-15〜03-16 の項目）
+- 原文引用: "This is not a report, a paper, or a serious economic publication"（README）
+- 情報源: github-karpathy-jobs
+- 出所の確かさ: 高（本人の GitHub リポジトリ。作成日は GitHub API で 2026-11-05 に実測し、README を同日に精読）
+- 内容の裏付け: 対象外（リポジトリ自体のメタデータと設計の表明。AI Exposure のスコア自体は LLM の概算であり、事実主張として扱わない）
+- 主張の状態: 新規
+- メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/jobs
 ### 2026-03-15〜03-16: autoresearch の適用条件と BLS 可視化プロジェクトの経緯、SGD=ResNet の観察を述べた
 
 - 要約: ノブが多く客観的基準のあるプロセスは autoresearch 型の自動反復から恩恵を受ける、と述べた。BLS データセットの可視化プロジェクトについては、土曜の朝の2時間の vibe coded プロジェクトで、誤解されて拡散した経緯を説明して取り下げ、「exposure」のスコアは LLM が付けたもので実際の職業への影響とは関係がないと抗議した。ブログ記事を markdown 化して autoresearch ループへアイデアとして投入したことも報告し、「SGD is a ResNet too」という技術的観察を述べた。
