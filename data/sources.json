@@ -1093,7 +1093,7 @@
     {
       "grade": 1,
       "id": "tesla-ai-day-2021",
-      "note": "Tesla 公式チャンネルに公開された AI Day（2021-08-19）のイベント記録。本人が Director of AI として Autopilot のビジョンについて講演したことが、イベント記録と複数媒体の同時期報道で確認できる。2026-11-04 の精査（第7チャンク）で登録し、主張監査 c-002 の裏付けに使った。",
+      "note": "Tesla 公式チャンネルに公開された AI Day（2021-08-19）のイベント記録。本人が Director of AI として Autopilot のビジョンについて講演したことが、イベント記録と複数媒体の同時期報道で確認できる。2026-11-04 の精査（第7チャンク）で登録し、主張監査 c-002 の裏付けに使った。2026-11-05 の追加音声確認で、本人区間（2,926〜4,393秒）の音声を確認した。2,926秒で本人が「My name is Andre. And I lead the vision team here at Tesla Autopilot.」と自己紹介し、4,393秒で次の登壇者へ移る。話者の音声確認はこれで完了（書き起こしは .scratch/transcripts/j0z4FweCy4M.segment.md）。",
       "title": "Tesla AI Day (2021) - Tesla 公式チャンネル",
       "type": "講演動画（企業公式チャンネル）",
       "url": "https://www.youtube.com/watch?v=j0z4FweCy4M",
@@ -3329,6 +3329,132 @@
       "title": "GPT-4o System Card (OpenAI, arXiv:2410.21276)",
       "type": "学術論文（共著）",
       "url": "https://arxiv.org/abs/2410.21276",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "rework-dl-summit-2016-karpathy",
+      "note": "RE•WORK Deep Learning Summit（San Francisco、2016-01-28〜29）での本人の研究発表『Recurrent Network Language Models for Dense Image Captioning』の存在を、主催者 RE•WORK の公式ブログ記事（2016-08-04）で確認した。発表動画とスライドは RE•WORK の動画ハブ videos.re-work.co に置かれたが、個別動画ページの直接 URL は特定できていない（ブログ記事の埋め込み経由でのみ存在を確認）。したがって本情報源の格付け1は「発表と録画の存在」についてのみであり、本人の発言内容は音声未確認のため根拠に使わない。URL 特定は未解決の問い oq-009。デスク調査3（2026-11-05）で登録",
+      "title": "RE•WORK Deep Learning Summit 2016 での発表（RE•WORK 公式ブログ）",
+      "type": "講演（主催者公式ブログによる存在確認）",
+      "url": "https://blog.re-work.co/deep-learning-andrej-karpathy-openai-recurrent-neural-networks-image-classification/",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "cs231n-winter-2016",
+      "note": "Stanford の正規科目 CS231n（Winter 2016）の講義録画シリーズ全15講（プレイリスト PLkt2uSq6rBVctENoVBg1TpCC7OQi31AlC）。投稿チャンネルは本人の Stanford 在籍時代の別チャンネル（UCPk8m_r6fkUSYmvgCBwq-sw）。講義ごとの台帳は data/videos-ledger.jsonl に各講義の動画 ID で記録。担当の判定は追加音声確認（2026-11-05）で各講義のサンプル（冒頭・中盤・末尾、全長の約3〜4割）の書き起こしにより行った。本人と個別に確定したのは8講（L02、L03、L04、L06、L07、L09、L10、L14。うち L03・L04 は、L06 冒頭の本人の言及「Justin は最初の2週間不在だった」に基づく消去法）。L05 は同じ言及から Justin Johnson の担当と推定される。L08 は Justin Johnson と確定。L01 は Fei-Fei Li、L15 は Jeff Dean の招待講演と確定。L11〜L13 は件数制約（二次情報の内訳: 本人10講・Justin 3講）から「本人が2講、Justin が1講」と範囲は確定するが、個別の帰属はサンプル範囲では特定できなかった（未解決の問い oq-010）。全編書き起こしによる判定ではない点が留保。デスク調査3と追加音声確認（いずれも 2026-11-05）で登録",
+      "title": "CS231n Winter 2016 講義動画シリーズ（Stanford）",
+      "type": "講義動画シリーズ（大学科目の録画）",
+      "url": "https://www.youtube.com/playlist?list=PLkt2uSq6rBVctENoVBg1TpCC7OQi31AlC",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "tesla-autonomy-day-2019",
+      "note": "Tesla 公式イベント Autonomy Day（2019-04-22、Palo Alto 本社）の全編配信録画。本人が Pete Bannon のハードウェア発表に続いてニューラルネット／ソフトウェア部分を発表した。2026-11-05 の追加音声確認で、6,682秒付近で Elon Musk が本人を「senior director of AI」として紹介し、6,785秒から本人が発表を開始することを音声そのものから確認した（発表本体は約8,700秒台まで、以降は質疑応答。書き起こしは .scratch/transcripts/Ucp0TTmvqOE.segment.md）。本人がそう言ったことについては格付け1。アップローダーのタイトル・説明は格付け3相当の留保が付く（動画の格付け規則）",
+      "title": "Tesla Autonomy Day (2019) - Tesla 公式チャンネル",
+      "type": "講演動画（企業公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=Ucp0TTmvqOE",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "scaled-ml-2020-karpathy-tesla",
+      "note": "Scaled ML Conference 2020（Matroid 主催、2020年2月、Palo Alto）での本人の講演『AI for Full-Self Driving at Tesla』。主催者 Matroid の公式チャンネルの録画。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、Tesla の AI 責任者として一人称で語る本人の発表であることを確認した。録画は本人の発表から直接始まり、司会の紹介は録画範囲外。本人がそう言ったことについては格付け1",
+      "title": "Andrej Karpathy - AI for Full-Self Driving at Tesla (Scaled ML Conference 2020) - Matroid 公式チャンネル",
+      "type": "講演動画（主催者公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=hx7BXih7zx8",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "cvpr2021-wad-karpathy-keynote",
+      "note": "CVPR 2021 の Workshop on Autonomous Driving（2021-06-20、オンライン）での本人の基調講演。ワークショップ公式チャンネル「WAD at CVPR」の録画。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、本人の基調講演であることを確認した。Scaled ML 2020 と同題材だが別講演であることも音声で確認。本人がそう言ったことについては格付け1",
+      "title": "[CVPR'21 WAD] Keynote - Andrej Karpathy, Tesla - WAD at CVPR 公式チャンネル",
+      "type": "講演動画（学会ワークショップ公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=g6bOwQdCJrc",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "robot-brains-karpathy-2021",
+      "note": "The Robot Brains Podcast（ホスト Pieter Abbeel）Season 1 Episode 1 の映像版。本人が Tesla の自動運転 AI について語った回。音声版は 2021-03-22 公開。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、ホストによる経歴紹介と本人の対談を確認した。本人がそう言ったことについては格付け1",
+      "title": "The Robot Brains Podcast S1E1: Andrej Karpathy on the visionary AI in Tesla’s autonomous driving - 番組公式チャンネル",
+      "type": "ポッドキャスト映像版（番組公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=PlLmdTcsAWU",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "lex-fridman-333-karpathy",
+      "note": "Lex Fridman Podcast 第333回『Andrej Karpathy: Tesla AI, Self-Driving, Optimus, Aliens, and AGI』（2022-10-29）。番組公式チャンネルの録画。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、本人の長尺対談であることを確認した。本人がそう言ったことについては格付け1",
+      "title": "Lex Fridman Podcast #333: Andrej Karpathy - Lex Fridman 公式チャンネル",
+      "type": "ポッドキャスト動画（番組公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=cdiD-9MMpb0",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "sequoia-making-ai-accessible-2024",
+      "note": "Sequoia Capital の対談『Making AI accessible with Andrej Karpathy and Stephanie Zhan』（2024-03-26 公開）。Sequoia 公式チャンネルの録画。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、紹介で「OpenAI を辞めたばかり」と明示される本人の対談であることを確認した。本人がそう言ったことについては格付け1。なお本対談が Sequoia の AI Ascent（2024年回）での収録かどうかは二次情報の水準にとどまる",
+      "title": "Making AI accessible with Andrej Karpathy and Stephanie Zhan - Sequoia Capital 公式チャンネル",
+      "type": "対談動画（ベンチャーキャピタル公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=c3b-JASoPi0",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "nopriors-ep80-karpathy",
+      "note": "No Priors（Sarah Guo、Elad Gil）第80回『The Road to Autonomous Intelligence with Andrej Karpathy』（2024-09-05）。番組公式チャンネルの録画。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、本人の出演を確認した。本人がそう言ったことについては格付け1",
+      "title": "No Priors Ep. 80 | With Andrej Karpathy - No Priors 公式チャンネル",
+      "type": "ポッドキャスト動画（番組公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=hM_h0UA7upI",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "berkeley-ai-hackathon-2024-keynote",
+      "note": "UC Berkeley AI Hackathon 2024 表彰式（2024-06-23）での本人のキーノート。主催側 Berkeley SkyDeck 公式チャンネルの録画で、公式チャプターで本人の区間は 4:05〜22:20。2026-11-05 の追加音声確認で当該区間（245〜1,340秒）の音声を確認し、本人の単独講演であることを確定した。区間外は受賞チームのピッチ等で本人の発言ではない。本人がそう言ったことについては格付け1",
+      "title": "Andrej Karpathy's Keynote & Winner Pitches at UC Berkeley AI Hackathon 2024 Awards Ceremony - Berkeley SkyDeck 公式チャンネル",
+      "type": "講演動画（主催側公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=tsTeEkzO9xc",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "cuda-mode-irl-keynote-2024",
+      "note": "CUDA MODE IRL #1（2024年9月末、San Francisco。CUDA MODE コミュニティ初の対面ハッカソン、Accel 共催）での本人のキーノート。共催 Accel の公式チャンネルの録画で、llm.c の成り立ちを語った（登壇時の肩書き表記は Eureka Labs）。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、司会の紹介と本人の登壇を確認した。本人がそう言ったことについては格付け1。同一録画が Latent Space のチャンネルにも再投稿されている（動画 ID BmdOt6A6tHM）",
+      "title": "CUDA Mode Keynote | Andrej Karpathy | Eureka Labs - Accel 公式チャンネル",
+      "type": "講演動画（共催公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=aR6CzM0x-g0",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "dwarkesh-karpathy-2025",
+      "note": "Dwarkesh Podcast のインタビュー『Andrej Karpathy — AGI is still a decade away』（2025-10-17）。Dwarkesh Patel 公式チャンネルの録画。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、「動物を作っているのではなく幽霊を召喚している」という比喩と「エージェントの10年（decade of agents）」の見立てを本人が述べたことを音声そのものから確認した（主張監査 c-070、c-071）。本人がそう言ったことについては格付け1。同題の再投稿（動画 ID s323t430gjE、無関係のチャンネル）は公式ではなく根拠に使わない",
+      "title": "Andrej Karpathy — AGI is still a decade away (Dwarkesh Podcast) - Dwarkesh Patel 公式チャンネル",
+      "type": "ポッドキャスト動画（番組公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=lXUZvyajciY",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "nopriors-skill-issue-2026",
+      "note": "No Priors への2度目の出演『Skill Issue: Andrej Karpathy on Code Agents, AutoResearch, and the Loopy Era of AI』（2026-03-20、ホスト Sarah Guo）。番組公式チャンネルの録画。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、autoresearch のループ化（研究者をループから外す方向性、指示自体を最適化対象とする見方）を本人が論じたことを確認した（主張監査 c-072）。本人がそう言ったことについては格付け1",
+      "title": "Skill Issue: Andrej Karpathy on Code Agents, AutoResearch, and the Loopy Era of AI (No Priors) - No Priors 公式チャンネル",
+      "type": "ポッドキャスト動画（番組公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=kwSVtQ7dziU",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "sequoia-ai-ascent-2026-karpathy",
+      "note": "Sequoia の年次イベント AI Ascent 2026（2026年4月下旬、San Francisco）での Stephanie Zhan との対談（2026-04-29 公開）。Sequoia 公式チャンネルの録画。2026-11-05 の追加音声確認で全編の音声を取得し（告知サイズと一致）、本人の対談を確認した。本人がそう言ったことについては格付け1。本人の Bear blog のまとめ（blog-bear-sequoia-ascent-2026）も同じイベントの記録である",
+      "title": "Andrej Karpathy: From Vibe Coding to Agentic Engineering w/ Stephanie Zhan - Sequoia Capital 公式チャンネル",
+      "type": "対談動画（ベンチャーキャピタル公式チャンネル）",
+      "url": "https://www.youtube.com/watch?v=96jN2OCOfLs",
       "verified_on": "2026-11-05"
     }
   ]
