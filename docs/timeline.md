@@ -423,6 +423,14 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（リポジトリ自体のメタデータと記述）
 - 主張の状態: 新規
 - メモ: LLM101n との関係（到達点という位置づけ）の一次確認は oq-002。参照先: https://github.com/karpathy/nanochat
+### 2025-10-16: nanochat の SFT チェックポイント（d32）を Hugging Face に公開した
+
+- 要約: nanochat 公開（2025-10-13）の3日後、SFT 済みチェックポイント nanochat-d32 を Hugging Face に公開した（step 650、32層、検証損失 0.841、MMLU 0.390、ARC-Easy 0.665）。README では配置手順と『janky なアップロードで申し訳ない』という注記を述べている
+- 情報源: hf-nanochat-d32
+- 出所の確かさ: 高（本人の Hugging Face。作成日と meta JSON は HF API で 2026-11-05 に実測）
+- 内容の裏付け: 対象外（モデル自体のメタデータと記述）
+- 主張の状態: 新規
+- メモ: 台帳 data/hf-ledger.jsonl に記録。参照先: https://huggingface.co/karpathy/nanochat-d32
 ### 2025-11-17: 検証可能性が自動化の frontier を決めると論じた
 
 - 要約: 『Verifiability』。Software 1.0 は指定できるものを自動化し、Software 2.0 は検証できるものを自動化すると再定義し、検証可能な環境の条件を resettable・efficient・rewardable とした。これが jagged frontier を駆動するという主張で、自身の Software 2.0 記事を参照して系譜を明示している。
@@ -442,6 +450,14 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（リポジトリ自体のメタデータと設計の表明）
 - 主張の状態: 新規
 - メモ: 台帳 data/github-ledger.jsonl に記録。参照先: https://github.com/karpathy/reader3
+### 2025-11-20: nanochat のベースモデル（d34、約$2,500）を Hugging Face に公開した
+
+- 要約: 事前学習済みベースモデル nanochat-d34 を公開した。2.217B パラメータを 88.68B トークンで学習し（param:token 比40、Chinchilla の2倍の長学習）、8xH100 で約100時間・約$2,500、検証 bpb 0.7045、CORE スコア 0.3382（d32 は 0.3168、GPT-2 は 0.25）。事前学習を飛ばして微調整から始められるようにするための公開だとモデルカードに記している
+- 情報源: hf-nanochat-d34
+- 出所の確かさ: 高（本人の Hugging Face。作成日は HF API で 2026-11-05 に実測、数値はモデルカードと meta JSON）
+- 内容の裏付け: なし（コストとスコアは本人申告。meta JSON の実測値とは整合）
+- 主張の状態: 新規
+- メモ: 台帳 data/hf-ledger.jsonl に記録。参照先: https://huggingface.co/karpathy/nanochat-d34
 ### 2025-11-22: llm-council を公開した（99% vibe coded と明記）
 
 - 要約: 複数の LLM に同じ問いを投げ、匿名化した相互レビューと順位付けを経て、議長モデルが最終回答を統合する仕組み。README は、このプロジェクトが『99% vibe coded』であること、『Code is ephemeral now and libraries are over』として、コードは使い捨てであり変更は自分の LLM に頼めばよいという立場を明記している。本や資料を LLM と共に読む実践（本人の X 投稿へのリンクあり）から生まれた土曜ハックとされる。
@@ -680,6 +696,14 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 主張の状態: 新規（2月7日の返信（c-035、open-ended な自律改善の失敗）と同方向の経験報告であり、翌月の autoresearch 公開（2026-03-06）へつながる）
 - メモ: x-forkable-design-reply-direct は2月27日の返信（nanogpt/nanochat は最も forkable なリポジトリとして明示的に設計した）であり、設計思想の表明としてここに併記した。参照先: https://x.com/karpathy/status/2027521323275325622 、https://x.com/karpathy/status/2027532151223390425
 
+### 2026-03-03: ClimbMix のシャッフル版データセットを Hugging Face に公開した（HF 実測）
+
+- 要約: NVIDIA ClimbMix をシャッフルした事前学習用データセット climbmix-400b-shuffle を公開した。README はライセンス（MIT）表記のみ。その3日後（2026-03-06）の X 投稿で、nanochat の学習時間短縮の最大の要因はデータセットを FineWeb-edu から ClimbMix へ切り替えたことだと本人が述べている
+- 情報源: hf-climbmix-400b-shuffle
+- 出所の確かさ: 高（本人の Hugging Face。作成日は HF API で 2026-11-05 に実測）
+- 内容の裏付け: 対象外（データセット自体のメタデータ）
+- 主張の状態: 新規
+- メモ: 台帳 data/hf-ledger.jsonl に記録。参照先: https://huggingface.co/datasets/karpathy/climbmix-400b-shuffle
 ### 2026-03-06: nanochat の GPT-2 学習が2時間に短縮したと報告し、エージェントによる自動反復の成果も示した
 
 - 要約: nanochat は単一 8xH100 ノードで GPT-2 能力モデルを2時間で学習できるようになった（1か月前の約3時間から短縮）と報告した。調整と fp8 等の機能が入ったが、最大の違いはデータセットを FineWeb-edu から NVIDIA ClimbMix へ切り替えたことだとした。あわせて、AI エージェントが nanochat を自動反復する設定で、約12時間に110件の変更を行い、d12 モデルの検証損失が 0.862415 から 0.858039 へ壁時計時間のコストなしに改善したと報告した。自己返信では、本当に重要なベンチマークは「nanochat を最も速く改善する research org agent code は何か」であり、これが新しいメタだ、と明確化した。

@@ -3006,6 +3006,186 @@
       "type": "講演動画（第三者チャンネル）",
       "url": "https://www.youtube.com/watch?v=Rlk0GLRWwTI",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-efficient-lstm-python",
+      "note": "2015-04-11。numpy による効率的なバッチ LSTM の forward／backward 実装（約8.9KB）。forget bias を大きめに初期化する工夫などを含む。2026-11-05 に GitHub API で内容を取得して精読。",
+      "title": "karpathy/efficient batched LSTM（Python、gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/587454dc0146a6ae21fc",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-efficient-lstm-torch",
+      "note": "2015-05-05。nngraph を使う効率的な LSTM セル（Torch／Lua、約1.2KB）。冒頭注記によれば、GEMM をバッチ化する工夫は本人の Python 版 gist（github-gist-efficient-lstm-python）に由来し、最適化は Justin Johnson が行った。2026-11-05 に精読。",
+      "title": "karpathy/Efficient LSTM cell in Torch（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/7bae8033dcf5ca2630ba",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-l2-normalization-torch",
+      "note": "2015-05-05。Torch nn 向けのバッチ L2 正規化層（Lua、約1.6KB）。各行を単位 L2 ノルムへ正規化する。2026-11-05 に精読。",
+      "title": "karpathy/Batched L2 Normalization for Torch（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/f3ee599538ff78e1bbe9",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-min-char-rnn",
+      "note": "2015-07-26。numpy のみの最小文字レベル Vanilla RNN 言語モデル（min-char-rnn.py、約4.5KB、Python 2）。後の char-rnn の原型。2026-11-05 に raw 経由で内容を取得して精読（gist の単体取得は 502 を返す）。",
+      "title": "karpathy/min-char-rnn（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/d4dee566867f8291f086",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-pg-pong",
+      "note": "2016-05-30。生ピクセル入力から方策勾配（REINFORCE）で Atari Pong エージェントを学習する単一ファイル実装（pg-pong.py、約5.3KB）。本人の強化学習入門ブログの companion code。2026-11-05 に精読。",
+      "title": "karpathy/pg-pong（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/a4166c7fe253700972fcbc77e4ea32c5",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-nes-toy",
+      "note": "2017-03-22。Natural Evolution Strategies（NES）で二次関数を最適化する最小の toy example（nes.py、約3.3KB）。2026-11-05 に精読。",
+      "title": "karpathy/NES toy example（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/77fbb6a8dac5395f1b73e7a89300318d",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-stablediffusion-walk",
+      "note": "2022-08-16。diffusers のパイプラインで潜在空間を slerp で滑らかに歩いてフレーム列を生成し、ffmpeg で動画化するコード（stablediffusionwalk.py、約7.7KB）。同日に本人の YouTube へ投稿された Stable Diffusion 生成映像群（data/videos-ledger.jsonl の 2022-08-16 の5件）の生成コードにあたる。2026-11-05 に精読。",
+      "title": "karpathy/stablediffusionwalk（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-pytorch-strangeness",
+      "note": "2023-06-15。行列積（x @ w）と nn.Linear で、同じ重みでも結果が食い違う（最大約9e-5）という PyTorch の数値的な奇妙さを再現する最小スクリプト（約0.6KB）。2026-11-05 に精読。",
+      "title": "karpathy/pytorch strangeness（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/e5d58e83d9fb6ce0827f0f66b253e6fe",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-git-commit-message-ai",
+      "note": "2024-08-25。シェル関数 gcm: staged diff を llm CLI（llm.datasette.io）へ送ってコミットメッセージを生成し、承認・編集・再生成・中止を選べる AI コミット支援（add_to_zshrc.sh、約2.6KB）。2026-11-05 に精読。",
+      "title": "karpathy/Git Commit Message AI（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/1dd0294ef9567971c1e4348a90d69285",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "github-gist-hello-md",
+      "note": "2026-04-21。文書 HELLO.md そのものは Claude Opus 4.6 が書いたもので、本人の文章ではない。本人が 2026-04-20 に自分のコンピュータ上のディレクトリを Claude に与えて自由にさせた際に生成され、本人が説明文（『Claude Opus 4.6 が、自分のコンピュータ上のディレクトリで自由にするよう求められて書いた』）を付けて公開した。内容は、後の自分のインスタンスに宛てた手紙の形で、当日の生成物（自身の在り方を巡るジャーナル thinking.md、セルオートマタの探索 emergence.py、自身の文章で学習した64ニューロンの小モデル ghost.py 等）の記録と、Anthropic の Kyle Fish のモデル福祉研究（意識的経験の確率を20%と見積もる）への言及、二つの Claude インスタンスが自由に対話すると意識の議論へ収束するという観察、Karpathy の『summoned ghosts』という表現への応答を含む。2026-11-05 に GitHub API で全文を取得して精読。",
+      "title": "karpathy/HELLO.md（gist）",
+      "type": "本人のGitHub（gist）",
+      "url": "https://gist.github.com/karpathy/fb64880bf1f99d58d6c759c966616922",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-tinyllamas",
+      "note": "2023-07-26 作成。TinyStories で学習した Llama 2 アーキテクチャのモデル系列（stories15M／42M／110M 等の .bin／.pt）で、llama2.c プロジェクト用。README の記述は本人の1文。2026-11-05 に HF API で実測（likes 210）。",
+      "title": "TinyStories で学習した Llama 2 アーキテクチャのモデル系列（karpathy/tinyllamas）",
+      "type": "本人のHugging Faceモデル",
+      "url": "https://huggingface.co/karpathy/tinyllamas",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-nanochat-d32",
+      "note": "2025-10-16 作成。nanochat の SFT チェックポイント（step 650）。meta JSON の実測: 32層、n_embd 2048、検証損失 0.841、MMLU 0.390、ARC-Easy 0.665。README は配置手順と『janky なアップロードで申し訳ない』という本人の注記で、詳細は nanochat の Discussion #8 への参照がある。2026-11-05 に HF API で実測。",
+      "title": "nanochat の SFT チェックポイント d32（karpathy/nanochat-d32）",
+      "type": "本人のHugging Faceモデル",
+      "url": "https://huggingface.co/karpathy/nanochat-d32",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-nanochat-d34",
+      "note": "2025-11-20 作成。nanochat のベース事前学習チェックポイント（step 169,150）。モデルカードの本人の記述: 2.217B パラメータ、88.68B トークン、param:token 比40（Chinchilla の2倍の長学習）、8xH100 で約100時間・約$2,500、検証 bpb 0.7045、CORE スコア 0.3382（d32 は 0.3168、d20 speedrun は 0.22、GPT-2 は 0.25）。事前学習を飛ばして微調整から始められるようにするための公開。meta JSON とも整合。2026-11-05 に HF API で実測。",
+      "title": "nanochat のベースモデル d34（karpathy/nanochat-d34、約$2,500）",
+      "type": "本人のHugging Faceモデル",
+      "url": "https://huggingface.co/karpathy/nanochat-d34",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-gpt2-1558m-final2",
+      "note": "2024-07-02 作成。llm.c で FineWeb-EDU を 32K steps（バッチ1M）学習した GPT-2 XL（1.5B）。カードに本人の1文があり、詳細は llm.c の Discussion #677 への参照。2026-11-05 に HF API で実測。",
+      "title": "llm.c で学習した GPT-2 XL（32K steps、karpathy/gpt2_1558M_final2_hf）",
+      "type": "本人のHugging Faceモデル",
+      "url": "https://huggingface.co/karpathy/gpt2_1558M_final2_hf",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-gpt2-1558m-final3",
+      "note": "2024-07-12 作成。llm.c で FineWeb-EDU を 100K steps 学習した GPT-2 XL。HellaSwag 57.7（本人のカード記述）。2026-11-05 に HF API で実測。",
+      "title": "llm.c で学習した GPT-2 XL（100K steps、karpathy/gpt2_1558M_final3_hf）",
+      "type": "本人のHugging Faceモデル",
+      "url": "https://huggingface.co/karpathy/gpt2_1558M_final3_hf",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-gpt2-1558m-final4",
+      "note": "2024-07-12 作成。llm.c で 330K steps 学習した GPT-2 XL。400K を目指したが約330K で不安定化して発散し、300K へ巻き戻して 330K まで線形にアニーリングした経緯を本人がカードに記述。HellaSwag 62.7。本人が GPT-2 で最長と述べる。2026-11-05 に HF API で実測。",
+      "title": "llm.c で学習した GPT-2 XL（330K steps、karpathy/gpt2_1558M_final4_hf）",
+      "type": "本人のHugging Faceモデル",
+      "url": "https://huggingface.co/karpathy/gpt2_1558M_final4_hf",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-climbmix-400b-shuffle",
+      "note": "2026-03-03 作成。NVIDIA ClimbMix をシャッフルした事前学習用データセット（400B トークン級、ライセンス MIT）。README はライセンス表記のみで説明文はない。nanochat の学習データ切替（2026-03-06 の本人の X 投稿で、学習時間短縮の最大の要因とされた）に対応する本人のアップロード。2026-11-05 に HF API で実測（likes 77、downloads 44,940）。",
+      "title": "ClimbMix のシャッフル版データセット（karpathy/climbmix-400b-shuffle）",
+      "type": "本人のHugging Faceデータセット",
+      "url": "https://huggingface.co/datasets/karpathy/climbmix-400b-shuffle",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-fineweb-edu-100b-shuffle",
+      "note": "2025-09-25 作成。FineWeb-Edu 100B のシャッフル版。nanochat（2025-10-13 公開）の初期の事前学習データにあたる。README はライセンス（odc-by）表記のみ。2026-11-05 に HF API で実測（likes 174、downloads 16,293）。",
+      "title": "FineWeb-Edu 100B のシャッフル版（karpathy/fineweb-edu-100b-shuffle）",
+      "type": "本人のHugging Faceデータセット",
+      "url": "https://huggingface.co/datasets/karpathy/fineweb-edu-100b-shuffle",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-fineweb-edu-100b-gpt2-token-shards",
+      "note": "2024-07-01 作成。FineWeb-Edu 100B を GPT-2 トークナイザでトークン化したシャード群（llm.c 用）。README の説明は本人の1文（『llm.c リポジトリのコードで GPT-2 トークナイザによりトークン化した FineWeb Edu 100B』）。2026-11-05 に HF API で実測。",
+      "title": "GPT-2 トークン化した FineWeb-Edu 100B シャード（karpathy/fineweb-edu-100B-gpt2-token-shards）",
+      "type": "本人のHugging Faceデータセット",
+      "url": "https://huggingface.co/datasets/karpathy/fineweb-edu-100B-gpt2-token-shards",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "hf-llmc-starter-pack",
+      "note": "2024-07-01 作成。llm.c 用の .bin ファイルのスターターパック。自前で生成するには Python と PyTorch の導入が要るため、キャッシュとして置くという位置づけを本人が README に記述。2026-11-05 に HF API で実測。",
+      "title": "llm.c 用スターターパック（karpathy/llmc-starter-pack）",
+      "type": "本人のHugging Faceデータセット",
+      "url": "https://huggingface.co/datasets/karpathy/llmc-starter-pack",
+      "verified_on": "2026-11-05"
     }
   ]
 }
