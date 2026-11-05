@@ -3186,6 +3186,150 @@
       "type": "本人のHugging Faceデータセット",
       "url": "https://huggingface.co/datasets/karpathy/llmc-starter-pack",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-msc-thesis-2011",
+      "note": "本人の修士論文（University of British Columbia、指導教員 Michiel van de Panne）。物理シミュレーション上の運動技能の段階的学習を扱う。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。UBC の学位論文リポジトリの目録表示自体は直接確認できておらず、タイトルは二次資料との一致で確認した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Staged Learning of Agile Motor Skills (Karpathy, UBC 修士論文 2011)",
+      "type": "学位論文（修士）",
+      "url": "https://doi.org/10.14288/1.0051435",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-locomotion-quadrupeds-2011",
+      "note": "本人共著の査読論文（ACM Transactions on Graphics、Proc. SIGGRAPH 2011）。著者は Coros, Karpathy, Jones, Reveret, van de Panne で本人は5名中2番目。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Locomotion Skills for Simulated Quadrupeds (Coros et al., SIGGRAPH 2011)",
+      "type": "学術論文（共著）",
+      "url": "https://doi.org/10.1145/1964921.1964954",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-curriculum-motor-skills-2012",
+      "note": "本人の査読論文（Canadian Conference on AI 2012）。著者は Karpathy, van de Panne で本人が第一著者。修士論文の中核章に相当する。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Curriculum Learning for Motor Skills (Karpathy & van de Panne, AI 2012)",
+      "type": "学術論文（共著）",
+      "url": "https://doi.org/10.1007/978-3-642-30353-1_31",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-object-selective-features-2012",
+      "note": "本人共著の査読論文（NeurIPS 2012、当時 NIPS）。著者は Coates, Karpathy, Ng で本人は3名中2番目。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Emergence of Object-Selective Features in Unsupervised Feature Learning (Coates et al., NeurIPS 2012)",
+      "type": "学術論文（共著）",
+      "url": "https://cs.stanford.edu/people/karpathy/nips2012.pdf",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-object-discovery-3d-2013",
+      "note": "本人の査読論文（ICRA 2013）。著者は Karpathy, Miller, Fei-Fei で本人が第一著者。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Object Discovery in 3D Scenes via Shape Analysis (Karpathy et al., ICRA 2013)",
+      "type": "学術論文（共著）",
+      "url": "https://doi.org/10.1109/ICRA.2013.6630857",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-grounded-compositional-semantics-2014",
+      "note": "本人共著の査読論文（Transactions of the ACL、vol. 2）。著者は Socher, Karpathy, Le, Manning, Ng で本人は5名中2番目。年の表記差異（本人サイトと PDF は 2013、ACL Anthology は 2014）があり、台帳では ACL Anthology の 2014 を採る。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Grounded Compositional Semantics for Finding and Describing Images with Sentences (Socher et al., TACL 2014)",
+      "type": "学術論文（共著）",
+      "url": "https://doi.org/10.1162/tacl_a_00177",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-large-scale-video-classification-2014",
+      "note": "本人の査読論文（CVPR 2014）。著者は Karpathy, Toderici, Shetty, Leung, Sukthankar, Fei-Fei で本人が第一著者。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Large-Scale Video Classification with Convolutional Neural Networks (Karpathy et al., CVPR 2014)",
+      "type": "学術論文（共著）",
+      "url": "https://doi.org/10.1109/CVPR.2014.223",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-deep-fragment-embeddings-2014",
+      "note": "本人の査読論文（NeurIPS 2014、当時 NIPS）。著者は Karpathy, Joulin, Fei-Fei で本人が第一著者。タイトルのハイフンの有無に arXiv 版と会議版で差異がある。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Deep Fragment Embeddings for Bidirectional Image Sentence Mapping (Karpathy et al., arXiv:1406.5679)",
+      "type": "学術論文（共著）",
+      "url": "https://arxiv.org/abs/1406.5679",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-deep-visual-semantic-alignments-2015",
+      "note": "本人の査読論文（CVPR 2015）。著者は Karpathy, Fei-Fei で本人が第一著者。ジャーナル拡張版は TPAMI 2017（paper-deep-visual-semantic-alignments-tpami-2017）。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Deep Visual-Semantic Alignments for Generating Image Descriptions (Karpathy & Fei-Fei, arXiv:1412.2306)",
+      "type": "学術論文（共著）",
+      "url": "https://arxiv.org/abs/1412.2306",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-visualizing-rnn-2016",
+      "note": "本人の査読論文（ICLR 2016 Workshop）。著者は Karpathy, Johnson, Fei-Fei で、本人サイトでは3名とも共同第一著者の * 付き。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Visualizing and Understanding Recurrent Networks (Karpathy et al., arXiv:1506.02078)",
+      "type": "学術論文（共著）",
+      "url": "https://arxiv.org/abs/1506.02078",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-densecap-2016",
+      "note": "本人共著の査読論文（CVPR 2016）。著者は Johnson, Karpathy, Fei-Fei で、本人サイトでは Johnson と Karpathy が共同第一著者の * 付き。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "DenseCap: Fully Convolutional Localization Networks for Dense Captioning (Johnson et al., arXiv:1511.07571)",
+      "type": "学術論文（共著）",
+      "url": "https://arxiv.org/abs/1511.07571",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-phd-thesis-2016",
+      "note": "本人の博士論文（Stanford University、指導教員 Fei-Fei Li）。画像と自然言語の接続を主題とする。karpathy.ai が “PhD thesis” と明記し、Stanford 図書館目録にも登録がある。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Connecting Images and Natural Language (Karpathy, Stanford 博士論文 2016)",
+      "type": "学位論文（博士）",
+      "url": "https://cs.stanford.edu/people/karpathy/main.pdf",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-pixelcnn-plusplus-2017",
+      "note": "本人共著の査読論文（ICLR 2017）。著者数の表記差異があり、arXiv は4名（Salimans, Karpathy, Chen, Kingma）だが本人サイトには5人目として Yaroslav Bulatov が含まれる。HF 台帳にも本人のプロフィールに著者リンクされた論文として記録がある。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "PixelCNN++: Improving the PixelCNN with Discretized Logistic Mixture Likelihood and Other Modifications (Salimans et al., arXiv:1701.05517)",
+      "type": "学術論文（共著）",
+      "url": "https://arxiv.org/abs/1701.05517",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-world-of-bits-2017",
+      "note": "本人共著の査読論文（ICML 2017、PMLR 70, pp.3135-3144）。著者は Shi, Karpathy, Fan, Hernandez, Liang で本人は5名中2番目。URL は ICML 公式の virtual ページを用いる（PMLR 公式ページの URL 自体は未検証のため採用しない）。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "World of Bits: An Open-Domain Platform for Web-Based Agents (Shi et al., ICML 2017)",
+      "type": "学術論文（共著）",
+      "url": "https://icml.cc/virtual/2017/talk/1494",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-deep-visual-semantic-alignments-tpami-2017",
+      "note": "本人共著の査読論文（IEEE TPAMI 39(4), pp.664-676）。CVPR 2015 版（paper-deep-visual-semantic-alignments-2015）のジャーナル拡張版。DOI は本統合（2026-11-05）で図書館目録（PubMed 由来の記録）により確認した。デスク調査4（2026-11-05）で、Semantic Scholar の主プロフィール全件の判定と本人公式サイト karpathy.ai の publications との突き合わせにより書誌を確定した。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "Deep Visual-Semantic Alignments for Generating Image Descriptions (Karpathy & Fei-Fei, TPAMI 2017)",
+      "type": "学術論文（共著）",
+      "url": "https://doi.org/10.1109/TPAMI.2016.2598339",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "paper-gpt4o-system-card-2024",
+      "note": "OpenAI の集団著作（システムカード）。著者は417名で本人はその1人（arXiv 公式の著者リストに “Andrej Karpathy” の記載をデスク調査4で直接確認した。著者リストはアルファベット順）。本人の2度目の OpenAI 在籍期間（2023–2024）と整合し、本人サイトの publications には載っていない。書誌の詳細は台帳 data/papers-ledger.jsonl に記録",
+      "title": "GPT-4o System Card (OpenAI, arXiv:2410.21276)",
+      "type": "学術論文（共著）",
+      "url": "https://arxiv.org/abs/2410.21276",
+      "verified_on": "2026-11-05"
     }
   ]
 }

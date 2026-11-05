@@ -38,6 +38,15 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（本人の実測報告。独立裏付けは主張監査 c-009）
 - 主張の状態: 新規
 - メモ: 後の2015年の追記で、当時の予測（人間の精度が事実上の上限になる）が外れたことを本人が認めている（主張の状態の変化は主張監査で追う）。参照先: https://karpathy.github.io/2011/04/27/manually-classifying-cifar10/
+### 2011: UBC で修士論文『Staged Learning of Agile Motor Skills』を提出した
+
+- 要約: University of British Columbia の修士論文。指導教員 Michiel van de Panne の下で、物理シミュレーション上のキャラクターの運動技能を段階的に学習させる手法を扱った。本人の研究歴の出発点であり、翌年の Curriculum Learning for Motor Skills（AI 2012）がその中核章に相当する。
+- 原文引用: 引用なし（学位論文の書誌的事実の記録であり、本人の発言の引用ではない）
+- 情報源: paper-msc-thesis-2011
+- 出所の確かさ: 中（学位論文リポジトリの DOI 記録と、UBC 図書館を引く二次資料の一致でタイトルを確認した。リポジトリの目録表示自体はボット検証のため未確認）
+- 内容の裏付け: 対象外（経歴の節目そのものの記録）
+- 主張の状態: 新規
+- メモ: 提出の月日は未確認。書誌の詳細は台帳 data/papers-ledger.jsonl に記録。参照先: https://doi.org/10.14288/1.0051435
 ### 2012-10-22: 『コンピュータビジョンと AI は本当に、本当に遠い』とした見立てを書いた
 
 - 要約: 場面理解には物体の物理・機能・他者の意図など膨大な事前知識が要ることを例示し、当時の CV と AI は課題に対して程遠いとした初期の見立て。
@@ -101,6 +110,15 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 対象外（フィクション）
 - 主張の状態: 新規
 - メモ: 参照先: https://karpathy.github.io/2015/11/14/ai/
+### 2016: Stanford で博士論文『Connecting Images and Natural Language』を提出した
+
+- 要約: Stanford University の博士論文。指導教員 Fei-Fei Li の下で、画像と自然言語の接続（画像と文の双方向の対応付けと、画像説明文の生成）を主題とし、CVPR 2015 の Deep Visual-Semantic Alignments 等の博士課程の研究を束ねた学位論文である。
+- 原文引用: 引用なし（学位論文の書誌的事実の記録であり、本人の発言の引用ではない）
+- 情報源: paper-phd-thesis-2016
+- 出所の確かさ: 高（本人の公式サイト karpathy.ai が "PhD thesis" と明記し、Stanford 図書館目録にも登録がある）
+- 内容の裏付け: 対象外（経歴の節目そのものの記録）
+- 主張の状態: 新規
+- メモ: 提出の月日は未確認。karpathy.ai の経歴欄は博士課程の期間を 2011–2015 と区切るが、学位論文自体は 2016 の登録である。書誌の詳細は台帳 data/papers-ledger.jsonl に記録。参照先: https://cs.stanford.edu/people/karpathy/main.pdf
 ### 2016-05-31: 方策勾配を Pong で解説し、進歩の主因は計算・データ・基盤だとした
 
 - 要約: 『Deep Reinforcement Learning: Pong from Pixels』。ピクセル入力から Pong を学習する方策勾配を130行の Python で解説し、AI の進歩の駆動要因は新しいアイデアよりも計算・データ・基盤のスケールだとした。DeepMind でのインターンと OpenAI Gym の設計への関与にも言及。
