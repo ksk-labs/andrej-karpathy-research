@@ -3456,6 +3456,33 @@
       "type": "対談動画（ベンチャーキャピタル公式チャンネル）",
       "url": "https://www.youtube.com/watch?v=96jN2OCOfLs",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-tristantube-announce-direct",
+      "note": "2026-11-08 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（前方キャッチアップ 02:17〜02:18 JST）。2026-11-08 02:07 JST 表示。引用投稿（11月2日の HackerTube 発表投稿を引用）。Tristan Hume の YouTube チャンネル tier list 記事（2026-11-01）を受け、週末ハック「TristanTube」を発表。47K 本の超マニアックな動画を集めた視聴サイト karpathy.ai/tristan-tube/ を公開し、TV モード付き。Claude Code で 3 分で一発作成したという。リンク先は Tristan Hume の記事 https://thume.ca/2026/11/01/youtube-tier-list-2026/（情報源 thume-youtube-tier-list-2026 として登録）と本人の成果物サイト https://karpathy.ai/tristan-tube/（情報源 tristantube-site として登録）。主張監査 c-073",
+      "title": "Karpathy のX投稿 2026-11-08（週末ハック「TristanTube」を発表）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2119114537442189652",
+      "verified_on": "2026-11-08"
+    },
+    {
+      "grade": 1,
+      "id": "tristantube-site",
+      "note": "本人の週末ハック TristanTube の成果物サイト。2026-11-08 に開封して実在と内容を確認した（前方キャッチアップ）。タイトル「TristanTube」。Tristan Hume の YouTube チャンネル tier list をもとに集めた動画の視聴サイトで、TV モード付きの再生画面が開く。動画本数の表示は開封時の抽出テキストに現れなかったため、47K という本数は本人申告のまま（主張監査 c-073）。関係: 2026-11-02 の HackerTube（hackertube-org）の続編にあたる週末ハックで、同日の本人の X 投稿（x-tristantube-announce-direct）で発表された",
+      "title": "TristanTube（karpathy.ai/tristan-tube/、Tristan Hume の YouTube チャンネル tier list をもとにした視聴サイト）",
+      "type": "本人の成果物サイト",
+      "url": "https://karpathy.ai/tristan-tube/",
+      "verified_on": "2026-11-08"
+    },
+    {
+      "grade": 3,
+      "id": "thume-youtube-tier-list-2026",
+      "note": "Tristan Hume のブログ記事「My YouTube tier list, six years later」（2026-11-01）。2020年の tier list の更新版で、お気に入りの面白い YouTube チャンネルを S〜D の tier に分けて紹介する。2026-11-08 に開封して実在と内容を確認した（前方キャッチアップ）。本人の X 投稿（x-tristantube-announce-direct）がリンク先として示した記事であり、TristanTube の素材となった一覧そのもの。第三者の記事のため格付け3とし、本人の主張の単独根拠にはしない",
+      "title": "My YouTube tier list, six years later - Tristan Hume",
+      "type": "第三者のブログ記事",
+      "url": "https://thume.ca/2026/11/01/youtube-tier-list-2026/",
+      "verified_on": "2026-11-08"
     }
   ]
 }

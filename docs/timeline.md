@@ -1316,3 +1316,13 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: なし（見立てと推論の表明。主張監査の対象外）
 - 主張の状態: 新規
 - メモ: 前方キャッチアップ初回実行（2026-11-05）での統合。定期実行の予定時刻（02:16 JST）より後の新規投稿だが初回 watermark（04:45 JST）より前のため、欠落防止の例外として統合した。参照先: https://x.com/karpathy/status/2118048337018712423
+
+### 2026-11-08: TristanTube を発表し、Tristan Hume の YouTube チャンネル tier list を視聴サイト化した
+
+- 要約: Tristan Hume が今週公開したお気に入り YouTube チャンネルの tier list 記事（2026-11-01）を受け、週末ハック「TristanTube」を発表。47K 本の超マニアックな動画を集めた視聴サイト karpathy.ai/tristan-tube/ を公開し、TV モード付きで気楽に視聴できるとした。Claude Code で 3 分で一発作成したという。11月2日の HackerTube 発表投稿を引用している
+- 原文引用: 引用なし（要旨のみ）
+- 情報源: x-tristantube-announce-direct
+- 出所の確かさ: 高（本人の X 投稿をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: 成果物サイトの存在は開封で確認（主張監査 c-073）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（2026-11-08 02:17〜02:18 JST）での統合。リンク先は Tristan Hume の記事 https://thume.ca/2026/11/01/youtube-tier-list-2026/（情報源 thume-youtube-tier-list-2026）と本人の成果物サイト https://karpathy.ai/tristan-tube/（情報源 tristantube-site）。参照先: https://x.com/karpathy/status/2119114537442189652
