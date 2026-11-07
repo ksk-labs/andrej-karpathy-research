@@ -3483,6 +3483,15 @@
       "type": "第三者のブログ記事",
       "url": "https://thume.ca/2026/11/01/youtube-tier-list-2026/",
       "verified_on": "2026-11-08"
+    },
+    {
+      "grade": 1,
+      "id": "x-tristantube-prompt-reply-direct",
+      "note": "2026-11-08 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（前方キャッチアップ 05:29〜05:36 JST）。2026-11-08 03:09 JST 表示。@valblavatnik の「Prompt?」への返信で、TristanTube を作ったときのプロンプトをうろ覚えで再現して開示したもの。投稿内にリンクはなし。TristanTube 発表投稿（x-tristantube-announce-direct）の補足にあたる。主張監査 c-074",
+      "title": "Karpathy のX投稿 2026-11-08（TristanTube の制作プロンプトを返信で開示）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2119130029699547594",
+      "verified_on": "2026-11-08"
     }
   ]
 }

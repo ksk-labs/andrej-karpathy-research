@@ -1326,3 +1326,13 @@ Andrej Karpathy の AI に関する投稿・発言・出来事を、日付順（
 - 内容の裏付け: 成果物サイトの存在は開封で確認（主張監査 c-073）
 - 主張の状態: 新規
 - メモ: 前方キャッチアップ（2026-11-08 02:17〜02:18 JST）での統合。リンク先は Tristan Hume の記事 https://thume.ca/2026/11/01/youtube-tier-list-2026/（情報源 thume-youtube-tier-list-2026）と本人の成果物サイト https://karpathy.ai/tristan-tube/（情報源 tristantube-site）。参照先: https://x.com/karpathy/status/2119114537442189652
+
+### 2026-11-08: TristanTube の制作プロンプトを返信で開示した
+
+- 要約: @valblavatnik からの「Prompt?」という問いに対し、TristanTube を作ったときに Claude Code へ投げたプロンプトをうろ覚えで再現して開示した。「Tristan のトップチャンネルへのリンクはこちら、動画の YouTube 風ビューアを作って。アバウトページ、ダークモード、気楽に見るための TV モードを追加して」という趣旨だったという。同日の TristanTube 発表（02:07 JST）の補足にあたる
+- 原文引用: 引用なし（要旨のみ）
+- 情報源: x-tristantube-prompt-reply-direct
+- 出所の確かさ: 高（本人の X 返信をログイン済みブラウザの詳細ページで直接確認）
+- 内容の裏付け: 本人申告のみ（主張監査 c-074）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（2026-11-08 05:17〜05:28 JST の走査、05:29〜05:36 JST の詳細確認）での統合。本人は「Can't remember something like ...」と、うろ覚えであることを明言している。参照先: https://x.com/karpathy/status/2119130029699547594
