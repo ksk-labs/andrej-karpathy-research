@@ -133,6 +133,7 @@ Andrej Karpathy（X: @karpathy、GitHub: karpathy、OpenAI 創設メンバー、
 ## 進捗
 
 - 2026-11-09: 小規模修正チャンク（2026-11-09 の AI bot 対処の返信の削除注記）。2026-11-09 08:13 JST の返信（status 2119569027937063405、@nicbstme への返信。AI bot への対処として引用リツイートのコメントを読むコツ）は、同日 11:20 JST のダイジェストで報告した投稿だが、同日 14:23 JST にブラウザで再確認したところ投稿詳細ページが「このページは存在しません」を表示し、from:karpathy 検索にも出なくなっていたため、削除されたものとして記録する。台帳 data/x-ledger.jsonl の該当エントリへ note を、情報源 x-ai-bots-quote-tweets-reply-direct の note と時系列 2026-11-09 の項目のメモへ、それぞれ削除の注記を追加した（内容の記録は削除前の取得に基づく）。エントリ自体は削除していない。同日のもう1件の返信（2119565104530505955）は同日 14:23 JST に存在を確認済みで対象外。主張監査には同投稿の言及が無い（見立てと助言の表明で監査対象外のため、追加は無し）ため docs/claims-audit.md は変更していない。なお、プロジェクト記録に残る前チャンクの手順6確認行は、第28チャンク分まで同梱済みであり、本チャンク開始時点で未同梱の行は無かった。自チャンクの手順6確認行は次回プッシュへ同梱する。
+  検証記録: ~/workspace/goals/stalled-work-self-audit/hidden_files/aq-237-verification.md（対象: 2026-11-09 小規模修正チャンク）
 - 2026-11-08: プロジェクト記録の常駐指示と履歴を分離した（Pocock フロー導入・段階3第3チャンク）。冒頭に「読み方」節を置き、常駐指示の範囲（冒頭メタと目的・範囲・構成・運用ルールの4節）を明示した。規則の実質は変更していない。形の決定と根拠は ~/workspace/pocock-flow-adoption/STAGE3.md が正。あわせて「課題・問題」節を新設し、節の順序を雛形の順序へ揃えた。
   検証記録: ~/workspace/goals/stalled-work-self-audit/hidden_files/aq-162-split-verification.md（対象: andrej-karpathy-research プロジェクト記録の常駐指示と履歴の分離）
 
