@@ -3501,6 +3501,15 @@
       "type": "本人のX投稿（直接確認）",
       "url": "https://x.com/karpathy/status/2119569027937063405",
       "verified_on": "2026-11-09"
+    },
+    {
+      "grade": 3,
+      "id": "ambrose-baake-5year-ai-mistake-2026",
+      "note": "第三者チャンネル Ambrose Baake (Remote Closer) に 2026-11-07 公開（Invidious API の published 1794009600＝2026-11-07 09:00 JST で 2026-11-15 に確認。長さ335秒）。タイトル『The 5-year AI mistake I made at OpenAI - Andrej Karpathy』。本人の OpenAI 時代の World of Bits の経験とエージェント／言語モデルの優先順位を語る切り抜きとみられるが、原典のイベントは未特定であり、音声自体での発言確認は未了のため、発言内容については格付け3のまま（第三者集計 blumify.io の書き起こし断片のみ）。存在とタイトル・投稿者は YouTube の oEmbed で 2026-11-15 に確認した。アップローダーのタイトル・説明は格付け3相当として扱い、編集・完全性の留保を記録する。音声確認と原典特定は未解決の問い oq-011 と次のアクション（全編解析）で追跡する。",
+      "title": "The 5-year AI mistake I made at OpenAI - Andrej Karpathy",
+      "type": "講演の切り抜き動画（第三者チャンネル）",
+      "url": "https://www.youtube.com/watch?v=dzfL-_cIvqQ",
+      "verified_on": "2026-11-15"
     }
   ]
 }
