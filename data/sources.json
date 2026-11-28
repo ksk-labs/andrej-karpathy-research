@@ -3510,6 +3510,33 @@
       "type": "講演の切り抜き動画（第三者チャンネル）",
       "url": "https://www.youtube.com/watch?v=dzfL-_cIvqQ",
       "verified_on": "2026-11-15"
+    },
+    {
+      "grade": 1,
+      "id": "x-usaciv-announce-direct",
+      "note": "2026-11-26 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（前方キャッチアップ 16:21〜16:24 JST）。2026-11-26 11:31 JST 表示。Claude に米国の実データを載せた Civilization 風ゲームマップを作らせた週末ハック「USA Civ」を発表。Opus 5.5 が公開データをダウンロード・解析し、7時間・45K行のコードで完成したという。31の実データソース（Census、BEA、BLS、EIA、NOAA、USGS、DoD、NPS、FAA、FEMA 等）、100万超のタイル、11段階のズーム、27層。都市の入植・改善施設の建設・収穫・技術研究などができる完全にプレイアブルなゲームだとした。0:28の動画トレーラー付き。リンク先は本人の成果物サイト https://karpathy.ai/usaciv/（情報源 usaciv-site として登録）。主張監査 c-075",
+      "title": "Karpathy のX投稿 2026-11-26（週末ハック「USA Civ」を発表）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2125779541952246039",
+      "verified_on": "2026-11-26"
+    },
+    {
+      "grade": 1,
+      "id": "usaciv-site",
+      "note": "本人の週末ハック USA Civ の成果物サイト。2026-11-26 16:27 JST に開封して実在と内容を確認した（前方キャッチアップ）。タイトル「usaciv — the United States as a strategy game」。六角形タイルによる米国本土の戦略ゲーム地図で、地形・州名・都市と人口、ミニマップ、Terrain／Population／Income／Degrees のレンズ切り替え、全国収支（Population 342M、Gold (GDP) $29.3T、失業率 4.9%、「Turn 2025・ACS 2025 1-year」）の表示を確認した。タイル数・ズーム段階・層数の表示は開封時の画面からは確認できなかったため、100万超のタイル・11段階のズーム・27層という数値は本人申告のまま（主張監査 c-075）。関係: 2026-11-02 の HackerTube（hackertube-org）と 2026-11-08 の TristanTube（tristantube-site）に続く週末ハックで、同日の本人の X 投稿（x-usaciv-announce-direct）で発表された",
+      "title": "usaciv — the United States as a strategy game（karpathy.ai/usaciv/、米国の実データを載せた Civilization 風ゲーム）",
+      "type": "本人の成果物サイト",
+      "url": "https://karpathy.ai/usaciv/",
+      "verified_on": "2026-11-26"
+    },
+    {
+      "grade": 1,
+      "id": "x-digital-twin-reply-direct",
+      "note": "2026-11-28 にログイン済みブラウザ（@muse_ksk セッション）の詳細ページで直接確認（前方キャッチアップ 16:21〜16:24 JST）。2026-11-28 01:06 JST 表示。@shankar_aca のインド版「BHARAT」の紹介投稿への返信で、追加された新しいシステムを称賛し、より一般的に自分が夢中になっている考えとして「digital twin」（物理的な対象やシステムの動的な仮想モデル。工場を例に挙げた）を挙げ、この場合は国全体の digital twin だと述べたもの。投稿内にリンクはなし。USA Civ（x-usaciv-announce-direct）の流れに連なる発言。主張監査 c-076",
+      "title": "Karpathy のX投稿 2026-11-28（国全体の digital twin という考えを返信で提示）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/karpathy/status/2126347015198302437",
+      "verified_on": "2026-11-28"
     }
   ]
 }
