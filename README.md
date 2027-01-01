@@ -50,3 +50,5 @@ Andrej Karpathy（X: @karpathy、GitHub: karpathy）の AI に関する投稿・
 ## 復元方法
 
 このリポジトリの内容を `~/workspace/andrej_karpathy_research/` へコピーし戻せば作業コピーを再構成できる。
+
+CIはGitHub-hosted runner（ubuntu-latest）で実行します。
